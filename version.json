@@ -1,1 +1,29 @@
-{"version":"v520","hostingRevision":"v520-r1","entry":"./index.html"}
+{
+  "version": "v545",
+  "hostingRevision": "v545-r1",
+  "entry": "./index.html",
+  "app": "./app-c16c8105e100f4b1ac7ce531c5f7c7c5af489fb12cad71eb4ad599fcd4663c79.html",
+  "reference": "./reference-b5b1dd5403655d8660fcf646197f641dc17b7ece939ae97823b1ad1d3d058c3e.json",
+  "core": [
+    "./app-c16c8105e100f4b1ac7ce531c5f7c7c5af489fb12cad71eb4ad599fcd4663c79.html",
+    "./core-0308d2e10fcaa30f15399160fe48b6e34f3b4143fc2afae2be22b081adf39dad.js",
+    "./core-1fcae95fa80510eefe1fb08023424a066f94e7ad9884410988c8da2678c8b4e5.js",
+    "./core-2f3d00c4556708ad9a91481f494bc8fb56cbe04927981d9e3eabfe5557f03119.js",
+    "./core-4fcb6f2457b4ab0f8404171e9528713e56694cf0c44063e904a97f1037c0ffdf.js",
+    "./core-56bef88e5d085608869786ad0e7ef037d472b7ebfacd6ad64951af54e749afe9.js",
+    "./core-69f169fd12f691b5a535b7a05c0b0877e85b9731ad2fd526e5311425ae373f9b.js",
+    "./core-6d2e8afc9f8a38ddb42f0df5eaab5ccb7c21b91ef6380722e6ff19e26b2260a3.js",
+    "./core-793b08dab1e908c82a4eac860f7f0e523890ba15ab8eaf3d044fa75e42d2c529.js",
+    "./core-79f80335e91b890067de8e37e3cbf1c7efafe124baf3aec9481edffa190fad6e.js",
+    "./core-8610c45e566c88c2cda257f2e596726e43b7026d2209036834cad6b8b4521365.js",
+    "./core-876a326cedec7e86b2244026fc3b08b894d538385ed1321b8e162ffbb808ebc1.js",
+    "./core-93e08f4c75dfb4146d760e4eee620de1a78fb4756361f30ab8f102783a4a402f.js",
+    "./core-9450185ba218a97679469b43b48eec637636fb14cad8d38657fe30cfec24e389.js",
+    "./core-b8f84599de462d959866cbb9f6e32468b6828ee2467e2dcb2db838559d6e489e.js",
+    "./core-c42222ab0d94e3d1fc2c3b2e128b80199ecc789c0d2b37185bce54fa2357d6c1.js",
+    "./core-c6a37a553777e6c0fd7ea3d7825a5b95f11c4f1d81f70721be0bd19fe7d7c59c.js",
+    "./core-d6f63de5d8811c50c08335c976275033f663514be3aa19707f6c7d03e3c58edd.js",
+    "./core-d86589c7def66051a0b33c18145074895cffd911cfde2969b087de0e4b7c230b.css",
+    "./core-fb2df19b9d9626252cafd0ebeba4e9acb47c47d06088d1f43f26b5203ac470c7.js"
+  ]
+}
