@@ -1,13 +1,22 @@
 <!doctype html>
-<html class="deck-v251-booting" lang="en" data-app-version="v545">
+<html class="deck-v251-booting" lang="en" data-app-version="v602">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#090b12">
-<meta name="app-version" content="v545">
+<meta name="app-version" content="v602">
 <link rel="manifest" href="./manifest.webmanifest">
-<title>Deck of Many Brews v545 — Arcane Edition</title>
-<style>html.deck-v251-booting,
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<title>Deck of Many Brews v602 — Arcane Edition</title>
+<style>@font-face {
+  font-family: "Deck Title Serif";
+  src: url("./fonts/playfair-display-title.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+html.deck-v251-booting,
 html.deck-v251-booting body {
   overflow: hidden;
   background: #090b12;
@@ -23,25 +32,54 @@ html.deck-v251-booting .deck-boot-screen {
   align-content: center;
   gap: 12px;
   box-sizing: border-box;
-  padding: 24px;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(16px, 12svh);
   background: #090b12;
   color: #f7f5ff;
   font: 14px/1.35 system-ui, sans-serif;
   text-align: center;
 }
 .deck-boot-screen img {
+  --deck-boot-art-size: min(440px, 86vw, 55svh);
   display: block;
-  width: min(136px, 42vw, 34vh);
+  width: var(--deck-boot-art-size);
   height: auto;
   aspect-ratio: 1;
-  border-radius: 25%;
+  margin-block: calc(var(--deck-boot-art-size) * -.16) calc(var(--deck-boot-art-size) * -.13);
 }
-.deck-boot-screen strong { margin-top: 4px; font-size: 1.06rem; font-weight: 700; }
+.deck-boot-title {
+  margin: 0;
+  color: #f4ecde;
+  font: 700 clamp(1.05rem, 8.3vw, 2.4rem)/1.18 "Deck Title Serif", Georgia, serif;
+  white-space: nowrap;
+}
 .deck-boot-screen progress {
-  width: min(196px, 60vw);
-  height: 5px;
-  margin-top: 2px;
-  accent-color: #b49aff;
+  appearance: none;
+  width: min(290px, 72vw);
+  height: 11px;
+  margin-top: 6px;
+  border: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  color: #ad89f4;
+  accent-color: #ad89f4;
+  background: #282439;
+}
+.deck-boot-screen progress::-webkit-progress-bar { background: #282439; }
+.deck-boot-screen progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #8b61df, #c0a3ff);
+  border-radius: inherit;
+}
+.deck-boot-screen progress::-moz-progress-bar { background: #ad89f4; border-radius: inherit; }
+.deck-boot-screen progress:indeterminate {
+  background: linear-gradient(90deg, #282439, #6447a0, #282439);
+  background-size: 190% 100%;
+  animation: deck-boot-indeterminate 1.4s linear infinite;
+}
+.deck-boot-screen progress:indeterminate::-webkit-progress-bar { background: transparent; }
+.deck-boot-screen progress:indeterminate::-moz-progress-bar { background: transparent; }
+@keyframes deck-boot-indeterminate { to { background-position: -190% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .deck-boot-screen progress:indeterminate { animation: none; }
 }
 .deck-boot-screen [data-deck-boot-label] { color: #adb3c4; font-size: .75rem; }
 
@@ -51,21 +89,32 @@ html.deck-v251-booting .deck-boot-screen {
 </head>
 <body>
 <div class="deck-boot-screen" aria-label="Loading Deck of Many Brews">
-  <img src="./icons/icon-192.png" alt="" width="192" height="192">
-  <strong>Deck of Many Brews</strong>
-  <progress aria-label="Preparing the hosted app"></progress>
+  <img src="./icons/loading-1024.png" alt="" width="1024" height="1024">
+  <h1 class="deck-boot-title">Deck of Many Brews</h1>
+  <progress id="deckLaunchProgress" aria-label="Preparing the hosted app"></progress>
   <span role="status" id="deckLaunchStatus">Preparing the app</span>
-  <form class="deck-launch-form" action="./app-c16c8105e100f4b1ac7ce531c5f7c7c5af489fb12cad71eb4ad599fcd4663c79.html" hidden>
+  <form class="deck-launch-form" action="./app-369fdb25cb4ac750d8ebe624f0e26404a5912b443a9f49be3e8a8d5e3888d17c.html" hidden>
     <button type="submit">Open online</button>
   </form>
   <noscript>Enable JavaScript to open Deck of Many Brews.</noscript>
 </div>
 <script>
 (() => {
-  const direct = () => location.replace("./app-c16c8105e100f4b1ac7ce531c5f7c7c5af489fb12cad71eb4ad599fcd4663c79.html");
+  const direct = () => location.replace("./app-369fdb25cb4ac750d8ebe624f0e26404a5912b443a9f49be3e8a8d5e3888d17c.html");
   const workers = navigator.serviceWorker;
   if (!workers) { direct(); return; }
   let navigating = false;
+  const progress = document.getElementById('deckLaunchProgress');
+  const status = document.getElementById('deckLaunchStatus');
+  const revision = "v602-r1";
+  workers.addEventListener('message', ({data}) => {
+    if (data?.type !== 'BOOT_CACHE_PROGRESS' || data.revision !== revision || navigating) return;
+    if (!Number.isInteger(data.done) || !Number.isInteger(data.total) || data.total < 1 ||
+        data.done < 0 || data.done > data.total || data.done < progress.value) return;
+    progress.max = data.total + 1;
+    progress.value = data.done;
+    status.textContent = data.done === data.total ? 'Opening the app' : 'Preparing offline files';
+  });
   const open = () => {
     if (navigating) return;
     navigating = true;
@@ -75,7 +124,7 @@ html.deck-v251-booting .deck-boot-screen {
   workers.addEventListener('controllerchange', open, {once: true});
   const offerDirect = () => {
     document.querySelector('.deck-launch-form').hidden = false;
-    document.getElementById('deckLaunchStatus').textContent = 'Offline setup is taking longer than expected.';
+    status.textContent = 'Offline setup is taking longer than expected.';
   };
   setTimeout(offerDirect, 12000);
   workers.register('./service-worker.js', {scope: './'}).then(registration => {

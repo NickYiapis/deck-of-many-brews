@@ -1,19 +1,19 @@
 'use strict';
-const RELEASE = "v545-r1";
-const AI_RUNTIME_CACHE = "deck-ai-runtime-v545";
+const RELEASE = "v602-r1";
+const AI_RUNTIME_CACHE = "deck-ai-runtime-v602";
 const ARTWORK_CACHE = "deck-of-many-brews-v533";
 const ROOT = self.registration.scope;
 const PREFIX = 'deck-hosted:' + ROOT + ':';
 const CACHE = PREFIX + RELEASE;
 const CORE_CACHE = 'deck-core:' + ROOT;
 const REFERENCE = new URL("./reference-b5b1dd5403655d8660fcf646197f641dc17b7ece939ae97823b1ad1d3d058c3e.json", ROOT).href;
-const APP = new URL("./app-c16c8105e100f4b1ac7ce531c5f7c7c5af489fb12cad71eb4ad599fcd4663c79.html", ROOT).href;
-const CORE = new Set(["./app-c16c8105e100f4b1ac7ce531c5f7c7c5af489fb12cad71eb4ad599fcd4663c79.html","./core-0308d2e10fcaa30f15399160fe48b6e34f3b4143fc2afae2be22b081adf39dad.js","./core-1fcae95fa80510eefe1fb08023424a066f94e7ad9884410988c8da2678c8b4e5.js","./core-2f3d00c4556708ad9a91481f494bc8fb56cbe04927981d9e3eabfe5557f03119.js","./core-4fcb6f2457b4ab0f8404171e9528713e56694cf0c44063e904a97f1037c0ffdf.js","./core-56bef88e5d085608869786ad0e7ef037d472b7ebfacd6ad64951af54e749afe9.js","./core-69f169fd12f691b5a535b7a05c0b0877e85b9731ad2fd526e5311425ae373f9b.js","./core-6d2e8afc9f8a38ddb42f0df5eaab5ccb7c21b91ef6380722e6ff19e26b2260a3.js","./core-793b08dab1e908c82a4eac860f7f0e523890ba15ab8eaf3d044fa75e42d2c529.js","./core-79f80335e91b890067de8e37e3cbf1c7efafe124baf3aec9481edffa190fad6e.js","./core-8610c45e566c88c2cda257f2e596726e43b7026d2209036834cad6b8b4521365.js","./core-876a326cedec7e86b2244026fc3b08b894d538385ed1321b8e162ffbb808ebc1.js","./core-93e08f4c75dfb4146d760e4eee620de1a78fb4756361f30ab8f102783a4a402f.js","./core-9450185ba218a97679469b43b48eec637636fb14cad8d38657fe30cfec24e389.js","./core-b8f84599de462d959866cbb9f6e32468b6828ee2467e2dcb2db838559d6e489e.js","./core-c42222ab0d94e3d1fc2c3b2e128b80199ecc789c0d2b37185bce54fa2357d6c1.js","./core-c6a37a553777e6c0fd7ea3d7825a5b95f11c4f1d81f70721be0bd19fe7d7c59c.js","./core-d6f63de5d8811c50c08335c976275033f663514be3aa19707f6c7d03e3c58edd.js","./core-d86589c7def66051a0b33c18145074895cffd911cfde2969b087de0e4b7c230b.css","./core-fb2df19b9d9626252cafd0ebeba4e9acb47c47d06088d1f43f26b5203ac470c7.js"].map(path => new URL(path, ROOT).href));
+const APP = new URL("./app-369fdb25cb4ac750d8ebe624f0e26404a5912b443a9f49be3e8a8d5e3888d17c.html", ROOT).href;
+const CORE = new Set(["./app-369fdb25cb4ac750d8ebe624f0e26404a5912b443a9f49be3e8a8d5e3888d17c.html","./core-0be8c46bc7183cf46d8b475785e63dce149f3144a80d148a0f7fc2d29080f91d.js","./core-0ec76ce40ad2d1673eda14c7ccd72dd1696f262f1239ee7e5a4987df933c5a3d.js","./core-1b7c01c722f8c17dab98126228d49b66cd3d15b41d007d25c02bc3f2e1723bf6.js","./core-2ed2e39aed93d5a8c5ff48b95b25f58ccc173996c3789b9c7a45ec29fee852c0.css","./core-2f3d00c4556708ad9a91481f494bc8fb56cbe04927981d9e3eabfe5557f03119.js","./core-5ae0b213c19c21c0691713edc60c690d0e284c8262ecab733c3db3ceae4b2f97.js","./core-6099982d2f994841264d24831c517574dc724784a7c3e9a944a2e31ce4ea790c.js","./core-7ce4f2fd035124063b79e89f0cd0587de91466093c946af2e302d4bcebc3f9c7.js","./core-90b85ec5653a9343a061a4058f0a3b5a5b8c37f4693274948884fe659611b203.js","./core-9450185ba218a97679469b43b48eec637636fb14cad8d38657fe30cfec24e389.js","./core-a62e3cb67be5672af97ffd53d6096df249c40dc480aa6aa507026c9562b9b4fc.js","./core-b3bf05a4610e63494d7f7aca983ecb0b8f085d37f6feac7132c55d482b7468ad.js","./core-c42222ab0d94e3d1fc2c3b2e128b80199ecc789c0d2b37185bce54fa2357d6c1.js","./core-cf36b12fb840055fd76d5601ca519b7a6ce98ac004fa092e1e1909ec6b52ef3c.js","./core-d5f28b3d434d7118b66e48b037c872aa3a01a1c38bc2a58872eb1dca10a05023.js","./core-e007580bcdd7bc589b06bd3780fff6ce7decdf89aad6bb4997fc645944f624bd.js","./core-e33d26f7e6a619d414604300d1245dfef75f18324d17243483421fd7af7dbc42.js","./core-f7db0ab932128dfbaf57a65f9aee0d9cba40bbae2b62e559786d0114b7e57fe6.js","./core-fb2df19b9d9626252cafd0ebeba4e9acb47c47d06088d1f43f26b5203ac470c7.js","./core-fd8249dac0253a43bf7166c5577969015097b2bc977b2266130c9a3e9e1e4853.js"].map(path => new URL(path, ROOT).href));
 const INDEX = new URL('./index.html', ROOT).href;
 const VERSION = new URL('./version.json', ROOT).href;
 const ARTWORK_LIST = new URL('./artwork-list.json', ROOT).href;
 const ARTWORK_SIZES = new URL('./artwork-sizes.json', ROOT).href;
-const SUPPORT = new Set(['./manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png']
+const SUPPORT = new Set(['./manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/loading-1024.png', './fonts/playfair-display-title.woff']
   .map(path => new URL(path, ROOT).href));
 const IMAGE = /^artwork\/art-([a-f0-9]{64})\.(webp|png)$/;
 const HASH = /-([a-f0-9]{64})\.(css|js|html|webp|png|json)$/;
@@ -48,23 +48,45 @@ async function serveImmutable(cacheName, url) {
   return response;
 }
 
-async function prepareRelease({full=false}={}) {
+function notifyBootProgress(done, total) {
+  return self.clients.matchAll({type:'window', includeUncontrolled:true}).then(clients => {
+    for (const client of clients) {
+      if (client.url.startsWith(ROOT)) client.postMessage({type:'BOOT_CACHE_PROGRESS', revision:RELEASE, done, total});
+    }
+  }).catch(() => {});
+}
+
+async function prepareRelease({full=false, boot=false}={}) {
   const metadata = await required(VERSION, {cache:'no-store'});
   const published = await metadata.clone().json();
   if (published.hostingRevision !== RELEASE || new URL(published.app, ROOT).href !== APP) {
     throw Error('Offline files are from a different release');
   }
+  const updating=(await caches.keys()).some(key=>key.startsWith(PREFIX)&&key!==CACHE);
+  const files = [...CORE];
+  if (full || updating) files.push(REFERENCE);
+  const total = SUPPORT.size + files.length + 2;
+  let done = 1;
+  const report = () => boot ? notifyBootProgress(done, total) : undefined;
+  await report();
   const release = await caches.open(CACHE);
-  for (const url of SUPPORT) await release.put(url, await required(url, {cache:'force-cache'}));
+  for (const url of SUPPORT) {
+    await release.put(url, await required(url, {cache:'reload'}));
+    done++;
+    await report();
+  }
   const core = await caches.open(CORE_CACHE);
   // Consume every response as it arrives so an open stream cannot block other requests.
-  const files = [...CORE];
   for (let start = 0; start < files.length; start += 4) {
-    await Promise.all(files.slice(start, start + 4).map(url => saveImmutable(core, url)));
+    await Promise.all(files.slice(start, start + 4).map(async url => {
+      await saveImmutable(core, url);
+      done++;
+      await report();
+    }));
   }
-  const updating=(await caches.keys()).some(key=>key.startsWith(PREFIX)&&key!==CACHE);
-  if(full||updating)await saveImmutable(core,REFERENCE);
   await release.put(VERSION, metadata);
+  done++;
+  await report();
 }
 
 let artworkWork;
@@ -99,7 +121,10 @@ async function storageStatus(){
     await release.put(ARTWORK_SIZES,manifest.clone());
   }catch(_){}
   const sizes=manifest?await manifest.json():{};
-  const saved=artKeys.filter(request=>IMAGE.test(request.url.slice(ROOT.length)));
+  const saved=artKeys.filter(request=>{
+    const path=request.url.slice(ROOT.length);
+    return manifest?Object.hasOwn(sizes,'./'+path):IMAGE.test(path);
+  });
   let aiBytes=0,gemmaReady=false;
   const cacheNames=await caches.keys();
   const gemmaCache="deck-gemma-v533"+':'+ROOT;
@@ -141,7 +166,7 @@ async function activate(){
   for(const key of previous)await caches.delete(key);
   await self.clients.claim();
 }
-self.addEventListener('install', event => event.waitUntil(prepareRelease()));
+self.addEventListener('install', event => event.waitUntil(prepareRelease({boot:true})));
 // The app's existing update confirmation controls activation.
 self.addEventListener('activate', event => event.waitUntil(activate()));
 
