@@ -6,7 +6,7 @@
   "lang": "en",
   "start_url": "./",
   "scope": "./",
-  "display": "fullscreen",
+  "display": "standalone",
   "orientation": "portrait",
   "background_color": "#090b12",
   "theme_color": "#090b12",
