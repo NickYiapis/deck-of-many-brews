@@ -1,14 +1,14 @@
 <!doctype html>
-<html class="deck-v251-booting" lang="en" data-app-version="v618">
+<html class="deck-v251-booting" lang="en" data-app-version="v619">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=contain">
 <meta name="theme-color" content="#090b12">
-<meta name="app-version" content="v618">
+<meta name="app-version" content="v619">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
-<title>Deck of Many Brews v618 — Arcane Edition</title>
+<title>Deck of Many Brews v619 — Arcane Edition</title>
 <style>@font-face {
   font-family: "Deck Title Serif";
   src: url("./fonts/playfair-display-title.woff") format("woff");
@@ -93,20 +93,20 @@ html.deck-v251-booting .deck-boot-screen {
   <h1 class="deck-boot-title">Deck of Many Brews</h1>
   <progress id="deckLaunchProgress" aria-label="Preparing the hosted app"></progress>
   <span role="status" id="deckLaunchStatus">Preparing the app</span>
-  <form class="deck-launch-form" action="./app-414cbaad060742eb4b60441ee369817490e0dd8422e2400de06ae09407886fb8.html" hidden>
+  <form class="deck-launch-form" action="./app-6a28ebb18730b37ef2523c1cadc49fbea31c0f96d2d0ea3a791e1e82b5cce600.html" hidden>
     <button type="submit">Open online</button>
   </form>
   <noscript>Enable JavaScript to open Deck of Many Brews.</noscript>
 </div>
 <script>
 (() => {
-  const direct = () => location.replace("./app-414cbaad060742eb4b60441ee369817490e0dd8422e2400de06ae09407886fb8.html");
+  const direct = () => location.replace("./app-6a28ebb18730b37ef2523c1cadc49fbea31c0f96d2d0ea3a791e1e82b5cce600.html");
   const workers = navigator.serviceWorker;
   if (!workers) { direct(); return; }
   let navigating = false;
   const progress = document.getElementById('deckLaunchProgress');
   const status = document.getElementById('deckLaunchStatus');
-  const revision = "v618-r1";
+  const revision = "v619-r1";
   workers.addEventListener('message', ({data}) => {
     if (data?.type !== 'BOOT_CACHE_PROGRESS' || data.revision !== revision || navigating) return;
     if (!Number.isInteger(data.done) || !Number.isInteger(data.total) || data.total < 1 ||
