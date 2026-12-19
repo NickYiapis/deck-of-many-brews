@@ -1,5 +1,5 @@
 {
-  "version": "v617",
+  "version": "v618",
   "model": "EmbeddingGemma2 text 0.27B",
   "revision": "daa72c51243991dfcaf9f9137d2c573d8f7790c0",
   "dimensions": 768,
