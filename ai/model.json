@@ -1,5 +1,5 @@
 {
-  "version": "v621",
+  "version": "v623",
   "model": "EmbeddingGemma2 text 0.27B",
   "revision": "daa72c51243991dfcaf9f9137d2c573d8f7790c0",
   "dimensions": 768,
@@ -22,22 +22,22 @@
     {
       "id": "ensnaring-strike-l1",
       "edition": "app",
-      "signature": "493810e946f23dd9"
+      "signature": "7a3419e683a7757e"
     },
     {
       "id": "hail-of-thorns-l1",
       "edition": "app",
-      "signature": "2987fb5f558b24c7"
+      "signature": "33544d6589c3316f"
     },
     {
       "id": "inflict-wounds-l1",
       "edition": "app",
-      "signature": "4a32476cd813fc68"
+      "signature": "d650befe8630d446"
     },
     {
       "id": "ray-of-sickness-l1",
       "edition": "app",
-      "signature": "1b86250ef4ba076a"
+      "signature": "458fb91d3f25e237"
     },
     {
       "id": "crusader-s-mantle-l2",
@@ -67,12 +67,12 @@
     {
       "id": "lightning-arrow-l3",
       "edition": "app",
-      "signature": "f24ba8afd9f0fa7d"
+      "signature": "b089ebf8fde049c6"
     },
     {
       "id": "stinking-cloud-l3",
       "edition": "app",
-      "signature": "5e5bc47c9a1e0184"
+      "signature": "c82fd3b021108dc8"
     },
     {
       "id": "stoneskin-l3",
@@ -87,17 +87,32 @@
     {
       "id": "wind-wall-l3",
       "edition": "app",
-      "signature": "8878e10124772ef9"
+      "signature": "2fdc23898ff233bf"
     },
     {
       "id": "control-water-l4",
       "edition": "app",
-      "signature": "7cda0cd0305e9518"
+      "signature": "c445536e5f52fdc"
+    },
+    {
+      "id": "control-water-l4",
+      "edition": "app",
+      "signature": "c445536e5f52fdc"
+    },
+    {
+      "id": "control-water-l4",
+      "edition": "app",
+      "signature": "c445536e5f52fdc"
+    },
+    {
+      "id": "control-water-l4",
+      "edition": "app",
+      "signature": "c445536e5f52fdc"
     },
     {
       "id": "evard-s-black-tentacle-l4",
       "edition": "app",
-      "signature": "d3ae5aae5cea2be8"
+      "signature": "3054cc47adeace19"
     },
     {
       "id": "fount-of-moonlight-l4",
@@ -107,17 +122,17 @@
     {
       "id": "grasping-vine-l4",
       "edition": "app",
-      "signature": "33f1754489bf55ba"
+      "signature": "d359d0cb6e21b6a5"
     },
     {
       "id": "grasping-vine-l4",
       "edition": "app",
-      "signature": "33f1754489bf55ba"
+      "signature": "d359d0cb6e21b6a5"
     },
     {
       "id": "cloudkill-l5",
       "edition": "app",
-      "signature": "c6448327831f196d"
+      "signature": "87235ef22298b72"
     },
     {
       "id": "insect-plague-l5",
@@ -137,12 +152,12 @@
     {
       "id": "wall-of-stone-l5",
       "edition": "app",
-      "signature": "467cbff849e2ac50"
+      "signature": "eadcaccacecba48"
     },
     {
       "id": "wall-of-stone-l5",
       "edition": "app",
-      "signature": "467cbff849e2ac50"
+      "signature": "eadcaccacecba48"
     },
     {
       "id": "yolande-s-regal-presence-l5",
@@ -182,22 +197,22 @@
     {
       "id": "wall-of-ice-l6",
       "edition": "app",
-      "signature": "edbf6a5852419824"
+      "signature": "718747f6917d7070"
     },
     {
       "id": "wall-of-ice-l6",
       "edition": "app",
-      "signature": "edbf6a5852419824"
+      "signature": "718747f6917d7070"
     },
     {
       "id": "delayed-blast-fireball-l7",
       "edition": "app",
-      "signature": "f421377bc92dd7e9"
+      "signature": "949f9434b741fe86"
     },
     {
       "id": "delayed-blast-fireball-l7",
       "edition": "app",
-      "signature": "f421377bc92dd7e9"
+      "signature": "949f9434b741fe86"
     },
     {
       "id": "fire-storm-l7",
@@ -207,17 +222,22 @@
     {
       "id": "mordenkainen-s-sword-l7",
       "edition": "app",
-      "signature": "d8a10ac84c1044e4"
+      "signature": "a4dd7a2914b26e1f"
     },
     {
       "id": "prismatic-spray-l7",
       "edition": "app",
-      "signature": "b0fde2381400419a"
+      "signature": "4257cf0ada728654"
+    },
+    {
+      "id": "prismatic-spray-l7",
+      "edition": "app",
+      "signature": "4257cf0ada728654"
     },
     {
       "id": "incendiary-cloud-l8",
       "edition": "app",
-      "signature": "116c50b4105e54da"
+      "signature": "8256cb44df782df4"
     },
     {
       "id": "sunburst-l8",
@@ -227,7 +247,7 @@
     {
       "id": "weird-l9",
       "edition": "app",
-      "signature": "54ee280156363b87"
+      "signature": "52f4ccb2c83d0f56"
     },
     {
       "id": "bleeding",
@@ -237,22 +257,22 @@
     {
       "id": "feebleminded",
       "edition": "app",
-      "signature": "a6aa98ffae650777"
+      "signature": "1ef7c4e474d8bc48"
     },
     {
       "id": "soaked",
       "edition": "app",
-      "signature": "547a4ff492aa3e1a"
+      "signature": "e109c1c052432258"
     },
     {
       "id": "chilled",
       "edition": "app",
-      "signature": "5917caf2e08a78b2"
+      "signature": "7e21f7d129db0383"
     },
     {
       "id": "frozen",
       "edition": "app",
-      "signature": "18c0fc1786ffd4ff"
+      "signature": "9a0696e03801ab12"
     },
     {
       "id": "corroded",
@@ -262,12 +282,12 @@
     {
       "id": "sapped",
       "edition": "app",
-      "signature": "502bd168e6c58a4"
+      "signature": "9eaf428b1718ee9"
     },
     {
       "id": "burning",
       "edition": "app",
-      "signature": "9604722b87769427"
+      "signature": "cb3c458c162ade6"
     },
     {
       "id": "sharp-stake",
@@ -597,7 +617,7 @@
     {
       "id": "brace-up-i",
       "edition": "app",
-      "signature": "411cde5dd6e0bf79"
+      "signature": "a52b21a9c5977c7b"
     },
     {
       "id": "battle-ready-i",
@@ -622,7 +642,7 @@
     {
       "id": "grim-survivor-i",
       "edition": "app",
-      "signature": "c2bc12ce49a57da0"
+      "signature": "ad648bc3354f422d"
     },
     {
       "id": "hand-to-hand-i",
@@ -850,56 +870,6 @@
       "signature": "bb283f1fcadaddff"
     },
     {
-      "id": "bountiful-luck",
-      "edition": "app",
-      "signature": "3bf48fda7321a2d8"
-    },
-    {
-      "id": "dragon-hide",
-      "edition": "app",
-      "signature": "e47fdf9f85f535d7"
-    },
-    {
-      "id": "elven-accuracy",
-      "edition": "app",
-      "signature": "93b2c872c9e9d564"
-    },
-    {
-      "id": "fey-teleportation",
-      "edition": "app",
-      "signature": "3af1fce498cc17c4"
-    },
-    {
-      "id": "flames-of-phlegethos",
-      "edition": "app",
-      "signature": "ea9a902e714ecde8"
-    },
-    {
-      "id": "infernal-constitution",
-      "edition": "app",
-      "signature": "2b5e47bf1a5a2a5"
-    },
-    {
-      "id": "second-chance",
-      "edition": "app",
-      "signature": "d59c779e3fec7cd8"
-    },
-    {
-      "id": "guile-of-the-cloud-giant",
-      "edition": "app",
-      "signature": "e31d2bf2f52c6fea"
-    },
-    {
-      "id": "strike-of-the-giants",
-      "edition": "app",
-      "signature": "c4e54c7df0ffe787"
-    },
-    {
-      "id": "vigor-of-the-hill-giant",
-      "edition": "app",
-      "signature": "ac68b6344b750eca"
-    },
-    {
       "id": "blind-warrior",
       "edition": "app",
       "signature": "5af130645d4e10d8"
@@ -926,23 +896,23 @@
     },
     {
       "id": "dnd-acidarrow",
-      "edition": "2014",
-      "signature": "d4a939b3fc8c5d23"
-    },
-    {
-      "id": "dnd-acidarrow",
       "edition": "2024",
       "signature": "42c2f092792ed71a"
     },
     {
-      "id": "dnd-acidsplash",
+      "id": "dnd-acidarrow",
       "edition": "2014",
-      "signature": "79d8e6c980cc65c3"
+      "signature": "d4a939b3fc8c5d23"
     },
     {
       "id": "dnd-acidsplash",
       "edition": "2024",
-      "signature": "ad2c57131c2de5eb"
+      "signature": "1b321146c4446ff2"
+    },
+    {
+      "id": "dnd-acidsplash",
+      "edition": "2014",
+      "signature": "28adcd8dad1ac9a"
     },
     {
       "id": "dnd-aganazzarsscorcher",
@@ -951,13 +921,13 @@
     },
     {
       "id": "dnd-aid",
-      "edition": "2014",
-      "signature": "efe90b6b2e540715"
+      "edition": "2024",
+      "signature": "eac50f37c7df1f5b"
     },
     {
       "id": "dnd-aid",
-      "edition": "2024",
-      "signature": "aedb82208ba012e2"
+      "edition": "2014",
+      "signature": "cbbc3e3ebb538d14"
     },
     {
       "id": "dnd-airbubble",
@@ -966,33 +936,33 @@
     },
     {
       "id": "dnd-alarm",
-      "edition": "2014",
-      "signature": "3397a506ed5dfa0"
+      "edition": "2024",
+      "signature": "4f91ef6ba71ca0e1"
     },
     {
       "id": "dnd-alarm",
+      "edition": "2014",
+      "signature": "25113a17a726c139"
+    },
+    {
+      "id": "dnd-alterself",
       "edition": "2024",
-      "signature": "59607518635787d8"
+      "signature": "d6927713bff97ccd"
+    },
+    {
+      "id": "dnd-alterself",
+      "edition": "2024",
+      "signature": "d6927713bff97ccd"
     },
     {
       "id": "dnd-alterself",
       "edition": "2014",
-      "signature": "b87414c220d80026"
+      "signature": "90c977536924587f"
     },
     {
       "id": "dnd-alterself",
       "edition": "2014",
-      "signature": "b87414c220d80026"
-    },
-    {
-      "id": "dnd-alterself",
-      "edition": "2024",
-      "signature": "6e492beeaa476014"
-    },
-    {
-      "id": "dnd-alterself",
-      "edition": "2024",
-      "signature": "6e492beeaa476014"
+      "signature": "90c977536924587f"
     },
     {
       "id": "dnd-alustrielsmooncloak",
@@ -1001,23 +971,13 @@
     },
     {
       "id": "dnd-animalfriendship",
-      "edition": "2014",
-      "signature": "9ec18b09ee97fd99"
-    },
-    {
-      "id": "dnd-animalfriendship",
       "edition": "2024",
       "signature": "acfc8781b2964651"
     },
     {
-      "id": "dnd-animalmessenger",
+      "id": "dnd-animalfriendship",
       "edition": "2014",
-      "signature": "1adf1a2a4cf0b70"
-    },
-    {
-      "id": "dnd-animalmessenger",
-      "edition": "2014",
-      "signature": "1adf1a2a4cf0b70"
+      "signature": "9ec18b09ee97fd99"
     },
     {
       "id": "dnd-animalmessenger",
@@ -1030,14 +990,19 @@
       "signature": "d709c6f34235014f"
     },
     {
-      "id": "dnd-animalshapes",
+      "id": "dnd-animalmessenger",
       "edition": "2014",
-      "signature": "870dff10b7a87fb6"
+      "signature": "1adf1a2a4cf0b70"
+    },
+    {
+      "id": "dnd-animalmessenger",
+      "edition": "2014",
+      "signature": "1adf1a2a4cf0b70"
     },
     {
       "id": "dnd-animalshapes",
-      "edition": "2014",
-      "signature": "870dff10b7a87fb6"
+      "edition": "2024",
+      "signature": "ee9e62a0459cadac"
     },
     {
       "id": "dnd-animalshapes",
@@ -1046,18 +1011,13 @@
     },
     {
       "id": "dnd-animalshapes",
-      "edition": "2024",
-      "signature": "ee9e62a0459cadac"
+      "edition": "2014",
+      "signature": "870dff10b7a87fb6"
     },
     {
-      "id": "dnd-animatedead",
+      "id": "dnd-animalshapes",
       "edition": "2014",
-      "signature": "13dff6ec14ea2632"
-    },
-    {
-      "id": "dnd-animatedead",
-      "edition": "2014",
-      "signature": "13dff6ec14ea2632"
+      "signature": "870dff10b7a87fb6"
     },
     {
       "id": "dnd-animatedead",
@@ -1070,34 +1030,49 @@
       "signature": "905f2c02a5e89ec4"
     },
     {
-      "id": "dnd-animateobjects",
+      "id": "dnd-animatedead",
       "edition": "2014",
-      "signature": "793bd020465bdc88"
+      "signature": "13dff6ec14ea2632"
     },
     {
-      "id": "dnd-animateobjects",
+      "id": "dnd-animatedead",
       "edition": "2014",
-      "signature": "793bd020465bdc88"
-    },
-    {
-      "id": "dnd-animateobjects",
-      "edition": "2014",
-      "signature": "793bd020465bdc88"
+      "signature": "13dff6ec14ea2632"
     },
     {
       "id": "dnd-animateobjects",
       "edition": "2024",
-      "signature": "b96a19d46c00a2f"
+      "signature": "97d328a49f4463b6"
     },
     {
       "id": "dnd-animateobjects",
       "edition": "2024",
-      "signature": "b96a19d46c00a2f"
+      "signature": "97d328a49f4463b6"
     },
     {
       "id": "dnd-animateobjects",
       "edition": "2024",
-      "signature": "b96a19d46c00a2f"
+      "signature": "97d328a49f4463b6"
+    },
+    {
+      "id": "dnd-animateobjects",
+      "edition": "2014",
+      "signature": "9b72c149c905e491"
+    },
+    {
+      "id": "dnd-animateobjects",
+      "edition": "2014",
+      "signature": "9b72c149c905e491"
+    },
+    {
+      "id": "dnd-animateobjects",
+      "edition": "2014",
+      "signature": "9b72c149c905e491"
+    },
+    {
+      "id": "dnd-animateobjects",
+      "edition": "2014",
+      "signature": "9b72c149c905e491"
     },
     {
       "id": "dnd-antagonize",
@@ -1106,33 +1081,13 @@
     },
     {
       "id": "dnd-antilifeshell",
-      "edition": "2014",
-      "signature": "6d8aea8aa27ccfa8"
-    },
-    {
-      "id": "dnd-antilifeshell",
       "edition": "2024",
       "signature": "f0b3779d240ae07"
     },
     {
-      "id": "dnd-antimagicfield",
+      "id": "dnd-antilifeshell",
       "edition": "2014",
-      "signature": "987c93f930acb70b"
-    },
-    {
-      "id": "dnd-antimagicfield",
-      "edition": "2014",
-      "signature": "987c93f930acb70b"
-    },
-    {
-      "id": "dnd-antimagicfield",
-      "edition": "2014",
-      "signature": "987c93f930acb70b"
-    },
-    {
-      "id": "dnd-antimagicfield",
-      "edition": "2014",
-      "signature": "987c93f930acb70b"
+      "signature": "6d8aea8aa27ccfa8"
     },
     {
       "id": "dnd-antimagicfield",
@@ -1140,19 +1095,24 @@
       "signature": "68289fe2f62a9e5e"
     },
     {
-      "id": "dnd-antipathysympathy",
+      "id": "dnd-antimagicfield",
       "edition": "2014",
-      "signature": "36c8ccfb59aef61f"
+      "signature": "987c93f930acb70b"
     },
     {
-      "id": "dnd-antipathysympathy",
+      "id": "dnd-antimagicfield",
       "edition": "2014",
-      "signature": "36c8ccfb59aef61f"
+      "signature": "987c93f930acb70b"
     },
     {
-      "id": "dnd-antipathysympathy",
+      "id": "dnd-antimagicfield",
       "edition": "2014",
-      "signature": "36c8ccfb59aef61f"
+      "signature": "987c93f930acb70b"
+    },
+    {
+      "id": "dnd-antimagicfield",
+      "edition": "2014",
+      "signature": "987c93f930acb70b"
     },
     {
       "id": "dnd-antipathysympathy",
@@ -1163,6 +1123,21 @@
       "id": "dnd-antipathysympathy",
       "edition": "2024",
       "signature": "7faea3d6877e8956"
+    },
+    {
+      "id": "dnd-antipathysympathy",
+      "edition": "2014",
+      "signature": "88c4c2be905274a6"
+    },
+    {
+      "id": "dnd-antipathysympathy",
+      "edition": "2014",
+      "signature": "88c4c2be905274a6"
+    },
+    {
+      "id": "dnd-antipathysympathy",
+      "edition": "2014",
+      "signature": "88c4c2be905274a6"
     },
     {
       "id": "dnd-apotheosis",
@@ -1171,18 +1146,13 @@
     },
     {
       "id": "dnd-arcaneeye",
-      "edition": "2014",
-      "signature": "6b32a0a03c91a420"
+      "edition": "2024",
+      "signature": "4b376b1389417ee1"
     },
     {
       "id": "dnd-arcaneeye",
-      "edition": "2024",
-      "signature": "c3108b545f7ac658"
-    },
-    {
-      "id": "dnd-arcanegate",
       "edition": "2014",
-      "signature": "c21d915bde7b66fd"
+      "signature": "6fdfa02d43900db9"
     },
     {
       "id": "dnd-arcanegate",
@@ -1190,64 +1160,69 @@
       "signature": "1d1f82cb7dc7e791"
     },
     {
-      "id": "dnd-arcanehand",
+      "id": "dnd-arcanegate",
       "edition": "2014",
-      "signature": "3537e749c7db8623"
-    },
-    {
-      "id": "dnd-arcanehand",
-      "edition": "2014",
-      "signature": "3537e749c7db8623"
-    },
-    {
-      "id": "dnd-arcanehand",
-      "edition": "2014",
-      "signature": "3537e749c7db8623"
-    },
-    {
-      "id": "dnd-arcanehand",
-      "edition": "2014",
-      "signature": "3537e749c7db8623"
+      "signature": "c21d915bde7b66fd"
     },
     {
       "id": "dnd-arcanehand",
       "edition": "2024",
-      "signature": "cd5248814001377f"
+      "signature": "e62a3f5afafb7646"
     },
     {
       "id": "dnd-arcanehand",
       "edition": "2024",
-      "signature": "cd5248814001377f"
+      "signature": "e62a3f5afafb7646"
     },
     {
       "id": "dnd-arcanehand",
       "edition": "2024",
-      "signature": "cd5248814001377f"
+      "signature": "e62a3f5afafb7646"
+    },
+    {
+      "id": "dnd-arcanehand",
+      "edition": "2014",
+      "signature": "2cafdb2f8fef12bb"
+    },
+    {
+      "id": "dnd-arcanehand",
+      "edition": "2014",
+      "signature": "2cafdb2f8fef12bb"
+    },
+    {
+      "id": "dnd-arcanehand",
+      "edition": "2014",
+      "signature": "2cafdb2f8fef12bb"
+    },
+    {
+      "id": "dnd-arcanehand",
+      "edition": "2014",
+      "signature": "2cafdb2f8fef12bb"
+    },
+    {
+      "id": "dnd-arcanelock",
+      "edition": "2024",
+      "signature": "d3a168fa6d0f5190"
     },
     {
       "id": "dnd-arcanelock",
       "edition": "2014",
-      "signature": "42efdd07972c61a3"
-    },
-    {
-      "id": "dnd-arcanelock",
-      "edition": "2024",
-      "signature": "90d62aff9be47989"
+      "signature": "b1c534f6f84904fa"
     },
     {
       "id": "dnd-arcanepulse",
       "edition": "2024",
-      "signature": "ca2334aea3ecd524"
-    },
-    {
-      "id": "dnd-arcanesword",
-      "edition": "2014",
-      "signature": "864098f61a759ada"
+      "signature": "fc362e506e2f50de"
     },
     {
       "id": "dnd-arcanesword",
       "edition": "2024",
       "signature": "cc2b2b4c2d330a9a"
+    },
+    {
+      "id": "dnd-arcanesword",
+      "edition": "2014",
+      "signature": "864098f61a759ada"
     },
     {
       "id": "dnd-arcanevigor",
@@ -1256,23 +1231,18 @@
     },
     {
       "id": "dnd-arcanistsmagicaura",
-      "edition": "2014",
-      "signature": "7f41d134d476a09a"
-    },
-    {
-      "id": "dnd-arcanistsmagicaura",
-      "edition": "2014",
-      "signature": "7f41d134d476a09a"
-    },
-    {
-      "id": "dnd-arcanistsmagicaura",
       "edition": "2024",
       "signature": "a89a79834cb9858b"
     },
     {
-      "id": "dnd-armorofagathys",
+      "id": "dnd-arcanistsmagicaura",
       "edition": "2014",
-      "signature": "3ed1169b2c755017"
+      "signature": "7f41d134d476a09a"
+    },
+    {
+      "id": "dnd-arcanistsmagicaura",
+      "edition": "2014",
+      "signature": "7f41d134d476a09a"
     },
     {
       "id": "dnd-armorofagathys",
@@ -1280,14 +1250,19 @@
       "signature": "9bd0fbbbb92ce597"
     },
     {
-      "id": "dnd-armsofhadar",
+      "id": "dnd-armorofagathys",
       "edition": "2014",
-      "signature": "559ca8c5158f18f"
+      "signature": "3ed1169b2c755017"
     },
     {
       "id": "dnd-armsofhadar",
       "edition": "2024",
       "signature": "96a9eb072643ac11"
+    },
+    {
+      "id": "dnd-armsofhadar",
+      "edition": "2014",
+      "signature": "559ca8c5158f18f"
     },
     {
       "id": "dnd-ashardalonsstride",
@@ -1301,21 +1276,6 @@
     },
     {
       "id": "dnd-astralprojection",
-      "edition": "2014",
-      "signature": "ee507b3bcfebe919"
-    },
-    {
-      "id": "dnd-astralprojection",
-      "edition": "2014",
-      "signature": "ee507b3bcfebe919"
-    },
-    {
-      "id": "dnd-astralprojection",
-      "edition": "2014",
-      "signature": "ee507b3bcfebe919"
-    },
-    {
-      "id": "dnd-astralprojection",
       "edition": "2024",
       "signature": "aa3a662329b89c05"
     },
@@ -1325,14 +1285,34 @@
       "signature": "aa3a662329b89c05"
     },
     {
-      "id": "dnd-augury",
+      "id": "dnd-astralprojection",
       "edition": "2014",
-      "signature": "64a2387b218f35f1"
+      "signature": "ee507b3bcfebe919"
+    },
+    {
+      "id": "dnd-astralprojection",
+      "edition": "2014",
+      "signature": "ee507b3bcfebe919"
+    },
+    {
+      "id": "dnd-astralprojection",
+      "edition": "2014",
+      "signature": "ee507b3bcfebe919"
     },
     {
       "id": "dnd-augury",
       "edition": "2024",
       "signature": "a4ee5d03b33649a5"
+    },
+    {
+      "id": "dnd-augury",
+      "edition": "2014",
+      "signature": "924efbe6b4b577ec"
+    },
+    {
+      "id": "dnd-augury",
+      "edition": "2014",
+      "signature": "924efbe6b4b577ec"
     },
     {
       "id": "dnd-auraofevasion",
@@ -1341,18 +1321,13 @@
     },
     {
       "id": "dnd-auraoflife",
-      "edition": "2014",
-      "signature": "33cc36114904effd"
-    },
-    {
-      "id": "dnd-auraoflife",
       "edition": "2024",
       "signature": "3369bf63b9bc16e9"
     },
     {
-      "id": "dnd-auraofpurity",
+      "id": "dnd-auraoflife",
       "edition": "2014",
-      "signature": "96119212c5d0125"
+      "signature": "33cc36114904effd"
     },
     {
       "id": "dnd-auraofpurity",
@@ -1360,9 +1335,9 @@
       "signature": "3880b11b59e62841"
     },
     {
-      "id": "dnd-auraofvitality",
+      "id": "dnd-auraofpurity",
       "edition": "2014",
-      "signature": "29d5a53c62183a5"
+      "signature": "96119212c5d0125"
     },
     {
       "id": "dnd-auraofvitality",
@@ -1370,14 +1345,19 @@
       "signature": "96e1bbb259cde7b"
     },
     {
-      "id": "dnd-awaken",
+      "id": "dnd-auraofvitality",
       "edition": "2014",
-      "signature": "d80c8c63cbbef58"
+      "signature": "29d5a53c62183a5"
     },
     {
       "id": "dnd-awaken",
       "edition": "2024",
       "signature": "507ee61811509a4"
+    },
+    {
+      "id": "dnd-awaken",
+      "edition": "2014",
+      "signature": "d80c8c63cbbef58"
     },
     {
       "id": "dnd-azurestrike",
@@ -1396,18 +1376,13 @@
     },
     {
       "id": "dnd-bane",
-      "edition": "2014",
-      "signature": "3269ede278832df0"
-    },
-    {
-      "id": "dnd-bane",
       "edition": "2024",
       "signature": "17048c78ef9b3e60"
     },
     {
-      "id": "dnd-banishingsmite",
+      "id": "dnd-bane",
       "edition": "2014",
-      "signature": "b0eaacc1c49accdd"
+      "signature": "3269ede278832df0"
     },
     {
       "id": "dnd-banishingsmite",
@@ -1415,14 +1390,9 @@
       "signature": "66b35969dd242601"
     },
     {
-      "id": "dnd-banishment",
+      "id": "dnd-banishingsmite",
       "edition": "2014",
-      "signature": "e7db14bba8f50b7"
-    },
-    {
-      "id": "dnd-banishment",
-      "edition": "2014",
-      "signature": "e7db14bba8f50b7"
+      "signature": "b0eaacc1c49accdd"
     },
     {
       "id": "dnd-banishment",
@@ -1430,9 +1400,14 @@
       "signature": "be240aabf9dcd9d7"
     },
     {
-      "id": "dnd-barkskin",
+      "id": "dnd-banishment",
       "edition": "2014",
-      "signature": "d814e625413b4b3f"
+      "signature": "e7db14bba8f50b7"
+    },
+    {
+      "id": "dnd-banishment",
+      "edition": "2014",
+      "signature": "e7db14bba8f50b7"
     },
     {
       "id": "dnd-barkskin",
@@ -1440,24 +1415,29 @@
       "signature": "30896ba5a6cc698d"
     },
     {
-      "id": "dnd-battlefamiliar",
-      "edition": "2024",
-      "signature": "38d21de112a72875"
-    },
-    {
-      "id": "dnd-battlefamiliar",
-      "edition": "2024",
-      "signature": "38d21de112a72875"
-    },
-    {
-      "id": "dnd-beaconofhope",
+      "id": "dnd-barkskin",
       "edition": "2014",
-      "signature": "a7b1da2fa3ec60d3"
+      "signature": "d814e625413b4b3f"
+    },
+    {
+      "id": "dnd-battlefamiliar",
+      "edition": "2024",
+      "signature": "38d21de112a72875"
+    },
+    {
+      "id": "dnd-battlefamiliar",
+      "edition": "2024",
+      "signature": "38d21de112a72875"
     },
     {
       "id": "dnd-beaconofhope",
       "edition": "2024",
       "signature": "d6878791d14a5b23"
+    },
+    {
+      "id": "dnd-beaconofhope",
+      "edition": "2014",
+      "signature": "a7b1da2fa3ec60d3"
     },
     {
       "id": "dnd-beastbond",
@@ -1466,13 +1446,13 @@
     },
     {
       "id": "dnd-beastsense",
-      "edition": "2014",
-      "signature": "48cfe2e06b5f63fe"
+      "edition": "2024",
+      "signature": "8e4e1254d9c18752"
     },
     {
       "id": "dnd-beastsense",
-      "edition": "2024",
-      "signature": "8e4e1254d9c18752"
+      "edition": "2014",
+      "signature": "48cfe2e06b5f63fe"
     },
     {
       "id": "dnd-befuddlement",
@@ -1481,16 +1461,6 @@
     },
     {
       "id": "dnd-bestowcurse",
-      "edition": "2014",
-      "signature": "e2ce45545c76c708"
-    },
-    {
-      "id": "dnd-bestowcurse",
-      "edition": "2014",
-      "signature": "e2ce45545c76c708"
-    },
-    {
-      "id": "dnd-bestowcurse",
       "edition": "2024",
       "signature": "32589f3f7473d0ef"
     },
@@ -1500,9 +1470,14 @@
       "signature": "32589f3f7473d0ef"
     },
     {
-      "id": "dnd-blacktentacles",
+      "id": "dnd-bestowcurse",
       "edition": "2014",
-      "signature": "dc5033edfc3297f9"
+      "signature": "e2ce45545c76c708"
+    },
+    {
+      "id": "dnd-bestowcurse",
+      "edition": "2014",
+      "signature": "e2ce45545c76c708"
     },
     {
       "id": "dnd-blacktentacles",
@@ -1510,9 +1485,9 @@
       "signature": "2ee690d31b3e1de3"
     },
     {
-      "id": "dnd-bladebarrier",
+      "id": "dnd-blacktentacles",
       "edition": "2014",
-      "signature": "f281eb0545d2b913"
+      "signature": "dc5033edfc3297f9"
     },
     {
       "id": "dnd-bladebarrier",
@@ -1520,9 +1495,9 @@
       "signature": "e5a02d17929eb7d9"
     },
     {
-      "id": "dnd-bladeofdisaster",
+      "id": "dnd-bladebarrier",
       "edition": "2014",
-      "signature": "ceb32c41a98cc7ed"
+      "signature": "f281eb0545d2b913"
     },
     {
       "id": "dnd-bladeofdisaster",
@@ -1530,9 +1505,9 @@
       "signature": "444d1bb49cae6402"
     },
     {
-      "id": "dnd-bladeward",
+      "id": "dnd-bladeofdisaster",
       "edition": "2014",
-      "signature": "e7a53baaceacd6dc"
+      "signature": "ceb32c41a98cc7ed"
     },
     {
       "id": "dnd-bladeward",
@@ -1540,9 +1515,9 @@
       "signature": "8bf085233b4ac7d3"
     },
     {
-      "id": "dnd-bless",
+      "id": "dnd-bladeward",
       "edition": "2014",
-      "signature": "b37e4f23c8793e8b"
+      "signature": "e7a53baaceacd6dc"
     },
     {
       "id": "dnd-bless",
@@ -1550,9 +1525,9 @@
       "signature": "5982be9bd2351541"
     },
     {
-      "id": "dnd-blight",
+      "id": "dnd-bless",
       "edition": "2014",
-      "signature": "c186e3e5f6849f69"
+      "signature": "b37e4f23c8793e8b"
     },
     {
       "id": "dnd-blight",
@@ -1560,9 +1535,9 @@
       "signature": "dd852d9c53ad3756"
     },
     {
-      "id": "dnd-blindingsmite",
+      "id": "dnd-blight",
       "edition": "2014",
-      "signature": "2c2167eb366afcfb"
+      "signature": "c186e3e5f6849f69"
     },
     {
       "id": "dnd-blindingsmite",
@@ -1570,9 +1545,9 @@
       "signature": "ff2d632aa080e318"
     },
     {
-      "id": "dnd-blindnessdeafness",
+      "id": "dnd-blindingsmite",
       "edition": "2014",
-      "signature": "f455f479ceff0c6b"
+      "signature": "2c2167eb366afcfb"
     },
     {
       "id": "dnd-blindnessdeafness",
@@ -1580,24 +1555,29 @@
       "signature": "73428d18f4121884"
     },
     {
-      "id": "dnd-blink",
+      "id": "dnd-blindnessdeafness",
       "edition": "2014",
-      "signature": "1bd3c5daab9d2148"
-    },
-    {
-      "id": "dnd-blink",
-      "edition": "2014",
-      "signature": "1bd3c5daab9d2148"
+      "signature": "f455f479ceff0c6b"
     },
     {
       "id": "dnd-blink",
       "edition": "2024",
-      "signature": "5f04e8bfcd2806cb"
+      "signature": "5d2e1c54a9ceaf72"
     },
     {
       "id": "dnd-blink",
       "edition": "2024",
-      "signature": "5f04e8bfcd2806cb"
+      "signature": "5d2e1c54a9ceaf72"
+    },
+    {
+      "id": "dnd-blink",
+      "edition": "2014",
+      "signature": "607245f14ce98ab1"
+    },
+    {
+      "id": "dnd-blink",
+      "edition": "2014",
+      "signature": "607245f14ce98ab1"
     },
     {
       "id": "dnd-blisteringscales",
@@ -1606,13 +1586,13 @@
     },
     {
       "id": "dnd-blur",
-      "edition": "2014",
-      "signature": "f6693bd4512165f0"
+      "edition": "2024",
+      "signature": "ca710a79f55b52d7"
     },
     {
       "id": "dnd-blur",
-      "edition": "2024",
-      "signature": "f66bc712bd4895ae"
+      "edition": "2014",
+      "signature": "fece68c91da39d29"
     },
     {
       "id": "dnd-bonesoftheearth",
@@ -1646,13 +1626,13 @@
     },
     {
       "id": "dnd-burninghands",
-      "edition": "2014",
-      "signature": "915ed3c0d05a6a28"
+      "edition": "2024",
+      "signature": "492d06a92c37d3a"
     },
     {
       "id": "dnd-burninghands",
-      "edition": "2024",
-      "signature": "492d06a92c37d3a"
+      "edition": "2014",
+      "signature": "915ed3c0d05a6a28"
     },
     {
       "id": "dnd-buzzingbee",
@@ -1666,16 +1646,6 @@
     },
     {
       "id": "dnd-calllightning",
-      "edition": "2014",
-      "signature": "4ff88c141f3c9a34"
-    },
-    {
-      "id": "dnd-calllightning",
-      "edition": "2014",
-      "signature": "4ff88c141f3c9a34"
-    },
-    {
-      "id": "dnd-calllightning",
       "edition": "2024",
       "signature": "32aaa6f59d24a3d3"
     },
@@ -1685,14 +1655,24 @@
       "signature": "32aaa6f59d24a3d3"
     },
     {
-      "id": "dnd-calmemotions",
+      "id": "dnd-calllightning",
       "edition": "2014",
-      "signature": "9115c9ff20587105"
+      "signature": "4ff88c141f3c9a34"
+    },
+    {
+      "id": "dnd-calllightning",
+      "edition": "2014",
+      "signature": "4ff88c141f3c9a34"
     },
     {
       "id": "dnd-calmemotions",
       "edition": "2024",
       "signature": "58f5d4b650a72116"
+    },
+    {
+      "id": "dnd-calmemotions",
+      "edition": "2014",
+      "signature": "9115c9ff20587105"
     },
     {
       "id": "dnd-catapult",
@@ -1701,13 +1681,13 @@
     },
     {
       "id": "dnd-catnap",
-      "edition": "2014",
-      "signature": "d736f47950e5dec3"
+      "edition": "2024",
+      "signature": "c73f7b691a6309f1"
     },
     {
       "id": "dnd-catnap",
-      "edition": "2024",
-      "signature": "c73f7b691a6309f1"
+      "edition": "2014",
+      "signature": "d736f47950e5dec3"
     },
     {
       "id": "dnd-causefear",
@@ -1721,13 +1701,13 @@
     },
     {
       "id": "dnd-chainlightning",
-      "edition": "2014",
-      "signature": "452e9efec355fa66"
+      "edition": "2024",
+      "signature": "a1b1f60a25a1ec40"
     },
     {
       "id": "dnd-chainlightning",
-      "edition": "2024",
-      "signature": "a1b1f60a25a1ec40"
+      "edition": "2014",
+      "signature": "452e9efec355fa66"
     },
     {
       "id": "dnd-chainsofice",
@@ -1746,18 +1726,13 @@
     },
     {
       "id": "dnd-charmmonster",
-      "edition": "2014",
-      "signature": "3bf57f12689d7e08"
-    },
-    {
-      "id": "dnd-charmmonster",
       "edition": "2024",
       "signature": "cf81584df6d9096f"
     },
     {
-      "id": "dnd-charmperson",
+      "id": "dnd-charmmonster",
       "edition": "2014",
-      "signature": "140635b9d889d07d"
+      "signature": "3bf57f12689d7e08"
     },
     {
       "id": "dnd-charmperson",
@@ -1765,9 +1740,9 @@
       "signature": "8bf6ed7b11162bd1"
     },
     {
-      "id": "dnd-chilltouch",
+      "id": "dnd-charmperson",
       "edition": "2014",
-      "signature": "362377cdb01b5ab"
+      "signature": "140635b9d889d07d"
     },
     {
       "id": "dnd-chilltouch",
@@ -1775,9 +1750,9 @@
       "signature": "e2fccc33c520acb1"
     },
     {
-      "id": "dnd-chromaticorb",
+      "id": "dnd-chilltouch",
       "edition": "2014",
-      "signature": "9db19b84ed032b9e"
+      "signature": "362377cdb01b5ab"
     },
     {
       "id": "dnd-chromaticorb",
@@ -1785,9 +1760,9 @@
       "signature": "dab3c8866b9e2f48"
     },
     {
-      "id": "dnd-circleofdeath",
+      "id": "dnd-chromaticorb",
       "edition": "2014",
-      "signature": "aa71ee617502feed"
+      "signature": "9db19b84ed032b9e"
     },
     {
       "id": "dnd-circleofdeath",
@@ -1795,9 +1770,9 @@
       "signature": "6dfa9463e69ee089"
     },
     {
-      "id": "dnd-circleofpower",
+      "id": "dnd-circleofdeath",
       "edition": "2014",
-      "signature": "de1fabff70504405"
+      "signature": "aa71ee617502feed"
     },
     {
       "id": "dnd-circleofpower",
@@ -1805,9 +1780,9 @@
       "signature": "bd727d0895aaf698"
     },
     {
-      "id": "dnd-clairvoyance",
+      "id": "dnd-circleofpower",
       "edition": "2014",
-      "signature": "80d319fe190ecf76"
+      "signature": "de1fabff70504405"
     },
     {
       "id": "dnd-clairvoyance",
@@ -1815,9 +1790,9 @@
       "signature": "59157b761e62aa20"
     },
     {
-      "id": "dnd-clone",
+      "id": "dnd-clairvoyance",
       "edition": "2014",
-      "signature": "24b796b9eb204f69"
+      "signature": "80d319fe190ecf76"
     },
     {
       "id": "dnd-clone",
@@ -1825,9 +1800,9 @@
       "signature": "aed674862295b73e"
     },
     {
-      "id": "dnd-cloudofdaggers",
+      "id": "dnd-clone",
       "edition": "2014",
-      "signature": "5a3c6d5198c4a721"
+      "signature": "24b796b9eb204f69"
     },
     {
       "id": "dnd-cloudofdaggers",
@@ -1835,19 +1810,24 @@
       "signature": "f823b195893c0721"
     },
     {
-      "id": "dnd-cloudkill",
+      "id": "dnd-cloudofdaggers",
       "edition": "2014",
-      "signature": "afa239ab0d7ec2a"
-    },
-    {
-      "id": "dnd-cloudkill",
-      "edition": "2014",
-      "signature": "afa239ab0d7ec2a"
+      "signature": "5a3c6d5198c4a721"
     },
     {
       "id": "dnd-cloudkill",
       "edition": "2024",
       "signature": "3c1595ba6721beca"
+    },
+    {
+      "id": "dnd-cloudkill",
+      "edition": "2014",
+      "signature": "afa239ab0d7ec2a"
+    },
+    {
+      "id": "dnd-cloudkill",
+      "edition": "2014",
+      "signature": "afa239ab0d7ec2a"
     },
     {
       "id": "dnd-collapsingstar",
@@ -1856,13 +1836,13 @@
     },
     {
       "id": "dnd-colorspray",
-      "edition": "2014",
-      "signature": "e53abbc9e5cd7e81"
+      "edition": "2024",
+      "signature": "e2fa7b882983d4a"
     },
     {
       "id": "dnd-colorspray",
-      "edition": "2024",
-      "signature": "e2fa7b882983d4a"
+      "edition": "2014",
+      "signature": "ee2d64d429ee3f38"
     },
     {
       "id": "dnd-combustion",
@@ -1871,23 +1851,18 @@
     },
     {
       "id": "dnd-command",
-      "edition": "2014",
-      "signature": "6791ce62333fcac8"
-    },
-    {
-      "id": "dnd-command",
-      "edition": "2014",
-      "signature": "6791ce62333fcac8"
-    },
-    {
-      "id": "dnd-command",
       "edition": "2024",
       "signature": "e47ca6711246eabf"
     },
     {
-      "id": "dnd-commune",
+      "id": "dnd-command",
       "edition": "2014",
-      "signature": "2a534fe77fdadd77"
+      "signature": "aa49b85111158691"
+    },
+    {
+      "id": "dnd-command",
+      "edition": "2014",
+      "signature": "aa49b85111158691"
     },
     {
       "id": "dnd-commune",
@@ -1895,24 +1870,24 @@
       "signature": "ed3463cf8194bbe5"
     },
     {
+      "id": "dnd-commune",
+      "edition": "2014",
+      "signature": "2a534fe77fdadd77"
+    },
+    {
+      "id": "dnd-communewithnature",
+      "edition": "2024",
+      "signature": "9830ff5e3482f3de"
+    },
+    {
+      "id": "dnd-communewithnature",
+      "edition": "2024",
+      "signature": "9830ff5e3482f3de"
+    },
+    {
       "id": "dnd-communewithnature",
       "edition": "2014",
       "signature": "31e4baa224576ac0"
-    },
-    {
-      "id": "dnd-communewithnature",
-      "edition": "2024",
-      "signature": "9830ff5e3482f3de"
-    },
-    {
-      "id": "dnd-communewithnature",
-      "edition": "2024",
-      "signature": "9830ff5e3482f3de"
-    },
-    {
-      "id": "dnd-compelledduel",
-      "edition": "2014",
-      "signature": "c0a094e966d717b7"
     },
     {
       "id": "dnd-compelledduel",
@@ -1920,9 +1895,9 @@
       "signature": "5cb10c1388747e53"
     },
     {
-      "id": "dnd-comprehendlanguages",
+      "id": "dnd-compelledduel",
       "edition": "2014",
-      "signature": "fd39fe4583533ab1"
+      "signature": "c0a094e966d717b7"
     },
     {
       "id": "dnd-comprehendlanguages",
@@ -1930,9 +1905,9 @@
       "signature": "dd1e4327b295a1d"
     },
     {
-      "id": "dnd-compulsion",
+      "id": "dnd-comprehendlanguages",
       "edition": "2014",
-      "signature": "5589dbb22393b3cc"
+      "signature": "fd39fe4583533ab1"
     },
     {
       "id": "dnd-compulsion",
@@ -1940,9 +1915,9 @@
       "signature": "89c796c4ddac0de8"
     },
     {
-      "id": "dnd-coneofcold",
+      "id": "dnd-compulsion",
       "edition": "2014",
-      "signature": "f643f57a77b3efc2"
+      "signature": "5589dbb22393b3cc"
     },
     {
       "id": "dnd-coneofcold",
@@ -1950,14 +1925,9 @@
       "signature": "81017bdaceaafb16"
     },
     {
-      "id": "dnd-confusion",
+      "id": "dnd-coneofcold",
       "edition": "2014",
-      "signature": "cac03f0f98c8d13d"
-    },
-    {
-      "id": "dnd-confusion",
-      "edition": "2014",
-      "signature": "cac03f0f98c8d13d"
+      "signature": "9a57cc9afa001dc0"
     },
     {
       "id": "dnd-confusion",
@@ -1970,14 +1940,14 @@
       "signature": "91e440ece82d1bae"
     },
     {
-      "id": "dnd-conjureanimals",
+      "id": "dnd-confusion",
       "edition": "2014",
-      "signature": "9987b2aabcf3244a"
+      "signature": "cac03f0f98c8d13d"
     },
     {
-      "id": "dnd-conjureanimals",
+      "id": "dnd-confusion",
       "edition": "2014",
-      "signature": "9987b2aabcf3244a"
+      "signature": "cac03f0f98c8d13d"
     },
     {
       "id": "dnd-conjureanimals",
@@ -1990,9 +1960,14 @@
       "signature": "2e28dd2b88cec935"
     },
     {
-      "id": "dnd-conjurebarrage",
+      "id": "dnd-conjureanimals",
       "edition": "2014",
-      "signature": "8133bf12f403f926"
+      "signature": "9987b2aabcf3244a"
+    },
+    {
+      "id": "dnd-conjureanimals",
+      "edition": "2014",
+      "signature": "9987b2aabcf3244a"
     },
     {
       "id": "dnd-conjurebarrage",
@@ -2000,19 +1975,24 @@
       "signature": "d827ea4387edd059"
     },
     {
+      "id": "dnd-conjurebarrage",
+      "edition": "2014",
+      "signature": "8133bf12f403f926"
+    },
+    {
+      "id": "dnd-conjurecelestial",
+      "edition": "2024",
+      "signature": "dfbc7ef6860c4e4e"
+    },
+    {
+      "id": "dnd-conjurecelestial",
+      "edition": "2024",
+      "signature": "dfbc7ef6860c4e4e"
+    },
+    {
       "id": "dnd-conjurecelestial",
       "edition": "2014",
       "signature": "2a57bc420dd8dc8"
-    },
-    {
-      "id": "dnd-conjurecelestial",
-      "edition": "2024",
-      "signature": "dfbc7ef6860c4e4e"
-    },
-    {
-      "id": "dnd-conjurecelestial",
-      "edition": "2024",
-      "signature": "dfbc7ef6860c4e4e"
     },
     {
       "id": "dnd-conjureconstructs",
@@ -2021,16 +2001,6 @@
     },
     {
       "id": "dnd-conjureelemental",
-      "edition": "2014",
-      "signature": "aa337c3bdaa61e31"
-    },
-    {
-      "id": "dnd-conjureelemental",
-      "edition": "2014",
-      "signature": "aa337c3bdaa61e31"
-    },
-    {
-      "id": "dnd-conjureelemental",
       "edition": "2024",
       "signature": "bb67a091ca3eb6d5"
     },
@@ -2040,14 +2010,14 @@
       "signature": "bb67a091ca3eb6d5"
     },
     {
-      "id": "dnd-conjurefey",
+      "id": "dnd-conjureelemental",
       "edition": "2014",
-      "signature": "3789ec947f84535"
+      "signature": "aa337c3bdaa61e31"
     },
     {
-      "id": "dnd-conjurefey",
+      "id": "dnd-conjureelemental",
       "edition": "2014",
-      "signature": "3789ec947f84535"
+      "signature": "aa337c3bdaa61e31"
     },
     {
       "id": "dnd-conjurefey",
@@ -2055,19 +2025,29 @@
       "signature": "114c5756122a4532"
     },
     {
-      "id": "dnd-conjureminorelementals",
+      "id": "dnd-conjurefey",
       "edition": "2014",
-      "signature": "3bcf06837dead91"
+      "signature": "3789ec947f84535"
     },
     {
-      "id": "dnd-conjureminorelementals",
+      "id": "dnd-conjurefey",
       "edition": "2014",
-      "signature": "3bcf06837dead91"
+      "signature": "3789ec947f84535"
     },
     {
       "id": "dnd-conjureminorelementals",
       "edition": "2024",
       "signature": "2456b1b87390a7d6"
+    },
+    {
+      "id": "dnd-conjureminorelementals",
+      "edition": "2014",
+      "signature": "3bcf06837dead91"
+    },
+    {
+      "id": "dnd-conjureminorelementals",
+      "edition": "2014",
+      "signature": "3bcf06837dead91"
     },
     {
       "id": "dnd-conjuretools",
@@ -2076,28 +2056,28 @@
     },
     {
       "id": "dnd-conjurevolley",
-      "edition": "2014",
-      "signature": "ebe2a73196b2fbd9"
-    },
-    {
-      "id": "dnd-conjurevolley",
       "edition": "2024",
       "signature": "dd86ff2156451a51"
     },
     {
-      "id": "dnd-conjurewoodlandbeings",
+      "id": "dnd-conjurevolley",
       "edition": "2014",
-      "signature": "af34ca71f165f053"
-    },
-    {
-      "id": "dnd-conjurewoodlandbeings",
-      "edition": "2014",
-      "signature": "af34ca71f165f053"
+      "signature": "ebe2a73196b2fbd9"
     },
     {
       "id": "dnd-conjurewoodlandbeings",
       "edition": "2024",
       "signature": "aab10aac857e9452"
+    },
+    {
+      "id": "dnd-conjurewoodlandbeings",
+      "edition": "2014",
+      "signature": "af34ca71f165f053"
+    },
+    {
+      "id": "dnd-conjurewoodlandbeings",
+      "edition": "2014",
+      "signature": "af34ca71f165f053"
     },
     {
       "id": "dnd-consecration",
@@ -2111,33 +2091,18 @@
     },
     {
       "id": "dnd-contactotherplane",
-      "edition": "2014",
-      "signature": "927a71cf18694055"
-    },
-    {
-      "id": "dnd-contactotherplane",
-      "edition": "2014",
-      "signature": "927a71cf18694055"
-    },
-    {
-      "id": "dnd-contactotherplane",
       "edition": "2024",
       "signature": "962afca4aa655764"
     },
     {
-      "id": "dnd-contagion",
+      "id": "dnd-contactotherplane",
       "edition": "2014",
-      "signature": "95688cf9e9cb7027"
+      "signature": "927a71cf18694055"
     },
     {
-      "id": "dnd-contagion",
+      "id": "dnd-contactotherplane",
       "edition": "2014",
-      "signature": "95688cf9e9cb7027"
-    },
-    {
-      "id": "dnd-contagion",
-      "edition": "2014",
-      "signature": "95688cf9e9cb7027"
+      "signature": "927a71cf18694055"
     },
     {
       "id": "dnd-contagion",
@@ -2145,14 +2110,19 @@
       "signature": "3b2f8465aef1ad35"
     },
     {
-      "id": "dnd-contingency",
+      "id": "dnd-contagion",
       "edition": "2014",
-      "signature": "f40674e1697e4913"
+      "signature": "95688cf9e9cb7027"
     },
     {
-      "id": "dnd-contingency",
+      "id": "dnd-contagion",
       "edition": "2014",
-      "signature": "f40674e1697e4913"
+      "signature": "95688cf9e9cb7027"
+    },
+    {
+      "id": "dnd-contagion",
+      "edition": "2014",
+      "signature": "95688cf9e9cb7027"
     },
     {
       "id": "dnd-contingency",
@@ -2165,14 +2135,24 @@
       "signature": "16fbc9594e566d19"
     },
     {
-      "id": "dnd-continualflame",
+      "id": "dnd-contingency",
       "edition": "2014",
-      "signature": "d8b637b236c791b"
+      "signature": "f40674e1697e4913"
+    },
+    {
+      "id": "dnd-contingency",
+      "edition": "2014",
+      "signature": "f40674e1697e4913"
     },
     {
       "id": "dnd-continualflame",
       "edition": "2024",
-      "signature": "e1d537dd2801abf"
+      "signature": "fa7f0d80e88a1b66"
+    },
+    {
+      "id": "dnd-continualflame",
+      "edition": "2014",
+      "signature": "33d2ae7cdd699660"
     },
     {
       "id": "dnd-controlflames",
@@ -2181,26 +2161,6 @@
     },
     {
       "id": "dnd-controlwater",
-      "edition": "2014",
-      "signature": "73c758fc86fc689"
-    },
-    {
-      "id": "dnd-controlwater",
-      "edition": "2014",
-      "signature": "73c758fc86fc689"
-    },
-    {
-      "id": "dnd-controlwater",
-      "edition": "2014",
-      "signature": "73c758fc86fc689"
-    },
-    {
-      "id": "dnd-controlwater",
-      "edition": "2014",
-      "signature": "73c758fc86fc689"
-    },
-    {
-      "id": "dnd-controlwater",
       "edition": "2024",
       "signature": "b739e12098292c42"
     },
@@ -2220,14 +2180,24 @@
       "signature": "b739e12098292c42"
     },
     {
-      "id": "dnd-controlweather",
+      "id": "dnd-controlwater",
       "edition": "2014",
-      "signature": "7ab10f8938122085"
+      "signature": "73c758fc86fc689"
     },
     {
-      "id": "dnd-controlweather",
+      "id": "dnd-controlwater",
       "edition": "2014",
-      "signature": "7ab10f8938122085"
+      "signature": "73c758fc86fc689"
+    },
+    {
+      "id": "dnd-controlwater",
+      "edition": "2014",
+      "signature": "73c758fc86fc689"
+    },
+    {
+      "id": "dnd-controlwater",
+      "edition": "2014",
+      "signature": "73c758fc86fc689"
     },
     {
       "id": "dnd-controlweather",
@@ -2238,6 +2208,16 @@
       "id": "dnd-controlweather",
       "edition": "2024",
       "signature": "8e30ea2454fe8d8c"
+    },
+    {
+      "id": "dnd-controlweather",
+      "edition": "2014",
+      "signature": "7ab10f8938122085"
+    },
+    {
+      "id": "dnd-controlweather",
+      "edition": "2014",
+      "signature": "7ab10f8938122085"
     },
     {
       "id": "dnd-controlwinds",
@@ -2246,23 +2226,23 @@
     },
     {
       "id": "dnd-cordonofarrows",
-      "edition": "2014",
-      "signature": "305634e2c179f3fe"
-    },
-    {
-      "id": "dnd-cordonofarrows",
       "edition": "2024",
       "signature": "58b0068f136c953f"
     },
     {
-      "id": "dnd-counterspell",
+      "id": "dnd-cordonofarrows",
       "edition": "2014",
-      "signature": "315ebb0ca822095c"
+      "signature": "305634e2c179f3fe"
     },
     {
       "id": "dnd-counterspell",
       "edition": "2024",
       "signature": "b3e89960fccb9b88"
+    },
+    {
+      "id": "dnd-counterspell",
+      "edition": "2014",
+      "signature": "315ebb0ca822095c"
     },
     {
       "id": "dnd-createbonfire",
@@ -2271,13 +2251,13 @@
     },
     {
       "id": "dnd-createfoodandwater",
-      "edition": "2014",
-      "signature": "33eee6a633fbba18"
+      "edition": "2024",
+      "signature": "f3ecc71af1bc0c6a"
     },
     {
       "id": "dnd-createfoodandwater",
-      "edition": "2024",
-      "signature": "e51d5087d32ff9f3"
+      "edition": "2014",
+      "signature": "73711c0bc4fbecc1"
     },
     {
       "id": "dnd-createhomunculus",
@@ -2296,13 +2276,13 @@
     },
     {
       "id": "dnd-createordestroywater",
-      "edition": "2014",
-      "signature": "515cfb31bdbd3555"
+      "edition": "2024",
+      "signature": "92200f1a39f9eb5"
     },
     {
       "id": "dnd-createordestroywater",
-      "edition": "2024",
-      "signature": "92200f1a39f9eb5"
+      "edition": "2014",
+      "signature": "515cfb31bdbd3555"
     },
     {
       "id": "dnd-createspelljamminghelm",
@@ -2311,16 +2291,6 @@
     },
     {
       "id": "dnd-createundead",
-      "edition": "2014",
-      "signature": "77aa9d7eb7e8920a"
-    },
-    {
-      "id": "dnd-createundead",
-      "edition": "2014",
-      "signature": "77aa9d7eb7e8920a"
-    },
-    {
-      "id": "dnd-createundead",
       "edition": "2024",
       "signature": "76f692701259dfaa"
     },
@@ -2330,24 +2300,44 @@
       "signature": "76f692701259dfaa"
     },
     {
-      "id": "dnd-creation",
+      "id": "dnd-createundead",
       "edition": "2014",
-      "signature": "ac929ccf34326e53"
+      "signature": "77aa9d7eb7e8920a"
+    },
+    {
+      "id": "dnd-createundead",
+      "edition": "2014",
+      "signature": "77aa9d7eb7e8920a"
     },
     {
       "id": "dnd-creation",
       "edition": "2024",
-      "signature": "c0834e5c5aeca922"
+      "signature": "68fbe1f3a3ea4cdb"
     },
     {
-      "id": "dnd-crownofmadness",
+      "id": "dnd-creation",
+      "edition": "2024",
+      "signature": "68fbe1f3a3ea4cdb"
+    },
+    {
+      "id": "dnd-creation",
       "edition": "2014",
-      "signature": "970ce16bc57efb15"
+      "signature": "769869608b602eaa"
+    },
+    {
+      "id": "dnd-creation",
+      "edition": "2014",
+      "signature": "769869608b602eaa"
     },
     {
       "id": "dnd-crownofmadness",
       "edition": "2024",
       "signature": "d712be1537bff5b"
+    },
+    {
+      "id": "dnd-crownofmadness",
+      "edition": "2014",
+      "signature": "970ce16bc57efb15"
     },
     {
       "id": "dnd-crownofstars",
@@ -2356,23 +2346,23 @@
     },
     {
       "id": "dnd-crusadersmantle",
-      "edition": "2014",
-      "signature": "c7bfaf425f933f1a"
-    },
-    {
-      "id": "dnd-crusadersmantle",
       "edition": "2024",
       "signature": "4a489daf49c1c57f"
     },
     {
-      "id": "dnd-curewounds",
+      "id": "dnd-crusadersmantle",
       "edition": "2014",
-      "signature": "c2c8d654a3a4b230"
+      "signature": "c7bfaf425f933f1a"
     },
     {
       "id": "dnd-curewounds",
       "edition": "2024",
-      "signature": "5736e379884967d1"
+      "signature": "104ccf283181f788"
+    },
+    {
+      "id": "dnd-curewounds",
+      "edition": "2014",
+      "signature": "9a27344d854bcfe9"
     },
     {
       "id": "dnd-curseofagony",
@@ -2381,13 +2371,13 @@
     },
     {
       "id": "dnd-dancinglights",
-      "edition": "2014",
-      "signature": "4758e8a6ff3ade80"
+      "edition": "2024",
+      "signature": "9a763134411eed06"
     },
     {
       "id": "dnd-dancinglights",
-      "edition": "2024",
-      "signature": "7e455a97bd1bd77f"
+      "edition": "2014",
+      "signature": "81a66dcd1b83d5f9"
     },
     {
       "id": "dnd-dansemacabre",
@@ -2401,23 +2391,23 @@
     },
     {
       "id": "dnd-darkness",
-      "edition": "2014",
-      "signature": "359977fc759c9724"
-    },
-    {
-      "id": "dnd-darkness",
       "edition": "2024",
       "signature": "fff1c613db14f24f"
     },
     {
-      "id": "dnd-darkvision",
+      "id": "dnd-darkness",
       "edition": "2014",
-      "signature": "c63173a466ce055c"
+      "signature": "359977fc759c9724"
     },
     {
       "id": "dnd-darkvision",
       "edition": "2024",
-      "signature": "c0fb10ed20a61b55"
+      "signature": "91565b4c612857cc"
+    },
+    {
+      "id": "dnd-darkvision",
+      "edition": "2014",
+      "signature": "3250f9d171d507c5"
     },
     {
       "id": "dnd-dawn",
@@ -2426,13 +2416,13 @@
     },
     {
       "id": "dnd-daylight",
-      "edition": "2014",
-      "signature": "bd8216564b6d44d"
+      "edition": "2024",
+      "signature": "dc8eb16836702cb0"
     },
     {
       "id": "dnd-daylight",
-      "edition": "2024",
-      "signature": "dc8eb16836702cb0"
+      "edition": "2014",
+      "signature": "bd8216564b6d44d"
     },
     {
       "id": "dnd-deathanddecay",
@@ -2451,23 +2441,13 @@
     },
     {
       "id": "dnd-deathward",
-      "edition": "2014",
-      "signature": "78492759e21c46bb"
-    },
-    {
-      "id": "dnd-deathward",
       "edition": "2024",
       "signature": "b343adf39b2d6195"
     },
     {
-      "id": "dnd-delayedblastfireball",
+      "id": "dnd-deathward",
       "edition": "2014",
-      "signature": "352c4d2e23902a4"
-    },
-    {
-      "id": "dnd-delayedblastfireball",
-      "edition": "2014",
-      "signature": "352c4d2e23902a4"
+      "signature": "78492759e21c46bb"
     },
     {
       "id": "dnd-delayedblastfireball",
@@ -2480,14 +2460,24 @@
       "signature": "2ea8e456b70570c0"
     },
     {
-      "id": "dnd-demiplane",
+      "id": "dnd-delayedblastfireball",
       "edition": "2014",
-      "signature": "b3ebd09b572c7921"
+      "signature": "352c4d2e23902a4"
+    },
+    {
+      "id": "dnd-delayedblastfireball",
+      "edition": "2014",
+      "signature": "352c4d2e23902a4"
     },
     {
       "id": "dnd-demiplane",
       "edition": "2024",
       "signature": "c964842d8204ba67"
+    },
+    {
+      "id": "dnd-demiplane",
+      "edition": "2014",
+      "signature": "262d84611778c40"
     },
     {
       "id": "dnd-demonspikes",
@@ -2501,18 +2491,13 @@
     },
     {
       "id": "dnd-destructivewave",
-      "edition": "2014",
-      "signature": "c3e4403eb5b44504"
-    },
-    {
-      "id": "dnd-destructivewave",
       "edition": "2024",
       "signature": "d38926a02135c52a"
     },
     {
-      "id": "dnd-detectevilandgood",
+      "id": "dnd-destructivewave",
       "edition": "2014",
-      "signature": "bb37e0207825dd0"
+      "signature": "c3e4403eb5b44504"
     },
     {
       "id": "dnd-detectevilandgood",
@@ -2520,19 +2505,19 @@
       "signature": "3f90d823dd1cb155"
     },
     {
-      "id": "dnd-detectmagic",
+      "id": "dnd-detectevilandgood",
       "edition": "2014",
-      "signature": "b6a108b131b6f085"
+      "signature": "bb37e0207825dd0"
     },
     {
       "id": "dnd-detectmagic",
       "edition": "2024",
-      "signature": "c527e6922ab0a1a6"
+      "signature": "793a225988321fdf"
     },
     {
-      "id": "dnd-detectpoisonanddisease",
+      "id": "dnd-detectmagic",
       "edition": "2014",
-      "signature": "dd8e18d8be3a7196"
+      "signature": "a671817e2d9bb4bc"
     },
     {
       "id": "dnd-detectpoisonanddisease",
@@ -2540,19 +2525,9 @@
       "signature": "d80ba5b64a8d0140"
     },
     {
-      "id": "dnd-detectthoughts",
+      "id": "dnd-detectpoisonanddisease",
       "edition": "2014",
-      "signature": "abb4e9a1e697cbcd"
-    },
-    {
-      "id": "dnd-detectthoughts",
-      "edition": "2014",
-      "signature": "abb4e9a1e697cbcd"
-    },
-    {
-      "id": "dnd-detectthoughts",
-      "edition": "2014",
-      "signature": "abb4e9a1e697cbcd"
+      "signature": "dd8e18d8be3a7196"
     },
     {
       "id": "dnd-detectthoughts",
@@ -2563,6 +2538,21 @@
       "id": "dnd-detectthoughts",
       "edition": "2024",
       "signature": "1a3725d81f734360"
+    },
+    {
+      "id": "dnd-detectthoughts",
+      "edition": "2014",
+      "signature": "abb4e9a1e697cbcd"
+    },
+    {
+      "id": "dnd-detectthoughts",
+      "edition": "2014",
+      "signature": "abb4e9a1e697cbcd"
+    },
+    {
+      "id": "dnd-detectthoughts",
+      "edition": "2014",
+      "signature": "abb4e9a1e697cbcd"
     },
     {
       "id": "dnd-detonate",
@@ -2571,13 +2561,13 @@
     },
     {
       "id": "dnd-dimensiondoor",
-      "edition": "2014",
-      "signature": "6be83d5b67d3bf5f"
+      "edition": "2024",
+      "signature": "7743b99326622363"
     },
     {
       "id": "dnd-dimensiondoor",
-      "edition": "2024",
-      "signature": "7743b99326622363"
+      "edition": "2014",
+      "signature": "6be83d5b67d3bf5f"
     },
     {
       "id": "dnd-dirge",
@@ -2586,28 +2576,18 @@
     },
     {
       "id": "dnd-disguiseself",
-      "edition": "2014",
-      "signature": "45157a5df1e2519"
-    },
-    {
-      "id": "dnd-disguiseself",
-      "edition": "2014",
-      "signature": "45157a5df1e2519"
-    },
-    {
-      "id": "dnd-disguiseself",
       "edition": "2024",
-      "signature": "79dba3f1bee42fcf"
+      "signature": "97c4dce26d927a36"
     },
     {
-      "id": "dnd-disintegrate",
+      "id": "dnd-disguiseself",
       "edition": "2014",
-      "signature": "b654adb5ad3f1"
+      "signature": "29aa950a2780f220"
     },
     {
-      "id": "dnd-disintegrate",
+      "id": "dnd-disguiseself",
       "edition": "2014",
-      "signature": "b654adb5ad3f1"
+      "signature": "29aa950a2780f220"
     },
     {
       "id": "dnd-disintegrate",
@@ -2615,14 +2595,14 @@
       "signature": "2b96a9025d25882"
     },
     {
-      "id": "dnd-dispelevilandgood",
+      "id": "dnd-disintegrate",
       "edition": "2014",
-      "signature": "d193e6488133aacc"
+      "signature": "b654adb5ad3f1"
     },
     {
-      "id": "dnd-dispelevilandgood",
+      "id": "dnd-disintegrate",
       "edition": "2014",
-      "signature": "d193e6488133aacc"
+      "signature": "b654adb5ad3f1"
     },
     {
       "id": "dnd-dispelevilandgood",
@@ -2630,14 +2610,24 @@
       "signature": "83f7ea1918b6f1db"
     },
     {
-      "id": "dnd-dispelmagic",
+      "id": "dnd-dispelevilandgood",
       "edition": "2014",
-      "signature": "20189bd0179d31e8"
+      "signature": "d193e6488133aacc"
+    },
+    {
+      "id": "dnd-dispelevilandgood",
+      "edition": "2014",
+      "signature": "d193e6488133aacc"
     },
     {
       "id": "dnd-dispelmagic",
       "edition": "2024",
-      "signature": "a0b8fec0bd00351e"
+      "signature": "f7c7c7f5a3a822c7"
+    },
+    {
+      "id": "dnd-dispelmagic",
+      "edition": "2014",
+      "signature": "eab384d9c60e1771"
     },
     {
       "id": "dnd-disruptivetune",
@@ -2646,13 +2636,13 @@
     },
     {
       "id": "dnd-dissonantwhispers",
-      "edition": "2014",
-      "signature": "d7f5ca60ef60cefa"
+      "edition": "2024",
+      "signature": "9e138d2b22e0704"
     },
     {
       "id": "dnd-dissonantwhispers",
-      "edition": "2024",
-      "signature": "9e138d2b22e0704"
+      "edition": "2014",
+      "signature": "d7f5ca60ef60cefa"
     },
     {
       "id": "dnd-distortvalue",
@@ -2666,23 +2656,23 @@
     },
     {
       "id": "dnd-divination",
-      "edition": "2014",
-      "signature": "a1d5cf6d48f2a751"
-    },
-    {
-      "id": "dnd-divination",
       "edition": "2024",
       "signature": "37a98e47df274b65"
     },
     {
-      "id": "dnd-divinefavor",
+      "id": "dnd-divination",
       "edition": "2014",
-      "signature": "68bb336e69713f6c"
+      "signature": "e68e2564ce98168c"
     },
     {
       "id": "dnd-divinefavor",
       "edition": "2024",
       "signature": "d10c518ddaa1ab97"
+    },
+    {
+      "id": "dnd-divinefavor",
+      "edition": "2014",
+      "signature": "68bb336e69713f6c"
     },
     {
       "id": "dnd-divineshield",
@@ -2696,23 +2686,13 @@
     },
     {
       "id": "dnd-divineword",
-      "edition": "2014",
-      "signature": "4c959f8db61b207f"
-    },
-    {
-      "id": "dnd-divineword",
       "edition": "2024",
       "signature": "e945b5ffdcf16a2d"
     },
     {
-      "id": "dnd-dominatebeast",
+      "id": "dnd-divineword",
       "edition": "2014",
-      "signature": "5d38a572af0bf1ec"
-    },
-    {
-      "id": "dnd-dominatebeast",
-      "edition": "2014",
-      "signature": "5d38a572af0bf1ec"
+      "signature": "4c959f8db61b207f"
     },
     {
       "id": "dnd-dominatebeast",
@@ -2725,6 +2705,26 @@
       "signature": "21d1eb0760ab9c5f"
     },
     {
+      "id": "dnd-dominatebeast",
+      "edition": "2014",
+      "signature": "d062c34f5574864d"
+    },
+    {
+      "id": "dnd-dominatebeast",
+      "edition": "2014",
+      "signature": "d062c34f5574864d"
+    },
+    {
+      "id": "dnd-dominatemonster",
+      "edition": "2024",
+      "signature": "ffb328b23e9267e8"
+    },
+    {
+      "id": "dnd-dominatemonster",
+      "edition": "2024",
+      "signature": "ffb328b23e9267e8"
+    },
+    {
       "id": "dnd-dominatemonster",
       "edition": "2014",
       "signature": "1f7a730b87bb2435"
@@ -2735,14 +2735,14 @@
       "signature": "1f7a730b87bb2435"
     },
     {
-      "id": "dnd-dominatemonster",
+      "id": "dnd-dominateperson",
       "edition": "2024",
-      "signature": "ffb328b23e9267e8"
+      "signature": "ce9d400a69615a6a"
     },
     {
-      "id": "dnd-dominatemonster",
+      "id": "dnd-dominateperson",
       "edition": "2024",
-      "signature": "ffb328b23e9267e8"
+      "signature": "ce9d400a69615a6a"
     },
     {
       "id": "dnd-dominateperson",
@@ -2753,16 +2753,6 @@
       "id": "dnd-dominateperson",
       "edition": "2014",
       "signature": "907a217a2ea13a00"
-    },
-    {
-      "id": "dnd-dominateperson",
-      "edition": "2024",
-      "signature": "ce9d400a69615a6a"
-    },
-    {
-      "id": "dnd-dominateperson",
-      "edition": "2024",
-      "signature": "ce9d400a69615a6a"
     },
     {
       "id": "dnd-doomtide",
@@ -2776,30 +2766,15 @@
     },
     {
       "id": "dnd-dragonsbreath",
+      "edition": "2024",
+      "signature": "24c5f678175b75d2"
+    },
+    {
+      "id": "dnd-dragonsbreath",
       "edition": "2014",
       "signature": "85e43a2c99657142"
     },
     {
-      "id": "dnd-dragonsbreath",
-      "edition": "2024",
-      "signature": "4e15fbe7d1a686ab"
-    },
-    {
-      "id": "dnd-dream",
-      "edition": "2014",
-      "signature": "c22e29492349f8c7"
-    },
-    {
-      "id": "dnd-dream",
-      "edition": "2014",
-      "signature": "c22e29492349f8c7"
-    },
-    {
-      "id": "dnd-dream",
-      "edition": "2014",
-      "signature": "c22e29492349f8c7"
-    },
-    {
       "id": "dnd-dream",
       "edition": "2024",
       "signature": "4a5e6f0447bf5f62"
@@ -2808,6 +2783,21 @@
       "id": "dnd-dream",
       "edition": "2024",
       "signature": "4a5e6f0447bf5f62"
+    },
+    {
+      "id": "dnd-dream",
+      "edition": "2014",
+      "signature": "c22e29492349f8c7"
+    },
+    {
+      "id": "dnd-dream",
+      "edition": "2014",
+      "signature": "c22e29492349f8c7"
+    },
+    {
+      "id": "dnd-dream",
+      "edition": "2014",
+      "signature": "c22e29492349f8c7"
     },
     {
       "id": "dnd-dreambreath",
@@ -2831,13 +2821,13 @@
     },
     {
       "id": "dnd-druidcraft",
-      "edition": "2014",
-      "signature": "b3c65e8421f86b70"
+      "edition": "2024",
+      "signature": "82ddf5e51c168e9b"
     },
     {
       "id": "dnd-druidcraft",
-      "edition": "2024",
-      "signature": "82ddf5e51c168e9b"
+      "edition": "2014",
+      "signature": "b3c65e8421f86b70"
     },
     {
       "id": "dnd-duelingground",
@@ -2847,7 +2837,7 @@
     {
       "id": "dnd-dustdevil",
       "edition": "2014",
-      "signature": "9bad1f42860d47f8"
+      "signature": "320ee8e6d3ac576c"
     },
     {
       "id": "dnd-earthtremor",
@@ -2861,21 +2851,6 @@
     },
     {
       "id": "dnd-earthquake",
-      "edition": "2014",
-      "signature": "d7a1a5e3a232e1d3"
-    },
-    {
-      "id": "dnd-earthquake",
-      "edition": "2014",
-      "signature": "d7a1a5e3a232e1d3"
-    },
-    {
-      "id": "dnd-earthquake",
-      "edition": "2014",
-      "signature": "d7a1a5e3a232e1d3"
-    },
-    {
-      "id": "dnd-earthquake",
       "edition": "2024",
       "signature": "2eac111491df3c24"
     },
@@ -2883,6 +2858,21 @@
       "id": "dnd-earthquake",
       "edition": "2024",
       "signature": "2eac111491df3c24"
+    },
+    {
+      "id": "dnd-earthquake",
+      "edition": "2014",
+      "signature": "d7a1a5e3a232e1d3"
+    },
+    {
+      "id": "dnd-earthquake",
+      "edition": "2014",
+      "signature": "d7a1a5e3a232e1d3"
+    },
+    {
+      "id": "dnd-earthquake",
+      "edition": "2014",
+      "signature": "d7a1a5e3a232e1d3"
     },
     {
       "id": "dnd-ebonmight",
@@ -2891,13 +2881,13 @@
     },
     {
       "id": "dnd-eldritchblast",
-      "edition": "2014",
-      "signature": "7cca109b432e21f1"
+      "edition": "2024",
+      "signature": "b6cccd154af191f3"
     },
     {
       "id": "dnd-eldritchblast",
-      "edition": "2024",
-      "signature": "b6cccd154af191f3"
+      "edition": "2014",
+      "signature": "7cca109b432e21f1"
     },
     {
       "id": "dnd-elementalbane",
@@ -2906,23 +2896,23 @@
     },
     {
       "id": "dnd-elementalweapon",
-      "edition": "2014",
-      "signature": "dc12c5eb9cfe4b19"
-    },
-    {
-      "id": "dnd-elementalweapon",
       "edition": "2024",
       "signature": "ec58b983e8b99359"
     },
     {
-      "id": "dnd-elementalism",
-      "edition": "2024",
-      "signature": "60a92da135820969"
+      "id": "dnd-elementalweapon",
+      "edition": "2014",
+      "signature": "dc12c5eb9cfe4b19"
     },
     {
       "id": "dnd-elementalism",
       "edition": "2024",
-      "signature": "60a92da135820969"
+      "signature": "64d120f06f68ba30"
+    },
+    {
+      "id": "dnd-elementalism",
+      "edition": "2024",
+      "signature": "64d120f06f68ba30"
     },
     {
       "id": "dnd-elminsterseffulgentspheres",
@@ -2956,48 +2946,48 @@
     },
     {
       "id": "dnd-enervation",
-      "edition": "2014",
-      "signature": "abe0d861baba6201"
-    },
-    {
-      "id": "dnd-enervation",
       "edition": "2024",
       "signature": "8e1e58c9ee319add"
     },
     {
+      "id": "dnd-enervation",
+      "edition": "2014",
+      "signature": "abe0d861baba6201"
+    },
+    {
+      "id": "dnd-enhanceability",
+      "edition": "2024",
+      "signature": "3017df9ab34ac868"
+    },
+    {
       "id": "dnd-enhanceability",
       "edition": "2014",
-      "signature": "ad499bee451b94ec"
+      "signature": "510d265f5e480cb"
     },
     {
       "id": "dnd-enhanceability",
-      "edition": "2024",
-      "signature": "9576ee177bbd5831"
-    },
-    {
-      "id": "dnd-enlargereduce",
       "edition": "2014",
-      "signature": "8a090774bf16ba2c"
-    },
-    {
-      "id": "dnd-enlargereduce",
-      "edition": "2014",
-      "signature": "8a090774bf16ba2c"
+      "signature": "510d265f5e480cb"
     },
     {
       "id": "dnd-enlargereduce",
       "edition": "2024",
-      "signature": "1764b80f14e0157b"
+      "signature": "fec7d8c22f89b322"
     },
     {
       "id": "dnd-enlargereduce",
       "edition": "2024",
-      "signature": "1764b80f14e0157b"
+      "signature": "fec7d8c22f89b322"
     },
     {
-      "id": "dnd-ensnaringstrike",
+      "id": "dnd-enlargereduce",
       "edition": "2014",
-      "signature": "3b37acac9af853f4"
+      "signature": "9b1d2454f843ac8e"
+    },
+    {
+      "id": "dnd-enlargereduce",
+      "edition": "2014",
+      "signature": "9b1d2454f843ac8e"
     },
     {
       "id": "dnd-ensnaringstrike",
@@ -3005,9 +2995,9 @@
       "signature": "b624568d71850c2f"
     },
     {
-      "id": "dnd-entangle",
+      "id": "dnd-ensnaringstrike",
       "edition": "2014",
-      "signature": "8cfa027dafd27e75"
+      "signature": "3b37acac9af853f4"
     },
     {
       "id": "dnd-entangle",
@@ -3015,14 +3005,19 @@
       "signature": "a78810cd32100555"
     },
     {
-      "id": "dnd-enthrall",
+      "id": "dnd-entangle",
       "edition": "2014",
-      "signature": "fa3df6c37411666d"
+      "signature": "fcb25a424cfd9274"
     },
     {
       "id": "dnd-enthrall",
       "edition": "2024",
       "signature": "84e6efb14a594da9"
+    },
+    {
+      "id": "dnd-enthrall",
+      "edition": "2014",
+      "signature": "fa3df6c37411666d"
     },
     {
       "id": "dnd-entrancingmirrors",
@@ -3046,16 +3041,6 @@
     },
     {
       "id": "dnd-etherealness",
-      "edition": "2014",
-      "signature": "67f23ba98c77f46"
-    },
-    {
-      "id": "dnd-etherealness",
-      "edition": "2014",
-      "signature": "67f23ba98c77f46"
-    },
-    {
-      "id": "dnd-etherealness",
       "edition": "2024",
       "signature": "b567467ac7bf8fd0"
     },
@@ -3065,14 +3050,24 @@
       "signature": "b567467ac7bf8fd0"
     },
     {
-      "id": "dnd-expeditiousretreat",
+      "id": "dnd-etherealness",
       "edition": "2014",
-      "signature": "ace3821ed487146e"
+      "signature": "67f23ba98c77f46"
+    },
+    {
+      "id": "dnd-etherealness",
+      "edition": "2014",
+      "signature": "67f23ba98c77f46"
     },
     {
       "id": "dnd-expeditiousretreat",
       "edition": "2024",
-      "signature": "34b3a48ed743174a"
+      "signature": "823361731684f993"
+    },
+    {
+      "id": "dnd-expeditiousretreat",
+      "edition": "2014",
+      "signature": "d2382fc3c3a34cb7"
     },
     {
       "id": "dnd-explosivetrap",
@@ -3086,16 +3081,6 @@
     },
     {
       "id": "dnd-eyebite",
-      "edition": "2014",
-      "signature": "46a1367a68660026"
-    },
-    {
-      "id": "dnd-eyebite",
-      "edition": "2014",
-      "signature": "46a1367a68660026"
-    },
-    {
-      "id": "dnd-eyebite",
       "edition": "2024",
       "signature": "503e5883a7cbfe69"
     },
@@ -3105,54 +3090,64 @@
       "signature": "503e5883a7cbfe69"
     },
     {
-      "id": "dnd-fabricate",
+      "id": "dnd-eyebite",
       "edition": "2014",
-      "signature": "15078bcb4b2f9e13"
+      "signature": "46a1367a68660026"
     },
     {
-      "id": "dnd-fabricate",
+      "id": "dnd-eyebite",
       "edition": "2014",
-      "signature": "15078bcb4b2f9e13"
+      "signature": "46a1367a68660026"
     },
     {
       "id": "dnd-fabricate",
       "edition": "2024",
-      "signature": "11a69c0857f47c72"
+      "signature": "7d18607f38f3c10b"
     },
     {
       "id": "dnd-fabricate",
       "edition": "2024",
-      "signature": "11a69c0857f47c72"
+      "signature": "7d18607f38f3c10b"
+    },
+    {
+      "id": "dnd-fabricate",
+      "edition": "2014",
+      "signature": "7b703cecf2264f6a"
+    },
+    {
+      "id": "dnd-fabricate",
+      "edition": "2014",
+      "signature": "7b703cecf2264f6a"
+    },
+    {
+      "id": "dnd-faeriefire",
+      "edition": "2024",
+      "signature": "a154f0d771a8c5af"
     },
     {
       "id": "dnd-faeriefire",
       "edition": "2014",
-      "signature": "fd041317abb082b3"
-    },
-    {
-      "id": "dnd-faeriefire",
-      "edition": "2024",
-      "signature": "6e75bbf4147dd416"
-    },
-    {
-      "id": "dnd-faithfulhound",
-      "edition": "2014",
-      "signature": "7fe8fb514851bfd7"
+      "signature": "f49aa57e6c8b6a"
     },
     {
       "id": "dnd-faithfulhound",
       "edition": "2024",
-      "signature": "e9de700f576070f9"
+      "signature": "feb176e4580d6a0"
     },
     {
-      "id": "dnd-falselife",
+      "id": "dnd-faithfulhound",
       "edition": "2014",
-      "signature": "f8de9b2b843265d"
+      "signature": "fc8e7f4de35e88e"
     },
     {
       "id": "dnd-falselife",
       "edition": "2024",
-      "signature": "52e462b0aae9a8e2"
+      "signature": "bc296a38883699b"
+    },
+    {
+      "id": "dnd-falselife",
+      "edition": "2014",
+      "signature": "174c8262ca109dc4"
     },
     {
       "id": "dnd-farstep",
@@ -3166,23 +3161,23 @@
     },
     {
       "id": "dnd-fear",
-      "edition": "2014",
-      "signature": "ad185d0cd186ca08"
-    },
-    {
-      "id": "dnd-fear",
       "edition": "2024",
       "signature": "b248dacb8eb8de75"
     },
     {
-      "id": "dnd-featherfall",
+      "id": "dnd-fear",
       "edition": "2014",
-      "signature": "97d71c64642275b6"
+      "signature": "ad185d0cd186ca08"
     },
     {
       "id": "dnd-featherfall",
       "edition": "2024",
-      "signature": "30a571acb4347f0a"
+      "signature": "b5ebdfe7cda2cfb3"
+    },
+    {
+      "id": "dnd-featherfall",
+      "edition": "2014",
+      "signature": "a495de1f6c3ac2cf"
     },
     {
       "id": "dnd-feeblemind",
@@ -3191,13 +3186,13 @@
     },
     {
       "id": "dnd-feigndeath",
-      "edition": "2014",
-      "signature": "5e23860ef522cace"
+      "edition": "2024",
+      "signature": "ba9f1eae6634a38a"
     },
     {
       "id": "dnd-feigndeath",
-      "edition": "2024",
-      "signature": "ba9f1eae6634a38a"
+      "edition": "2014",
+      "signature": "5e23860ef522cace"
     },
     {
       "id": "dnd-feigninterest",
@@ -3226,21 +3221,6 @@
     },
     {
       "id": "dnd-findfamiliar",
-      "edition": "2014",
-      "signature": "7a61cfce20da6dd2"
-    },
-    {
-      "id": "dnd-findfamiliar",
-      "edition": "2014",
-      "signature": "7a61cfce20da6dd2"
-    },
-    {
-      "id": "dnd-findfamiliar",
-      "edition": "2014",
-      "signature": "7a61cfce20da6dd2"
-    },
-    {
-      "id": "dnd-findfamiliar",
       "edition": "2024",
       "signature": "e6a0ed49b7c3f271"
     },
@@ -3255,9 +3235,19 @@
       "signature": "e6a0ed49b7c3f271"
     },
     {
-      "id": "dnd-findgreatersteed",
+      "id": "dnd-findfamiliar",
       "edition": "2014",
-      "signature": "633c29bc80ad8786"
+      "signature": "7a61cfce20da6dd2"
+    },
+    {
+      "id": "dnd-findfamiliar",
+      "edition": "2014",
+      "signature": "7a61cfce20da6dd2"
+    },
+    {
+      "id": "dnd-findfamiliar",
+      "edition": "2014",
+      "signature": "7a61cfce20da6dd2"
     },
     {
       "id": "dnd-findgreatersteed",
@@ -3278,6 +3268,31 @@
       "id": "dnd-findgreatersteed",
       "edition": "2014",
       "signature": "633c29bc80ad8786"
+    },
+    {
+      "id": "dnd-findgreatersteed",
+      "edition": "2014",
+      "signature": "633c29bc80ad8786"
+    },
+    {
+      "id": "dnd-findsteed",
+      "edition": "2024",
+      "signature": "400cf42b3cd115a"
+    },
+    {
+      "id": "dnd-findsteed",
+      "edition": "2024",
+      "signature": "400cf42b3cd115a"
+    },
+    {
+      "id": "dnd-findsteed",
+      "edition": "2024",
+      "signature": "400cf42b3cd115a"
+    },
+    {
+      "id": "dnd-findsteed",
+      "edition": "2024",
+      "signature": "400cf42b3cd115a"
     },
     {
       "id": "dnd-findsteed",
@@ -3288,31 +3303,6 @@
       "id": "dnd-findsteed",
       "edition": "2014",
       "signature": "9d4b153737194a7d"
-    },
-    {
-      "id": "dnd-findsteed",
-      "edition": "2024",
-      "signature": "400cf42b3cd115a"
-    },
-    {
-      "id": "dnd-findsteed",
-      "edition": "2024",
-      "signature": "400cf42b3cd115a"
-    },
-    {
-      "id": "dnd-findsteed",
-      "edition": "2024",
-      "signature": "400cf42b3cd115a"
-    },
-    {
-      "id": "dnd-findsteed",
-      "edition": "2024",
-      "signature": "400cf42b3cd115a"
-    },
-    {
-      "id": "dnd-findthepath",
-      "edition": "2014",
-      "signature": "ebf7b834a12aaf7"
     },
     {
       "id": "dnd-findthepath",
@@ -3320,9 +3310,9 @@
       "signature": "9fa54fc5ab5dc9a3"
     },
     {
-      "id": "dnd-findtraps",
+      "id": "dnd-findthepath",
       "edition": "2014",
-      "signature": "1979fda8d8f64fe4"
+      "signature": "ebf7b834a12aaf7"
     },
     {
       "id": "dnd-findtraps",
@@ -3330,9 +3320,9 @@
       "signature": "48618f22b8e2cdb2"
     },
     {
-      "id": "dnd-fingerofdeath",
+      "id": "dnd-findtraps",
       "edition": "2014",
-      "signature": "11675016b1bc866c"
+      "signature": "1979fda8d8f64fe4"
     },
     {
       "id": "dnd-fingerofdeath",
@@ -3340,19 +3330,19 @@
       "signature": "eeea31bec03ad43"
     },
     {
-      "id": "dnd-firebolt",
+      "id": "dnd-fingerofdeath",
       "edition": "2014",
-      "signature": "81a383045b578248"
+      "signature": "11675016b1bc866c"
     },
     {
       "id": "dnd-firebolt",
       "edition": "2024",
-      "signature": "d393fe20cb529d06"
+      "signature": "a395fcef7a9bb17f"
     },
     {
-      "id": "dnd-fireshield",
+      "id": "dnd-firebolt",
       "edition": "2014",
-      "signature": "79604472aed6800c"
+      "signature": "7412230526ae3e11"
     },
     {
       "id": "dnd-fireshield",
@@ -3360,9 +3350,9 @@
       "signature": "97bcec31aad17e9"
     },
     {
-      "id": "dnd-firestorm",
+      "id": "dnd-fireshield",
       "edition": "2014",
-      "signature": "bdaed55c7e886bb0"
+      "signature": "8653b055d3e99e8f"
     },
     {
       "id": "dnd-firestorm",
@@ -3370,14 +3360,19 @@
       "signature": "7a0b7d533e804f1f"
     },
     {
-      "id": "dnd-fireball",
+      "id": "dnd-firestorm",
       "edition": "2014",
-      "signature": "52969205a8d954c5"
+      "signature": "bdaed55c7e886bb0"
     },
     {
       "id": "dnd-fireball",
       "edition": "2024",
       "signature": "bb248eaae31ab260"
+    },
+    {
+      "id": "dnd-fireball",
+      "edition": "2014",
+      "signature": "52969205a8d954c5"
     },
     {
       "id": "dnd-fizbansplatinumshield",
@@ -3391,18 +3386,13 @@
     },
     {
       "id": "dnd-flameblade",
-      "edition": "2014",
-      "signature": "7c960a423b74cda0"
-    },
-    {
-      "id": "dnd-flameblade",
       "edition": "2024",
       "signature": "fdb3afeee68812b2"
     },
     {
-      "id": "dnd-flamestrike",
+      "id": "dnd-flameblade",
       "edition": "2014",
-      "signature": "2a109ce0fa94569c"
+      "signature": "4ded692764ef5ec1"
     },
     {
       "id": "dnd-flamestrike",
@@ -3410,14 +3400,9 @@
       "signature": "9bff470195bd2555"
     },
     {
-      "id": "dnd-flamingsphere",
+      "id": "dnd-flamestrike",
       "edition": "2014",
-      "signature": "7432bcc3346d6753"
-    },
-    {
-      "id": "dnd-flamingsphere",
-      "edition": "2014",
-      "signature": "7432bcc3346d6753"
+      "signature": "2a109ce0fa94569c"
     },
     {
       "id": "dnd-flamingsphere",
@@ -3430,14 +3415,14 @@
       "signature": "88cde6708d586146"
     },
     {
-      "id": "dnd-fleshtostone",
+      "id": "dnd-flamingsphere",
       "edition": "2014",
-      "signature": "d5e23dfbf6eee3ab"
+      "signature": "4dfd7a8217057d2"
     },
     {
-      "id": "dnd-fleshtostone",
+      "id": "dnd-flamingsphere",
       "edition": "2014",
-      "signature": "d5e23dfbf6eee3ab"
+      "signature": "4dfd7a8217057d2"
     },
     {
       "id": "dnd-fleshtostone",
@@ -3445,14 +3430,14 @@
       "signature": "6b4d08b62e04dd14"
     },
     {
-      "id": "dnd-floatingdisk",
+      "id": "dnd-fleshtostone",
       "edition": "2014",
-      "signature": "9dcfe3b5cbe26cab"
+      "signature": "2d46d118d3f6c0e8"
     },
     {
-      "id": "dnd-floatingdisk",
+      "id": "dnd-fleshtostone",
       "edition": "2014",
-      "signature": "9dcfe3b5cbe26cab"
+      "signature": "2d46d118d3f6c0e8"
     },
     {
       "id": "dnd-floatingdisk",
@@ -3463,6 +3448,16 @@
       "id": "dnd-floatingdisk",
       "edition": "2024",
       "signature": "8e3f854cf767b4c4"
+    },
+    {
+      "id": "dnd-floatingdisk",
+      "edition": "2014",
+      "signature": "9dcfe3b5cbe26cab"
+    },
+    {
+      "id": "dnd-floatingdisk",
+      "edition": "2014",
+      "signature": "9dcfe3b5cbe26cab"
     },
     {
       "id": "dnd-flockoffamiliars",
@@ -3476,18 +3471,13 @@
     },
     {
       "id": "dnd-fly",
-      "edition": "2014",
-      "signature": "bad8fc88491c7864"
+      "edition": "2024",
+      "signature": "36396e7dacc3f469"
     },
     {
       "id": "dnd-fly",
-      "edition": "2024",
-      "signature": "d56206dea39a8550"
-    },
-    {
-      "id": "dnd-fogcloud",
       "edition": "2014",
-      "signature": "de0a9fcd59946b8"
+      "signature": "ab6e82a78f93ea9d"
     },
     {
       "id": "dnd-fogcloud",
@@ -3495,14 +3485,9 @@
       "signature": "ec82ae9c520eacb6"
     },
     {
-      "id": "dnd-forbiddance",
+      "id": "dnd-fogcloud",
       "edition": "2014",
-      "signature": "f10b73d926a16dd7"
-    },
-    {
-      "id": "dnd-forbiddance",
-      "edition": "2014",
-      "signature": "f10b73d926a16dd7"
+      "signature": "de0a9fcd59946b8"
     },
     {
       "id": "dnd-forbiddance",
@@ -3515,14 +3500,14 @@
       "signature": "d0e45795ffb0c0b7"
     },
     {
-      "id": "dnd-forcecage",
+      "id": "dnd-forbiddance",
       "edition": "2014",
-      "signature": "60ba2f39d2961841"
+      "signature": "f10b73d926a16dd7"
     },
     {
-      "id": "dnd-forcecage",
+      "id": "dnd-forbiddance",
       "edition": "2014",
-      "signature": "60ba2f39d2961841"
+      "signature": "f10b73d926a16dd7"
     },
     {
       "id": "dnd-forcecage",
@@ -3535,14 +3520,24 @@
       "signature": "8b5c8a729b50f020"
     },
     {
-      "id": "dnd-foresight",
+      "id": "dnd-forcecage",
       "edition": "2014",
-      "signature": "8eda30f69de0a570"
+      "signature": "60ba2f39d2961841"
+    },
+    {
+      "id": "dnd-forcecage",
+      "edition": "2014",
+      "signature": "60ba2f39d2961841"
     },
     {
       "id": "dnd-foresight",
       "edition": "2024",
       "signature": "ec73742c4025ad16"
+    },
+    {
+      "id": "dnd-foresight",
+      "edition": "2014",
+      "signature": "8eda30f69de0a570"
     },
     {
       "id": "dnd-fortunesfavor",
@@ -3561,23 +3556,13 @@
     },
     {
       "id": "dnd-freedomofmovement",
-      "edition": "2014",
-      "signature": "e8e8f00ebaad6daa"
+      "edition": "2024",
+      "signature": "8c264ff052806a44"
     },
     {
       "id": "dnd-freedomofmovement",
-      "edition": "2024",
-      "signature": "739dc88b8f7705fd"
-    },
-    {
-      "id": "dnd-freezingsphere",
       "edition": "2014",
-      "signature": "18714845e1b00fdb"
-    },
-    {
-      "id": "dnd-freezingsphere",
-      "edition": "2014",
-      "signature": "18714845e1b00fdb"
+      "signature": "7f30af17634aee33"
     },
     {
       "id": "dnd-freezingsphere",
@@ -3588,6 +3573,16 @@
       "id": "dnd-freezingsphere",
       "edition": "2024",
       "signature": "645eb6079ee5c263"
+    },
+    {
+      "id": "dnd-freezingsphere",
+      "edition": "2014",
+      "signature": "5075e97429febfa"
+    },
+    {
+      "id": "dnd-freezingsphere",
+      "edition": "2014",
+      "signature": "5075e97429febfa"
     },
     {
       "id": "dnd-freezingtrap",
@@ -3596,13 +3591,13 @@
     },
     {
       "id": "dnd-friends",
-      "edition": "2014",
-      "signature": "bfd86808e54f920"
+      "edition": "2024",
+      "signature": "3e4d99559844b4cd"
     },
     {
       "id": "dnd-friends",
-      "edition": "2024",
-      "signature": "3e4d99559844b4cd"
+      "edition": "2014",
+      "signature": "bfd86808e54f920"
     },
     {
       "id": "dnd-frostfingers",
@@ -3636,16 +3631,6 @@
     },
     {
       "id": "dnd-gaseousform",
-      "edition": "2014",
-      "signature": "a3074c8e791ab8a2"
-    },
-    {
-      "id": "dnd-gaseousform",
-      "edition": "2014",
-      "signature": "a3074c8e791ab8a2"
-    },
-    {
-      "id": "dnd-gaseousform",
       "edition": "2024",
       "signature": "fd6cb7f858daa47c"
     },
@@ -3655,14 +3640,14 @@
       "signature": "fd6cb7f858daa47c"
     },
     {
-      "id": "dnd-gate",
+      "id": "dnd-gaseousform",
       "edition": "2014",
-      "signature": "d866ab02ba82ed76"
+      "signature": "a3074c8e791ab8a2"
     },
     {
-      "id": "dnd-gate",
+      "id": "dnd-gaseousform",
       "edition": "2014",
-      "signature": "d866ab02ba82ed76"
+      "signature": "a3074c8e791ab8a2"
     },
     {
       "id": "dnd-gate",
@@ -3673,6 +3658,16 @@
       "id": "dnd-gate",
       "edition": "2024",
       "signature": "dba40961d5ceb457"
+    },
+    {
+      "id": "dnd-gate",
+      "edition": "2014",
+      "signature": "e31cedb1209b315"
+    },
+    {
+      "id": "dnd-gate",
+      "edition": "2014",
+      "signature": "e31cedb1209b315"
     },
     {
       "id": "dnd-gateseal",
@@ -3681,16 +3676,6 @@
     },
     {
       "id": "dnd-geas",
-      "edition": "2014",
-      "signature": "c4402cbc79d6ec1c"
-    },
-    {
-      "id": "dnd-geas",
-      "edition": "2014",
-      "signature": "c4402cbc79d6ec1c"
-    },
-    {
-      "id": "dnd-geas",
       "edition": "2024",
       "signature": "6b208e82fb231a24"
     },
@@ -3700,9 +3685,14 @@
       "signature": "6b208e82fb231a24"
     },
     {
-      "id": "dnd-gentlerepose",
+      "id": "dnd-geas",
       "edition": "2014",
-      "signature": "f7ba05244166b9da"
+      "signature": "c4402cbc79d6ec1c"
+    },
+    {
+      "id": "dnd-geas",
+      "edition": "2014",
+      "signature": "c4402cbc79d6ec1c"
     },
     {
       "id": "dnd-gentlerepose",
@@ -3710,24 +3700,29 @@
       "signature": "35b9252ca89dbd38"
     },
     {
+      "id": "dnd-gentlerepose",
+      "edition": "2014",
+      "signature": "768c29d2985fd69"
+    },
+    {
+      "id": "dnd-giantinsect",
+      "edition": "2024",
+      "signature": "254178f46fdc4956"
+    },
+    {
+      "id": "dnd-giantinsect",
+      "edition": "2024",
+      "signature": "254178f46fdc4956"
+    },
+    {
+      "id": "dnd-giantinsect",
+      "edition": "2024",
+      "signature": "254178f46fdc4956"
+    },
+    {
       "id": "dnd-giantinsect",
       "edition": "2014",
       "signature": "3b6236405c3f7be4"
-    },
-    {
-      "id": "dnd-giantinsect",
-      "edition": "2024",
-      "signature": "254178f46fdc4956"
-    },
-    {
-      "id": "dnd-giantinsect",
-      "edition": "2024",
-      "signature": "254178f46fdc4956"
-    },
-    {
-      "id": "dnd-giantinsect",
-      "edition": "2024",
-      "signature": "254178f46fdc4956"
     },
     {
       "id": "dnd-giftofalacrity",
@@ -3737,12 +3732,7 @@
     {
       "id": "dnd-giftofgab",
       "edition": "2014",
-      "signature": "6fee2caacc9ca6d0"
-    },
-    {
-      "id": "dnd-glibness",
-      "edition": "2014",
-      "signature": "8e5bd7a7d3a5487f"
+      "signature": "9b7fc575c4da60b1"
     },
     {
       "id": "dnd-glibness",
@@ -3750,9 +3740,9 @@
       "signature": "780f56ced19d282c"
     },
     {
-      "id": "dnd-globeofinvulnerability",
+      "id": "dnd-glibness",
       "edition": "2014",
-      "signature": "a3965accf292adf4"
+      "signature": "8e5bd7a7d3a5487f"
     },
     {
       "id": "dnd-globeofinvulnerability",
@@ -3760,49 +3750,49 @@
       "signature": "999e26b7fa1391f1"
     },
     {
-      "id": "dnd-glyphofwarding",
+      "id": "dnd-globeofinvulnerability",
       "edition": "2014",
-      "signature": "32a1da5cf4ec28a"
-    },
-    {
-      "id": "dnd-glyphofwarding",
-      "edition": "2014",
-      "signature": "32a1da5cf4ec28a"
-    },
-    {
-      "id": "dnd-glyphofwarding",
-      "edition": "2014",
-      "signature": "32a1da5cf4ec28a"
-    },
-    {
-      "id": "dnd-glyphofwarding",
-      "edition": "2014",
-      "signature": "32a1da5cf4ec28a"
+      "signature": "a3965accf292adf4"
     },
     {
       "id": "dnd-glyphofwarding",
       "edition": "2024",
-      "signature": "af6645852d85c5ed"
+      "signature": "33a1edb4d807c634"
     },
     {
       "id": "dnd-glyphofwarding",
       "edition": "2024",
-      "signature": "af6645852d85c5ed"
+      "signature": "33a1edb4d807c634"
     },
     {
       "id": "dnd-glyphofwarding",
       "edition": "2024",
-      "signature": "af6645852d85c5ed"
+      "signature": "33a1edb4d807c634"
     },
     {
       "id": "dnd-glyphofwarding",
       "edition": "2024",
-      "signature": "af6645852d85c5ed"
+      "signature": "33a1edb4d807c634"
     },
     {
-      "id": "dnd-goodberry",
+      "id": "dnd-glyphofwarding",
       "edition": "2014",
-      "signature": "feb613fc872800d0"
+      "signature": "2e86ec73152f4bf3"
+    },
+    {
+      "id": "dnd-glyphofwarding",
+      "edition": "2014",
+      "signature": "2e86ec73152f4bf3"
+    },
+    {
+      "id": "dnd-glyphofwarding",
+      "edition": "2014",
+      "signature": "2e86ec73152f4bf3"
+    },
+    {
+      "id": "dnd-glyphofwarding",
+      "edition": "2014",
+      "signature": "2e86ec73152f4bf3"
     },
     {
       "id": "dnd-goodberry",
@@ -3810,14 +3800,19 @@
       "signature": "2bc405c0995e3db6"
     },
     {
-      "id": "dnd-graspingvine",
+      "id": "dnd-goodberry",
       "edition": "2014",
-      "signature": "9f9a60a5c187b371"
+      "signature": "feb613fc872800d0"
     },
     {
       "id": "dnd-graspingvine",
       "edition": "2024",
       "signature": "9c67ca5778b1f2af"
+    },
+    {
+      "id": "dnd-graspingvine",
+      "edition": "2014",
+      "signature": "9f9a60a5c187b371"
     },
     {
       "id": "dnd-graveground",
@@ -3836,18 +3831,13 @@
     },
     {
       "id": "dnd-grease",
-      "edition": "2014",
-      "signature": "6b96fdc687b46572"
+      "edition": "2024",
+      "signature": "e5b93247fd83b579"
     },
     {
       "id": "dnd-grease",
-      "edition": "2024",
-      "signature": "871abb8850f26480"
-    },
-    {
-      "id": "dnd-greaterinvisibility",
       "edition": "2014",
-      "signature": "7159cca630b18c44"
+      "signature": "9c2e4cc8e16765ea"
     },
     {
       "id": "dnd-greaterinvisibility",
@@ -3855,14 +3845,19 @@
       "signature": "8ad0e1b8156c27b2"
     },
     {
-      "id": "dnd-greaterrestoration",
+      "id": "dnd-greaterinvisibility",
       "edition": "2014",
-      "signature": "c506c12bac2207d9"
+      "signature": "7159cca630b18c44"
     },
     {
       "id": "dnd-greaterrestoration",
       "edition": "2024",
-      "signature": "b254b7cb5be60a3d"
+      "signature": "30854ba45c7d4e44"
+    },
+    {
+      "id": "dnd-greaterrestoration",
+      "edition": "2014",
+      "signature": "fa8117af33cabb21"
     },
     {
       "id": "dnd-greenflameblade",
@@ -3871,13 +3866,13 @@
     },
     {
       "id": "dnd-guardianoffaith",
-      "edition": "2014",
-      "signature": "6a3f4f0fe0c62913"
+      "edition": "2024",
+      "signature": "e6dec76afb67796c"
     },
     {
       "id": "dnd-guardianoffaith",
-      "edition": "2024",
-      "signature": "e6dec76afb67796c"
+      "edition": "2014",
+      "signature": "6a3f4f0fe0c62913"
     },
     {
       "id": "dnd-guardianofnature",
@@ -3886,21 +3881,6 @@
     },
     {
       "id": "dnd-guardsandwards",
-      "edition": "2014",
-      "signature": "7cf3fe71e22396c1"
-    },
-    {
-      "id": "dnd-guardsandwards",
-      "edition": "2014",
-      "signature": "7cf3fe71e22396c1"
-    },
-    {
-      "id": "dnd-guardsandwards",
-      "edition": "2014",
-      "signature": "7cf3fe71e22396c1"
-    },
-    {
-      "id": "dnd-guardsandwards",
       "edition": "2024",
       "signature": "7cd45ef433af1b64"
     },
@@ -3915,14 +3895,29 @@
       "signature": "7cd45ef433af1b64"
     },
     {
-      "id": "dnd-guidance",
+      "id": "dnd-guardsandwards",
       "edition": "2014",
-      "signature": "f8a8bccad41f113c"
+      "signature": "7cf3fe71e22396c1"
+    },
+    {
+      "id": "dnd-guardsandwards",
+      "edition": "2014",
+      "signature": "7cf3fe71e22396c1"
+    },
+    {
+      "id": "dnd-guardsandwards",
+      "edition": "2014",
+      "signature": "7cf3fe71e22396c1"
     },
     {
       "id": "dnd-guidance",
       "edition": "2024",
-      "signature": "61d3490a9af4221a"
+      "signature": "ac5b3a151523bc63"
+    },
+    {
+      "id": "dnd-guidance",
+      "edition": "2014",
+      "signature": "c0df0a7df1f63c05"
     },
     {
       "id": "dnd-guidedprayer",
@@ -3931,13 +3926,13 @@
     },
     {
       "id": "dnd-guidingbolt",
-      "edition": "2014",
-      "signature": "1fc0536bf4a9a73d"
+      "edition": "2024",
+      "signature": "49c6c791781e0df5"
     },
     {
       "id": "dnd-guidingbolt",
-      "edition": "2024",
-      "signature": "49c6c791781e0df5"
+      "edition": "2014",
+      "signature": "1fc0536bf4a9a73d"
     },
     {
       "id": "dnd-gust",
@@ -3946,18 +3941,13 @@
     },
     {
       "id": "dnd-gustofwind",
-      "edition": "2014",
-      "signature": "c7cc71541b6abd9a"
-    },
-    {
-      "id": "dnd-gustofwind",
       "edition": "2024",
       "signature": "f297e648ad721bec"
     },
     {
-      "id": "dnd-hailofthorns",
+      "id": "dnd-gustofwind",
       "edition": "2014",
-      "signature": "f9ef9b48b0cfa76e"
+      "signature": "401fe37f293d90db"
     },
     {
       "id": "dnd-hailofthorns",
@@ -3965,24 +3955,9 @@
       "signature": "645606f0fd22567e"
     },
     {
-      "id": "dnd-hallow",
+      "id": "dnd-hailofthorns",
       "edition": "2014",
-      "signature": "59a3e074d89ed7c"
-    },
-    {
-      "id": "dnd-hallow",
-      "edition": "2014",
-      "signature": "59a3e074d89ed7c"
-    },
-    {
-      "id": "dnd-hallow",
-      "edition": "2014",
-      "signature": "59a3e074d89ed7c"
-    },
-    {
-      "id": "dnd-hallow",
-      "edition": "2014",
-      "signature": "59a3e074d89ed7c"
+      "signature": "f9ef9b48b0cfa76e"
     },
     {
       "id": "dnd-hallow",
@@ -4000,14 +3975,34 @@
       "signature": "27fc84dcf15a09d2"
     },
     {
-      "id": "dnd-hallucinatoryterrain",
+      "id": "dnd-hallow",
       "edition": "2014",
-      "signature": "5acf5d09b6a7f4db"
+      "signature": "59a3e074d89ed7c"
+    },
+    {
+      "id": "dnd-hallow",
+      "edition": "2014",
+      "signature": "59a3e074d89ed7c"
+    },
+    {
+      "id": "dnd-hallow",
+      "edition": "2014",
+      "signature": "59a3e074d89ed7c"
+    },
+    {
+      "id": "dnd-hallow",
+      "edition": "2014",
+      "signature": "59a3e074d89ed7c"
     },
     {
       "id": "dnd-hallucinatoryterrain",
       "edition": "2024",
       "signature": "e2817e085decd7e"
+    },
+    {
+      "id": "dnd-hallucinatoryterrain",
+      "edition": "2014",
+      "signature": "5acf5d09b6a7f4db"
     },
     {
       "id": "dnd-handofguldan",
@@ -4016,33 +4011,33 @@
     },
     {
       "id": "dnd-harm",
-      "edition": "2014",
-      "signature": "e518f0806472be88"
-    },
-    {
-      "id": "dnd-harm",
       "edition": "2024",
       "signature": "d1cf4d1ae903a9a4"
     },
     {
-      "id": "dnd-haste",
+      "id": "dnd-harm",
       "edition": "2014",
-      "signature": "1d600576a56cd0f6"
+      "signature": "e518f0806472be88"
     },
     {
       "id": "dnd-haste",
       "edition": "2024",
-      "signature": "b29ffba322a7cf97"
+      "signature": "dce0a15a8d58cce"
     },
     {
-      "id": "dnd-heal",
+      "id": "dnd-haste",
       "edition": "2014",
-      "signature": "901588a4d8ec0de0"
+      "signature": "2c7cb599475cd8f"
     },
     {
       "id": "dnd-heal",
       "edition": "2024",
       "signature": "5e5a5f7fe8815f6f"
+    },
+    {
+      "id": "dnd-heal",
+      "edition": "2014",
+      "signature": "901588a4d8ec0de0"
     },
     {
       "id": "dnd-healingspirit",
@@ -4051,28 +4046,23 @@
     },
     {
       "id": "dnd-healingword",
-      "edition": "2014",
-      "signature": "490ca25c905498f2"
-    },
-    {
-      "id": "dnd-healingword",
       "edition": "2024",
       "signature": "7294c967d9491533"
     },
     {
-      "id": "dnd-heatmetal",
+      "id": "dnd-healingword",
       "edition": "2014",
-      "signature": "cfa4f374ca1af648"
+      "signature": "490ca25c905498f2"
     },
     {
       "id": "dnd-heatmetal",
       "edition": "2024",
-      "signature": "ec16e43da818d7fd"
+      "signature": "d929872c5cff6d24"
     },
     {
-      "id": "dnd-hellishrebuke",
+      "id": "dnd-heatmetal",
       "edition": "2014",
-      "signature": "f057cf1e3c4a3c52"
+      "signature": "8136daf93d035351"
     },
     {
       "id": "dnd-hellishrebuke",
@@ -4080,9 +4070,9 @@
       "signature": "3b12fd85ca7562c5"
     },
     {
-      "id": "dnd-heroesfeast",
+      "id": "dnd-hellishrebuke",
       "edition": "2014",
-      "signature": "17d1b4d5a7896b13"
+      "signature": "f057cf1e3c4a3c52"
     },
     {
       "id": "dnd-heroesfeast",
@@ -4090,9 +4080,9 @@
       "signature": "dc27e1685faecd8c"
     },
     {
-      "id": "dnd-heroism",
+      "id": "dnd-heroesfeast",
       "edition": "2014",
-      "signature": "b432e21f53866ac5"
+      "signature": "ad76e1681e3aa4ea"
     },
     {
       "id": "dnd-heroism",
@@ -4100,9 +4090,9 @@
       "signature": "b090caf8a980282a"
     },
     {
-      "id": "dnd-hex",
+      "id": "dnd-heroism",
       "edition": "2014",
-      "signature": "f6919c3ac7e3feb0"
+      "signature": "b432e21f53866ac5"
     },
     {
       "id": "dnd-hex",
@@ -4110,14 +4100,19 @@
       "signature": "ad4b25ec2428135c"
     },
     {
-      "id": "dnd-hideouslaughter",
+      "id": "dnd-hex",
       "edition": "2014",
-      "signature": "2e056f0ecc521c34"
+      "signature": "3011a65ffea08789"
     },
     {
       "id": "dnd-hideouslaughter",
       "edition": "2024",
       "signature": "d6b6a5cb97d71095"
+    },
+    {
+      "id": "dnd-hideouslaughter",
+      "edition": "2014",
+      "signature": "2e056f0ecc521c34"
     },
     {
       "id": "dnd-hindsight",
@@ -4126,18 +4121,13 @@
     },
     {
       "id": "dnd-holdmonster",
-      "edition": "2014",
-      "signature": "42a83aa118737f9b"
-    },
-    {
-      "id": "dnd-holdmonster",
       "edition": "2024",
       "signature": "1e09f5f5efef6143"
     },
     {
-      "id": "dnd-holdperson",
+      "id": "dnd-holdmonster",
       "edition": "2014",
-      "signature": "b4b618ab7db2bbc"
+      "signature": "42a83aa118737f9b"
     },
     {
       "id": "dnd-holdperson",
@@ -4145,14 +4135,19 @@
       "signature": "9c7412911733e2ff"
     },
     {
-      "id": "dnd-holyaura",
+      "id": "dnd-holdperson",
       "edition": "2014",
-      "signature": "6d48b6d461b557fa"
+      "signature": "b4b618ab7db2bbc"
     },
     {
       "id": "dnd-holyaura",
       "edition": "2024",
       "signature": "a313a95e7ce769a8"
+    },
+    {
+      "id": "dnd-holyaura",
+      "edition": "2014",
+      "signature": "6d48b6d461b557fa"
     },
     {
       "id": "dnd-holynova",
@@ -4181,18 +4176,13 @@
     },
     {
       "id": "dnd-hungerofhadar",
-      "edition": "2014",
-      "signature": "2b8120922a5cf74c"
-    },
-    {
-      "id": "dnd-hungerofhadar",
       "edition": "2024",
       "signature": "24c1c0d3846c96db"
     },
     {
-      "id": "dnd-huntersmark",
+      "id": "dnd-hungerofhadar",
       "edition": "2014",
-      "signature": "9c52838c34d45f7e"
+      "signature": "2b8120922a5cf74c"
     },
     {
       "id": "dnd-huntersmark",
@@ -4200,9 +4190,9 @@
       "signature": "55b0e001d875b2af"
     },
     {
-      "id": "dnd-hypnoticpattern",
+      "id": "dnd-huntersmark",
       "edition": "2014",
-      "signature": "4337a1b22dbdec18"
+      "signature": "9c52838c34d45f7e"
     },
     {
       "id": "dnd-hypnoticpattern",
@@ -4210,9 +4200,9 @@
       "signature": "2caf0262e89cd422"
     },
     {
-      "id": "dnd-iceknife",
+      "id": "dnd-hypnoticpattern",
       "edition": "2014",
-      "signature": "91e5062ea758cc"
+      "signature": "4337a1b22dbdec18"
     },
     {
       "id": "dnd-iceknife",
@@ -4220,9 +4210,9 @@
       "signature": "89bf0fff29b93397"
     },
     {
-      "id": "dnd-icestorm",
+      "id": "dnd-iceknife",
       "edition": "2014",
-      "signature": "f6f8c45930bbc391"
+      "signature": "91e5062ea758cc"
     },
     {
       "id": "dnd-icestorm",
@@ -4230,24 +4220,19 @@
       "signature": "1b7bc9bf47182449"
     },
     {
-      "id": "dnd-identify",
+      "id": "dnd-icestorm",
       "edition": "2014",
-      "signature": "6f17ba8d5a7aee5f"
+      "signature": "f6f8c45930bbc391"
     },
     {
       "id": "dnd-identify",
       "edition": "2024",
-      "signature": "9e779767d1e2133f"
+      "signature": "dbe73fc81e13a306"
     },
     {
-      "id": "dnd-illusorydragon",
+      "id": "dnd-identify",
       "edition": "2014",
-      "signature": "b33c8fc69bd6b9ae"
-    },
-    {
-      "id": "dnd-illusorydragon",
-      "edition": "2014",
-      "signature": "b33c8fc69bd6b9ae"
+      "signature": "f340890233b0c9a6"
     },
     {
       "id": "dnd-illusorydragon",
@@ -4255,14 +4240,24 @@
       "signature": "7aed37cea09079c8"
     },
     {
-      "id": "dnd-illusoryscript",
+      "id": "dnd-illusorydragon",
       "edition": "2014",
-      "signature": "6c3dadc1956c21f"
+      "signature": "b33c8fc69bd6b9ae"
+    },
+    {
+      "id": "dnd-illusorydragon",
+      "edition": "2014",
+      "signature": "b33c8fc69bd6b9ae"
     },
     {
       "id": "dnd-illusoryscript",
       "edition": "2024",
       "signature": "b1735549d2c842b9"
+    },
+    {
+      "id": "dnd-illusoryscript",
+      "edition": "2014",
+      "signature": "6c3dadc1956c21f"
     },
     {
       "id": "dnd-immolation",
@@ -4276,26 +4271,6 @@
     },
     {
       "id": "dnd-imprisonment",
-      "edition": "2014",
-      "signature": "8469ec7675fb7ae"
-    },
-    {
-      "id": "dnd-imprisonment",
-      "edition": "2014",
-      "signature": "8469ec7675fb7ae"
-    },
-    {
-      "id": "dnd-imprisonment",
-      "edition": "2014",
-      "signature": "8469ec7675fb7ae"
-    },
-    {
-      "id": "dnd-imprisonment",
-      "edition": "2014",
-      "signature": "8469ec7675fb7ae"
-    },
-    {
-      "id": "dnd-imprisonment",
       "edition": "2024",
       "signature": "416431b9f1c2ec4b"
     },
@@ -4310,14 +4285,34 @@
       "signature": "416431b9f1c2ec4b"
     },
     {
-      "id": "dnd-incendiarycloud",
+      "id": "dnd-imprisonment",
       "edition": "2014",
-      "signature": "d80d03592f364f6b"
+      "signature": "8469ec7675fb7ae"
+    },
+    {
+      "id": "dnd-imprisonment",
+      "edition": "2014",
+      "signature": "8469ec7675fb7ae"
+    },
+    {
+      "id": "dnd-imprisonment",
+      "edition": "2014",
+      "signature": "8469ec7675fb7ae"
+    },
+    {
+      "id": "dnd-imprisonment",
+      "edition": "2014",
+      "signature": "8469ec7675fb7ae"
     },
     {
       "id": "dnd-incendiarycloud",
       "edition": "2024",
       "signature": "efe87394248bb9d0"
+    },
+    {
+      "id": "dnd-incendiarycloud",
+      "edition": "2014",
+      "signature": "f57734358151f3e9"
     },
     {
       "id": "dnd-incitegreed",
@@ -4351,13 +4346,13 @@
     },
     {
       "id": "dnd-inflictwounds",
-      "edition": "2014",
-      "signature": "ca6fd3ee6e72bca0"
+      "edition": "2024",
+      "signature": "28b6ad27972e917f"
     },
     {
       "id": "dnd-inflictwounds",
-      "edition": "2024",
-      "signature": "28b6ad27972e917f"
+      "edition": "2014",
+      "signature": "ca6fd3ee6e72bca0"
     },
     {
       "id": "dnd-innervate",
@@ -4366,13 +4361,13 @@
     },
     {
       "id": "dnd-insectplague",
-      "edition": "2014",
-      "signature": "9b1349b7fdf3dd03"
+      "edition": "2024",
+      "signature": "5b82c1e4c8eb7322"
     },
     {
       "id": "dnd-insectplague",
-      "edition": "2024",
-      "signature": "5b82c1e4c8eb7322"
+      "edition": "2014",
+      "signature": "9b1349b7fdf3dd03"
     },
     {
       "id": "dnd-insidiousrhythm",
@@ -4381,13 +4376,13 @@
     },
     {
       "id": "dnd-instantsummons",
-      "edition": "2014",
-      "signature": "ea631b9ac744590a"
+      "edition": "2024",
+      "signature": "84d5cc96f18e360a"
     },
     {
       "id": "dnd-instantsummons",
-      "edition": "2024",
-      "signature": "84d5cc96f18e360a"
+      "edition": "2014",
+      "signature": "ea631b9ac744590a"
     },
     {
       "id": "dnd-intellectfortress",
@@ -4416,23 +4411,23 @@
     },
     {
       "id": "dnd-invisibility",
-      "edition": "2014",
-      "signature": "a2018d1d8e9f5a4b"
+      "edition": "2024",
+      "signature": "65593ec2b7d0c8e0"
     },
     {
       "id": "dnd-invisibility",
-      "edition": "2024",
-      "signature": "bf893811ea7b899"
-    },
-    {
-      "id": "dnd-invulnerability",
       "edition": "2014",
-      "signature": "e7d3d02debf2cb41"
+      "signature": "1f6302e2bc383ef2"
     },
     {
       "id": "dnd-invulnerability",
       "edition": "2024",
       "signature": "10c11429a33f80e3"
+    },
+    {
+      "id": "dnd-invulnerability",
+      "edition": "2014",
+      "signature": "e7d3d02debf2cb41"
     },
     {
       "id": "dnd-ironbody",
@@ -4441,13 +4436,13 @@
     },
     {
       "id": "dnd-irresistibledance",
-      "edition": "2014",
-      "signature": "a3ebffa14d479da3"
+      "edition": "2024",
+      "signature": "3cc46499dcb69e79"
     },
     {
       "id": "dnd-irresistibledance",
-      "edition": "2024",
-      "signature": "3cc46499dcb69e79"
+      "edition": "2014",
+      "signature": "a3ebffa14d479da3"
     },
     {
       "id": "dnd-jallarzisstormofradiance",
@@ -4462,17 +4457,17 @@
     {
       "id": "dnd-jimsmagicmissile",
       "edition": "2014",
-      "signature": "3779feb8194ca12"
-    },
-    {
-      "id": "dnd-jump",
-      "edition": "2014",
-      "signature": "3d0f01741759d894"
+      "signature": "8a96614d619e3093"
     },
     {
       "id": "dnd-jump",
       "edition": "2024",
-      "signature": "8c5e9f0742c502f5"
+      "signature": "e1f9dc8083b3690c"
+    },
+    {
+      "id": "dnd-jump",
+      "edition": "2014",
+      "signature": "5272fe69de2b2d8d"
     },
     {
       "id": "dnd-kineticjaunt",
@@ -4481,13 +4476,13 @@
     },
     {
       "id": "dnd-knock",
-      "edition": "2014",
-      "signature": "1db34448a26989c8"
+      "edition": "2024",
+      "signature": "e3ebd18735c2129"
     },
     {
       "id": "dnd-knock",
-      "edition": "2024",
-      "signature": "e3ebd18735c2129"
+      "edition": "2014",
+      "signature": "1db34448a26989c8"
     },
     {
       "id": "dnd-laeralssilverlance",
@@ -4506,13 +4501,13 @@
     },
     {
       "id": "dnd-legendlore",
-      "edition": "2014",
-      "signature": "8fa0dba37b3d33d9"
+      "edition": "2024",
+      "signature": "7039a79fb14891df"
     },
     {
       "id": "dnd-legendlore",
-      "edition": "2024",
-      "signature": "7039a79fb14891df"
+      "edition": "2014",
+      "signature": "8fa0dba37b3d33d9"
     },
     {
       "id": "dnd-leomundslamentablebelaborment",
@@ -4521,23 +4516,23 @@
     },
     {
       "id": "dnd-lesserrestoration",
-      "edition": "2014",
-      "signature": "3ae90c2e9bd71cfc"
+      "edition": "2024",
+      "signature": "9d75fbe2dd27aa8"
     },
     {
       "id": "dnd-lesserrestoration",
+      "edition": "2014",
+      "signature": "f8faf847a188efe5"
+    },
+    {
+      "id": "dnd-levitate",
       "edition": "2024",
-      "signature": "c277c6ff7b647271"
+      "signature": "f653721d15f5923"
     },
     {
       "id": "dnd-levitate",
       "edition": "2014",
-      "signature": "4aef9c764be8c912"
-    },
-    {
-      "id": "dnd-levitate",
-      "edition": "2024",
-      "signature": "354caf78cdc0367a"
+      "signature": "83c05b93c8e3944b"
     },
     {
       "id": "dnd-lifetransference",
@@ -4546,18 +4541,13 @@
     },
     {
       "id": "dnd-light",
-      "edition": "2014",
-      "signature": "29912a8c4c6eaf1a"
+      "edition": "2024",
+      "signature": "6fbf376b323cd279"
     },
     {
       "id": "dnd-light",
-      "edition": "2024",
-      "signature": "a8cd25d213081060"
-    },
-    {
-      "id": "dnd-lightningarrow",
       "edition": "2014",
-      "signature": "75fb52496e4cfa5"
+      "signature": "2c900c1b684d9b23"
     },
     {
       "id": "dnd-lightningarrow",
@@ -4565,14 +4555,19 @@
       "signature": "9729bfb0fec64f9a"
     },
     {
-      "id": "dnd-lightningbolt",
+      "id": "dnd-lightningarrow",
       "edition": "2014",
-      "signature": "80b86ead92db5083"
+      "signature": "75fb52496e4cfa5"
     },
     {
       "id": "dnd-lightningbolt",
       "edition": "2024",
       "signature": "184b46711916626d"
+    },
+    {
+      "id": "dnd-lightningbolt",
+      "edition": "2014",
+      "signature": "80b86ead92db5083"
     },
     {
       "id": "dnd-lightninglure",
@@ -4591,18 +4586,13 @@
     },
     {
       "id": "dnd-locateanimalsorplants",
-      "edition": "2014",
-      "signature": "912ca47223cd16a4"
-    },
-    {
-      "id": "dnd-locateanimalsorplants",
       "edition": "2024",
       "signature": "523515207ba59578"
     },
     {
-      "id": "dnd-locatecreature",
+      "id": "dnd-locateanimalsorplants",
       "edition": "2014",
-      "signature": "af0ed3904012dbe4"
+      "signature": "912ca47223cd16a4"
     },
     {
       "id": "dnd-locatecreature",
@@ -4610,9 +4600,9 @@
       "signature": "efdcaafa10b8e772"
     },
     {
-      "id": "dnd-locateobject",
+      "id": "dnd-locatecreature",
       "edition": "2014",
-      "signature": "16493196949d8098"
+      "signature": "af0ed3904012dbe4"
     },
     {
       "id": "dnd-locateobject",
@@ -4620,14 +4610,19 @@
       "signature": "ae0f19366de20c76"
     },
     {
-      "id": "dnd-longstrider",
+      "id": "dnd-locateobject",
       "edition": "2014",
-      "signature": "3c8fea7f27bc8063"
+      "signature": "16493196949d8098"
     },
     {
       "id": "dnd-longstrider",
       "edition": "2024",
-      "signature": "2c3343bbc16e9b7"
+      "signature": "12441222695b692e"
+    },
+    {
+      "id": "dnd-longstrider",
+      "edition": "2014",
+      "signature": "3f925ab8a7b4451a"
     },
     {
       "id": "dnd-maddeningdarkness",
@@ -4641,33 +4636,23 @@
     },
     {
       "id": "dnd-magearmor",
-      "edition": "2014",
-      "signature": "1c96627cdbcab22c"
-    },
-    {
-      "id": "dnd-magearmor",
       "edition": "2024",
       "signature": "a0226fcc7158ab78"
     },
     {
-      "id": "dnd-magehand",
+      "id": "dnd-magearmor",
       "edition": "2014",
-      "signature": "145234c1bd74f61f"
+      "signature": "1c96627cdbcab22c"
     },
     {
       "id": "dnd-magehand",
       "edition": "2024",
-      "signature": "e94dc73cc836ec20"
+      "signature": "8a4817dbe9d2e59"
     },
     {
-      "id": "dnd-magiccircle",
+      "id": "dnd-magehand",
       "edition": "2014",
-      "signature": "fe85f24732c2c473"
-    },
-    {
-      "id": "dnd-magiccircle",
-      "edition": "2014",
-      "signature": "fe85f24732c2c473"
+      "signature": "808864ae5c5c2c66"
     },
     {
       "id": "dnd-magiccircle",
@@ -4680,19 +4665,14 @@
       "signature": "81a9a37a70255068"
     },
     {
-      "id": "dnd-magicjar",
+      "id": "dnd-magiccircle",
       "edition": "2014",
-      "signature": "6fba9d0382eb0303"
+      "signature": "fe85f24732c2c473"
     },
     {
-      "id": "dnd-magicjar",
+      "id": "dnd-magiccircle",
       "edition": "2014",
-      "signature": "6fba9d0382eb0303"
-    },
-    {
-      "id": "dnd-magicjar",
-      "edition": "2014",
-      "signature": "6fba9d0382eb0303"
+      "signature": "fe85f24732c2c473"
     },
     {
       "id": "dnd-magicjar",
@@ -4710,9 +4690,19 @@
       "signature": "1c20c94c36614b1c"
     },
     {
-      "id": "dnd-magicmissile",
+      "id": "dnd-magicjar",
       "edition": "2014",
-      "signature": "1ab8d0fde83149a5"
+      "signature": "6fba9d0382eb0303"
+    },
+    {
+      "id": "dnd-magicjar",
+      "edition": "2014",
+      "signature": "6fba9d0382eb0303"
+    },
+    {
+      "id": "dnd-magicjar",
+      "edition": "2014",
+      "signature": "6fba9d0382eb0303"
     },
     {
       "id": "dnd-magicmissile",
@@ -4720,24 +4710,29 @@
       "signature": "a6d40cb52b8a19ad"
     },
     {
-      "id": "dnd-magicmouth",
+      "id": "dnd-magicmissile",
       "edition": "2014",
-      "signature": "243cc94759da3839"
-    },
-    {
-      "id": "dnd-magicmouth",
-      "edition": "2014",
-      "signature": "243cc94759da3839"
+      "signature": "1ab8d0fde83149a5"
     },
     {
       "id": "dnd-magicmouth",
       "edition": "2024",
-      "signature": "e6e48e1761c61035"
+      "signature": "b21117cc632a118c"
     },
     {
       "id": "dnd-magicmouth",
       "edition": "2024",
-      "signature": "e6e48e1761c61035"
+      "signature": "b21117cc632a118c"
+    },
+    {
+      "id": "dnd-magicmouth",
+      "edition": "2014",
+      "signature": "2321190a2c116fa0"
+    },
+    {
+      "id": "dnd-magicmouth",
+      "edition": "2014",
+      "signature": "2321190a2c116fa0"
     },
     {
       "id": "dnd-magicstone",
@@ -4746,23 +4741,13 @@
     },
     {
       "id": "dnd-magicweapon",
-      "edition": "2014",
-      "signature": "b80ebb7e14f9afbc"
+      "edition": "2024",
+      "signature": "ca776d871f1c71e1"
     },
     {
       "id": "dnd-magicweapon",
-      "edition": "2024",
-      "signature": "4b511a46e47fc9b8"
-    },
-    {
-      "id": "dnd-magnificentmansion",
       "edition": "2014",
-      "signature": "42a3840a73cf73be"
-    },
-    {
-      "id": "dnd-magnificentmansion",
-      "edition": "2014",
-      "signature": "42a3840a73cf73be"
+      "signature": "7af93ed7a11b7c65"
     },
     {
       "id": "dnd-magnificentmansion",
@@ -4773,6 +4758,16 @@
       "id": "dnd-magnificentmansion",
       "edition": "2024",
       "signature": "28f6b2c2ed0f146"
+    },
+    {
+      "id": "dnd-magnificentmansion",
+      "edition": "2014",
+      "signature": "42a3840a73cf73be"
+    },
+    {
+      "id": "dnd-magnificentmansion",
+      "edition": "2014",
+      "signature": "42a3840a73cf73be"
     },
     {
       "id": "dnd-magnifygravity",
@@ -4781,16 +4776,6 @@
     },
     {
       "id": "dnd-majorimage",
-      "edition": "2014",
-      "signature": "e273ee82350c3748"
-    },
-    {
-      "id": "dnd-majorimage",
-      "edition": "2014",
-      "signature": "e273ee82350c3748"
-    },
-    {
-      "id": "dnd-majorimage",
       "edition": "2024",
       "signature": "e19c9b39ca74931"
     },
@@ -4800,9 +4785,14 @@
       "signature": "e19c9b39ca74931"
     },
     {
-      "id": "dnd-masscurewounds",
+      "id": "dnd-majorimage",
       "edition": "2014",
-      "signature": "405bf0bbb7942b8b"
+      "signature": "e273ee82350c3748"
+    },
+    {
+      "id": "dnd-majorimage",
+      "edition": "2014",
+      "signature": "e273ee82350c3748"
     },
     {
       "id": "dnd-masscurewounds",
@@ -4810,9 +4800,9 @@
       "signature": "c676eea6333abb98"
     },
     {
-      "id": "dnd-massheal",
+      "id": "dnd-masscurewounds",
       "edition": "2014",
-      "signature": "ba88dc6cc0e08740"
+      "signature": "405bf0bbb7942b8b"
     },
     {
       "id": "dnd-massheal",
@@ -4820,9 +4810,9 @@
       "signature": "11a911d5e393d61"
     },
     {
-      "id": "dnd-masshealingword",
+      "id": "dnd-massheal",
       "edition": "2014",
-      "signature": "373bb34e18847af2"
+      "signature": "ba88dc6cc0e08740"
     },
     {
       "id": "dnd-masshealingword",
@@ -4830,19 +4820,34 @@
       "signature": "d084de9742db52f"
     },
     {
+      "id": "dnd-masshealingword",
+      "edition": "2014",
+      "signature": "a5f2c51d2ad95ab"
+    },
+    {
+      "id": "dnd-masspolymorph",
+      "edition": "2024",
+      "signature": "14faba9e76aeb708"
+    },
+    {
+      "id": "dnd-masspolymorph",
+      "edition": "2024",
+      "signature": "14faba9e76aeb708"
+    },
+    {
       "id": "dnd-masspolymorph",
       "edition": "2014",
       "signature": "eb9ca22b19ae8a11"
     },
     {
-      "id": "dnd-masspolymorph",
+      "id": "dnd-masssuggestion",
       "edition": "2024",
-      "signature": "14faba9e76aeb708"
+      "signature": "6679e7ef2a39bcfb"
     },
     {
-      "id": "dnd-masspolymorph",
+      "id": "dnd-masssuggestion",
       "edition": "2024",
-      "signature": "14faba9e76aeb708"
+      "signature": "6679e7ef2a39bcfb"
     },
     {
       "id": "dnd-masssuggestion",
@@ -4853,16 +4858,6 @@
       "id": "dnd-masssuggestion",
       "edition": "2014",
       "signature": "8d994ff0a88134b0"
-    },
-    {
-      "id": "dnd-masssuggestion",
-      "edition": "2024",
-      "signature": "6679e7ef2a39bcfb"
-    },
-    {
-      "id": "dnd-masssuggestion",
-      "edition": "2024",
-      "signature": "6679e7ef2a39bcfb"
     },
     {
       "id": "dnd-maximiliansearthengrasp",
@@ -4871,23 +4866,13 @@
     },
     {
       "id": "dnd-maze",
-      "edition": "2014",
-      "signature": "d76431409eb8d5cc"
-    },
-    {
-      "id": "dnd-maze",
       "edition": "2024",
       "signature": "e60b6d08b4f8361e"
     },
     {
-      "id": "dnd-meldintostone",
+      "id": "dnd-maze",
       "edition": "2014",
-      "signature": "d76752f29365b892"
-    },
-    {
-      "id": "dnd-meldintostone",
-      "edition": "2014",
-      "signature": "d76752f29365b892"
+      "signature": "d76431409eb8d5cc"
     },
     {
       "id": "dnd-meldintostone",
@@ -4898,6 +4883,16 @@
       "id": "dnd-meldintostone",
       "edition": "2024",
       "signature": "fd5a7fde36c2a954"
+    },
+    {
+      "id": "dnd-meldintostone",
+      "edition": "2014",
+      "signature": "717e6b999358593"
+    },
+    {
+      "id": "dnd-meldintostone",
+      "edition": "2014",
+      "signature": "717e6b999358593"
     },
     {
       "id": "dnd-melfsminutemeteors",
@@ -4906,13 +4901,13 @@
     },
     {
       "id": "dnd-mending",
-      "edition": "2014",
-      "signature": "da7975092fff607"
+      "edition": "2024",
+      "signature": "b7120294b31955c"
     },
     {
       "id": "dnd-mending",
-      "edition": "2024",
-      "signature": "b7120294b31955c"
+      "edition": "2014",
+      "signature": "68d41a3a7b4a8f3e"
     },
     {
       "id": "dnd-mentalprison",
@@ -4921,13 +4916,13 @@
     },
     {
       "id": "dnd-message",
-      "edition": "2014",
-      "signature": "f717c0342b367440"
+      "edition": "2024",
+      "signature": "e1cda38e23b76382"
     },
     {
       "id": "dnd-message",
-      "edition": "2024",
-      "signature": "533591493fdc9e3b"
+      "edition": "2014",
+      "signature": "5f127be3112af439"
     },
     {
       "id": "dnd-metamorphosis",
@@ -4936,18 +4931,13 @@
     },
     {
       "id": "dnd-meteorswarm",
-      "edition": "2014",
-      "signature": "f480b98236cc5c66"
-    },
-    {
-      "id": "dnd-meteorswarm",
       "edition": "2024",
       "signature": "9b95ec62d73c464c"
     },
     {
-      "id": "dnd-mightyfortress",
+      "id": "dnd-meteorswarm",
       "edition": "2014",
-      "signature": "de6711b8ef50f49"
+      "signature": "f480b98236cc5c66"
     },
     {
       "id": "dnd-mightyfortress",
@@ -4955,9 +4945,9 @@
       "signature": "de6711b8ef50f49"
     },
     {
-      "id": "dnd-mindblank",
+      "id": "dnd-mightyfortress",
       "edition": "2014",
-      "signature": "1b25e41f8657615"
+      "signature": "de6711b8ef50f49"
     },
     {
       "id": "dnd-mindblank",
@@ -4965,9 +4955,9 @@
       "signature": "845a26dfe3c54f71"
     },
     {
-      "id": "dnd-mindsliver",
+      "id": "dnd-mindblank",
       "edition": "2014",
-      "signature": "5a283892573b1c82"
+      "signature": "1b25e41f8657615"
     },
     {
       "id": "dnd-mindsliver",
@@ -4975,9 +4965,9 @@
       "signature": "32d66454dc89d038"
     },
     {
-      "id": "dnd-mindspike",
+      "id": "dnd-mindsliver",
       "edition": "2014",
-      "signature": "bb4035e097b6b5c8"
+      "signature": "5a283892573b1c82"
     },
     {
       "id": "dnd-mindspike",
@@ -4985,14 +4975,9 @@
       "signature": "2fac157df5833675"
     },
     {
-      "id": "dnd-minorillusion",
+      "id": "dnd-mindspike",
       "edition": "2014",
-      "signature": "89e741d12ce337f3"
-    },
-    {
-      "id": "dnd-minorillusion",
-      "edition": "2014",
-      "signature": "89e741d12ce337f3"
+      "signature": "bb4035e097b6b5c8"
     },
     {
       "id": "dnd-minorillusion",
@@ -5005,14 +4990,19 @@
       "signature": "d980339078791ce0"
     },
     {
-      "id": "dnd-miragearcane",
+      "id": "dnd-minorillusion",
       "edition": "2014",
-      "signature": "e393c5395f9e3937"
+      "signature": "89e741d12ce337f3"
+    },
+    {
+      "id": "dnd-minorillusion",
+      "edition": "2014",
+      "signature": "89e741d12ce337f3"
     },
     {
       "id": "dnd-miragearcane",
-      "edition": "2014",
-      "signature": "e393c5395f9e3937"
+      "edition": "2024",
+      "signature": "61e9bb4cd8abce72"
     },
     {
       "id": "dnd-miragearcane",
@@ -5021,18 +5011,13 @@
     },
     {
       "id": "dnd-miragearcane",
-      "edition": "2024",
-      "signature": "61e9bb4cd8abce72"
+      "edition": "2014",
+      "signature": "e393c5395f9e3937"
     },
     {
-      "id": "dnd-mirrorimage",
+      "id": "dnd-miragearcane",
       "edition": "2014",
-      "signature": "197d695fedb2adaf"
-    },
-    {
-      "id": "dnd-mirrorimage",
-      "edition": "2014",
-      "signature": "197d695fedb2adaf"
+      "signature": "e393c5395f9e3937"
     },
     {
       "id": "dnd-mirrorimage",
@@ -5040,9 +5025,14 @@
       "signature": "71b37192971839de"
     },
     {
-      "id": "dnd-mislead",
+      "id": "dnd-mirrorimage",
       "edition": "2014",
-      "signature": "8166f0ec99bb06e6"
+      "signature": "1365b9589d678fb6"
+    },
+    {
+      "id": "dnd-mirrorimage",
+      "edition": "2014",
+      "signature": "1365b9589d678fb6"
     },
     {
       "id": "dnd-mislead",
@@ -5050,9 +5040,9 @@
       "signature": "c94b13597bfe316f"
     },
     {
-      "id": "dnd-mistystep",
+      "id": "dnd-mislead",
       "edition": "2014",
-      "signature": "8dad56d79f6bf395"
+      "signature": "23fefc4f8d01b9e5"
     },
     {
       "id": "dnd-mistystep",
@@ -5060,19 +5050,9 @@
       "signature": "ca35c4be751eae96"
     },
     {
-      "id": "dnd-modifymemory",
+      "id": "dnd-mistystep",
       "edition": "2014",
-      "signature": "7d68c22a23b2a850"
-    },
-    {
-      "id": "dnd-modifymemory",
-      "edition": "2014",
-      "signature": "7d68c22a23b2a850"
-    },
-    {
-      "id": "dnd-modifymemory",
-      "edition": "2014",
-      "signature": "7d68c22a23b2a850"
+      "signature": "8dad56d79f6bf395"
     },
     {
       "id": "dnd-modifymemory",
@@ -5088,11 +5068,26 @@
       "id": "dnd-modifymemory",
       "edition": "2024",
       "signature": "e427dca17cdf9efd"
+    },
+    {
+      "id": "dnd-modifymemory",
+      "edition": "2014",
+      "signature": "7d68c22a23b2a850"
+    },
+    {
+      "id": "dnd-modifymemory",
+      "edition": "2014",
+      "signature": "7d68c22a23b2a850"
+    },
+    {
+      "id": "dnd-modifymemory",
+      "edition": "2014",
+      "signature": "7d68c22a23b2a850"
     },
     {
       "id": "dnd-moldearth",
       "edition": "2014",
-      "signature": "f6de8c858be15f25"
+      "signature": "e50c53308d217786"
     },
     {
       "id": "dnd-momentofprescience",
@@ -5101,16 +5096,6 @@
     },
     {
       "id": "dnd-moonbeam",
-      "edition": "2014",
-      "signature": "4dd8124b2382c8bb"
-    },
-    {
-      "id": "dnd-moonbeam",
-      "edition": "2014",
-      "signature": "4dd8124b2382c8bb"
-    },
-    {
-      "id": "dnd-moonbeam",
       "edition": "2024",
       "signature": "422bf81ee7504998"
     },
@@ -5118,6 +5103,16 @@
       "id": "dnd-moonbeam",
       "edition": "2024",
       "signature": "422bf81ee7504998"
+    },
+    {
+      "id": "dnd-moonbeam",
+      "edition": "2014",
+      "signature": "4dd8124b2382c8bb"
+    },
+    {
+      "id": "dnd-moonbeam",
+      "edition": "2014",
+      "signature": "4dd8124b2382c8bb"
     },
     {
       "id": "dnd-moonfire",
@@ -5136,16 +5131,6 @@
     },
     {
       "id": "dnd-moveearth",
-      "edition": "2014",
-      "signature": "388db4fa996c2cf0"
-    },
-    {
-      "id": "dnd-moveearth",
-      "edition": "2014",
-      "signature": "388db4fa996c2cf0"
-    },
-    {
-      "id": "dnd-moveearth",
       "edition": "2024",
       "signature": "5ffbd258dcfba214"
     },
@@ -5153,6 +5138,16 @@
       "id": "dnd-moveearth",
       "edition": "2024",
       "signature": "5ffbd258dcfba214"
+    },
+    {
+      "id": "dnd-moveearth",
+      "edition": "2014",
+      "signature": "388db4fa996c2cf0"
+    },
+    {
+      "id": "dnd-moveearth",
+      "edition": "2014",
+      "signature": "388db4fa996c2cf0"
     },
     {
       "id": "dnd-nathairsmischief",
@@ -5161,18 +5156,13 @@
     },
     {
       "id": "dnd-negativeenergyflood",
-      "edition": "2014",
-      "signature": "a91922cf8704319d"
-    },
-    {
-      "id": "dnd-negativeenergyflood",
       "edition": "2024",
       "signature": "aad71682bace0f5e"
     },
     {
-      "id": "dnd-nondetection",
+      "id": "dnd-negativeenergyflood",
       "edition": "2014",
-      "signature": "e201579e80357fc"
+      "signature": "a91922cf8704319d"
     },
     {
       "id": "dnd-nondetection",
@@ -5180,9 +5170,9 @@
       "signature": "5bf993b2b4116ed6"
     },
     {
-      "id": "dnd-passwithouttrace",
+      "id": "dnd-nondetection",
       "edition": "2014",
-      "signature": "a8c6e0ffdc5b0937"
+      "signature": "e201579e80357fc"
     },
     {
       "id": "dnd-passwithouttrace",
@@ -5190,9 +5180,9 @@
       "signature": "df09fc60c538e018"
     },
     {
-      "id": "dnd-passwall",
+      "id": "dnd-passwithouttrace",
       "edition": "2014",
-      "signature": "55bef8181bf6e5fe"
+      "signature": "a8c6e0ffdc5b0937"
     },
     {
       "id": "dnd-passwall",
@@ -5200,24 +5190,24 @@
       "signature": "2e0090393681d62b"
     },
     {
+      "id": "dnd-passwall",
+      "edition": "2014",
+      "signature": "55bef8181bf6e5fe"
+    },
+    {
+      "id": "dnd-phantasmalforce",
+      "edition": "2024",
+      "signature": "ce50fca4e5a6b29e"
+    },
+    {
+      "id": "dnd-phantasmalforce",
+      "edition": "2024",
+      "signature": "ce50fca4e5a6b29e"
+    },
+    {
       "id": "dnd-phantasmalforce",
       "edition": "2014",
       "signature": "93915898e700ad48"
-    },
-    {
-      "id": "dnd-phantasmalforce",
-      "edition": "2024",
-      "signature": "ce50fca4e5a6b29e"
-    },
-    {
-      "id": "dnd-phantasmalforce",
-      "edition": "2024",
-      "signature": "ce50fca4e5a6b29e"
-    },
-    {
-      "id": "dnd-phantasmalkiller",
-      "edition": "2014",
-      "signature": "9e78ded9aaea3443"
     },
     {
       "id": "dnd-phantasmalkiller",
@@ -5225,14 +5215,19 @@
       "signature": "8a6b77d57794a833"
     },
     {
-      "id": "dnd-phantomsteed",
+      "id": "dnd-phantasmalkiller",
       "edition": "2014",
-      "signature": "e6136f06b6682488"
+      "signature": "bd03b142b0fce55a"
     },
     {
       "id": "dnd-phantomsteed",
       "edition": "2024",
       "signature": "25f81b54d8a97854"
+    },
+    {
+      "id": "dnd-phantomsteed",
+      "edition": "2014",
+      "signature": "e6136f06b6682488"
     },
     {
       "id": "dnd-pinkyswear",
@@ -5241,21 +5236,6 @@
     },
     {
       "id": "dnd-planarally",
-      "edition": "2014",
-      "signature": "8896c68dce8c54a"
-    },
-    {
-      "id": "dnd-planarally",
-      "edition": "2014",
-      "signature": "8896c68dce8c54a"
-    },
-    {
-      "id": "dnd-planarally",
-      "edition": "2014",
-      "signature": "8896c68dce8c54a"
-    },
-    {
-      "id": "dnd-planarally",
       "edition": "2024",
       "signature": "ef4363a18ae7fa57"
     },
@@ -5270,14 +5250,19 @@
       "signature": "ef4363a18ae7fa57"
     },
     {
-      "id": "dnd-planarbinding",
+      "id": "dnd-planarally",
       "edition": "2014",
-      "signature": "265df9b4a8f6be68"
+      "signature": "8896c68dce8c54a"
     },
     {
-      "id": "dnd-planarbinding",
+      "id": "dnd-planarally",
       "edition": "2014",
-      "signature": "265df9b4a8f6be68"
+      "signature": "8896c68dce8c54a"
+    },
+    {
+      "id": "dnd-planarally",
+      "edition": "2014",
+      "signature": "8896c68dce8c54a"
     },
     {
       "id": "dnd-planarbinding",
@@ -5290,14 +5275,14 @@
       "signature": "58d2d6ad3b79959d"
     },
     {
-      "id": "dnd-planeshift",
+      "id": "dnd-planarbinding",
       "edition": "2014",
-      "signature": "9f6817c18defc971"
+      "signature": "3cdcfbf3ee8361ab"
     },
     {
-      "id": "dnd-planeshift",
+      "id": "dnd-planarbinding",
       "edition": "2014",
-      "signature": "9f6817c18defc971"
+      "signature": "3cdcfbf3ee8361ab"
     },
     {
       "id": "dnd-planeshift",
@@ -5305,9 +5290,14 @@
       "signature": "c3a23d1b424b86e1"
     },
     {
-      "id": "dnd-plantgrowth",
+      "id": "dnd-planeshift",
       "edition": "2014",
-      "signature": "971146421b805840"
+      "signature": "9f6817c18defc971"
+    },
+    {
+      "id": "dnd-planeshift",
+      "edition": "2014",
+      "signature": "9f6817c18defc971"
     },
     {
       "id": "dnd-plantgrowth",
@@ -5315,24 +5305,19 @@
       "signature": "c4c03873a4f0cdad"
     },
     {
-      "id": "dnd-poisonspray",
+      "id": "dnd-plantgrowth",
       "edition": "2014",
-      "signature": "6850425359946d55"
+      "signature": "971146421b805840"
     },
     {
       "id": "dnd-poisonspray",
       "edition": "2024",
-      "signature": "9a69483847e3a7fc"
+      "signature": "71ed16b46524ec5"
     },
     {
-      "id": "dnd-polymorph",
+      "id": "dnd-poisonspray",
       "edition": "2014",
-      "signature": "82073a1641da76aa"
-    },
-    {
-      "id": "dnd-polymorph",
-      "edition": "2014",
-      "signature": "82073a1641da76aa"
+      "signature": "af6035222fbe1b0c"
     },
     {
       "id": "dnd-polymorph",
@@ -5343,6 +5328,16 @@
       "id": "dnd-polymorph",
       "edition": "2024",
       "signature": "813526def4cd6fd"
+    },
+    {
+      "id": "dnd-polymorph",
+      "edition": "2014",
+      "signature": "82073a1641da76aa"
+    },
+    {
+      "id": "dnd-polymorph",
+      "edition": "2014",
+      "signature": "82073a1641da76aa"
     },
     {
       "id": "dnd-powerwordfortify",
@@ -5351,18 +5346,13 @@
     },
     {
       "id": "dnd-powerwordheal",
-      "edition": "2014",
-      "signature": "3cd738bf5b0347cd"
-    },
-    {
-      "id": "dnd-powerwordheal",
       "edition": "2024",
       "signature": "e34e932f7c9b7f8f"
     },
     {
-      "id": "dnd-powerwordkill",
+      "id": "dnd-powerwordheal",
       "edition": "2014",
-      "signature": "617900771edd8dd7"
+      "signature": "3cd738bf5b0347cd"
     },
     {
       "id": "dnd-powerwordkill",
@@ -5370,9 +5360,9 @@
       "signature": "c37231c9865694b9"
     },
     {
-      "id": "dnd-powerwordpain",
+      "id": "dnd-powerwordkill",
       "edition": "2014",
-      "signature": "8ec16925a1df1e0"
+      "signature": "617900771edd8dd7"
     },
     {
       "id": "dnd-powerwordpain",
@@ -5380,9 +5370,9 @@
       "signature": "4a70663217ac3d4"
     },
     {
-      "id": "dnd-powerwordstun",
+      "id": "dnd-powerwordpain",
       "edition": "2014",
-      "signature": "7677d08ad2eac596"
+      "signature": "8ec16925a1df1e0"
     },
     {
       "id": "dnd-powerwordstun",
@@ -5390,14 +5380,19 @@
       "signature": "246f0cbf88120e7d"
     },
     {
-      "id": "dnd-prayerofhealing",
+      "id": "dnd-powerwordstun",
       "edition": "2014",
-      "signature": "6062fbb941281ab7"
+      "signature": "7677d08ad2eac596"
     },
     {
       "id": "dnd-prayerofhealing",
       "edition": "2024",
       "signature": "8669e3ab31813605"
+    },
+    {
+      "id": "dnd-prayerofhealing",
+      "edition": "2014",
+      "signature": "a02e9262614bd0a4"
     },
     {
       "id": "dnd-prayerofmending",
@@ -5406,18 +5401,23 @@
     },
     {
       "id": "dnd-prestidigitation",
+      "edition": "2024",
+      "signature": "26df1b12da9ddf18"
+    },
+    {
+      "id": "dnd-prestidigitation",
+      "edition": "2024",
+      "signature": "26df1b12da9ddf18"
+    },
+    {
+      "id": "dnd-prestidigitation",
       "edition": "2014",
-      "signature": "db61ada4fed552e8"
+      "signature": "db786e792d311af1"
     },
     {
       "id": "dnd-prestidigitation",
-      "edition": "2024",
-      "signature": "18d1af739b0f5181"
-    },
-    {
-      "id": "dnd-prestidigitation",
-      "edition": "2024",
-      "signature": "18d1af739b0f5181"
+      "edition": "2014",
+      "signature": "db786e792d311af1"
     },
     {
       "id": "dnd-primalsavagery",
@@ -5431,21 +5431,6 @@
     },
     {
       "id": "dnd-prismaticspray",
-      "edition": "2014",
-      "signature": "f92f86ed8a82df43"
-    },
-    {
-      "id": "dnd-prismaticspray",
-      "edition": "2014",
-      "signature": "f92f86ed8a82df43"
-    },
-    {
-      "id": "dnd-prismaticspray",
-      "edition": "2014",
-      "signature": "f92f86ed8a82df43"
-    },
-    {
-      "id": "dnd-prismaticspray",
       "edition": "2024",
       "signature": "e465a4436c69bfd1"
     },
@@ -5455,29 +5440,19 @@
       "signature": "e465a4436c69bfd1"
     },
     {
-      "id": "dnd-prismaticwall",
+      "id": "dnd-prismaticspray",
       "edition": "2014",
-      "signature": "37ad76a67b068576"
+      "signature": "2c7e3ddebae4841a"
     },
     {
-      "id": "dnd-prismaticwall",
+      "id": "dnd-prismaticspray",
       "edition": "2014",
-      "signature": "37ad76a67b068576"
+      "signature": "2c7e3ddebae4841a"
     },
     {
-      "id": "dnd-prismaticwall",
+      "id": "dnd-prismaticspray",
       "edition": "2014",
-      "signature": "37ad76a67b068576"
-    },
-    {
-      "id": "dnd-prismaticwall",
-      "edition": "2014",
-      "signature": "37ad76a67b068576"
-    },
-    {
-      "id": "dnd-prismaticwall",
-      "edition": "2014",
-      "signature": "37ad76a67b068576"
+      "signature": "2c7e3ddebae4841a"
     },
     {
       "id": "dnd-prismaticwall",
@@ -5503,31 +5478,51 @@
       "id": "dnd-prismaticwall",
       "edition": "2024",
       "signature": "3ac6e5a6a17e5400"
+    },
+    {
+      "id": "dnd-prismaticwall",
+      "edition": "2014",
+      "signature": "23225ae3723b7d4f"
+    },
+    {
+      "id": "dnd-prismaticwall",
+      "edition": "2014",
+      "signature": "23225ae3723b7d4f"
+    },
+    {
+      "id": "dnd-prismaticwall",
+      "edition": "2014",
+      "signature": "23225ae3723b7d4f"
+    },
+    {
+      "id": "dnd-prismaticwall",
+      "edition": "2014",
+      "signature": "23225ae3723b7d4f"
+    },
+    {
+      "id": "dnd-prismaticwall",
+      "edition": "2014",
+      "signature": "23225ae3723b7d4f"
+    },
+    {
+      "id": "dnd-privatesanctum",
+      "edition": "2024",
+      "signature": "20139a0c9a40b6e"
+    },
+    {
+      "id": "dnd-privatesanctum",
+      "edition": "2024",
+      "signature": "20139a0c9a40b6e"
     },
     {
       "id": "dnd-privatesanctum",
       "edition": "2014",
-      "signature": "92e9f3159635a4b3"
+      "signature": "944a319c9b7aceea"
     },
     {
       "id": "dnd-privatesanctum",
       "edition": "2014",
-      "signature": "92e9f3159635a4b3"
-    },
-    {
-      "id": "dnd-privatesanctum",
-      "edition": "2024",
-      "signature": "eacfe82d631c94b7"
-    },
-    {
-      "id": "dnd-privatesanctum",
-      "edition": "2024",
-      "signature": "eacfe82d631c94b7"
-    },
-    {
-      "id": "dnd-produceflame",
-      "edition": "2014",
-      "signature": "dcd5717b6c2fa62b"
+      "signature": "944a319c9b7aceea"
     },
     {
       "id": "dnd-produceflame",
@@ -5535,14 +5530,9 @@
       "signature": "9061c90d9df1f035"
     },
     {
-      "id": "dnd-programmedillusion",
+      "id": "dnd-produceflame",
       "edition": "2014",
-      "signature": "c8014c05c7390b5b"
-    },
-    {
-      "id": "dnd-programmedillusion",
-      "edition": "2014",
-      "signature": "c8014c05c7390b5b"
+      "signature": "dcd5717b6c2fa62b"
     },
     {
       "id": "dnd-programmedillusion",
@@ -5555,6 +5545,26 @@
       "signature": "76befee45849125a"
     },
     {
+      "id": "dnd-programmedillusion",
+      "edition": "2014",
+      "signature": "c8014c05c7390b5b"
+    },
+    {
+      "id": "dnd-programmedillusion",
+      "edition": "2014",
+      "signature": "c8014c05c7390b5b"
+    },
+    {
+      "id": "dnd-projectimage",
+      "edition": "2024",
+      "signature": "c5cdf223744241fd"
+    },
+    {
+      "id": "dnd-projectimage",
+      "edition": "2024",
+      "signature": "c5cdf223744241fd"
+    },
+    {
       "id": "dnd-projectimage",
       "edition": "2014",
       "signature": "7fd6430c5f639eba"
@@ -5565,29 +5575,14 @@
       "signature": "7fd6430c5f639eba"
     },
     {
-      "id": "dnd-projectimage",
+      "id": "dnd-protectionfromenergy",
       "edition": "2024",
-      "signature": "c5cdf223744241fd"
-    },
-    {
-      "id": "dnd-projectimage",
-      "edition": "2024",
-      "signature": "c5cdf223744241fd"
+      "signature": "12996d7e2ab3428e"
     },
     {
       "id": "dnd-protectionfromenergy",
       "edition": "2014",
-      "signature": "ae94402e24b13154"
-    },
-    {
-      "id": "dnd-protectionfromenergy",
-      "edition": "2024",
-      "signature": "f00629adf4477837"
-    },
-    {
-      "id": "dnd-protectionfromevilandgood",
-      "edition": "2014",
-      "signature": "d910b10dbc78ae77"
+      "signature": "eb2ce4a936a4a1ad"
     },
     {
       "id": "dnd-protectionfromevilandgood",
@@ -5595,14 +5590,19 @@
       "signature": "a1e3a8c4a487e300"
     },
     {
-      "id": "dnd-protectionfrompoison",
+      "id": "dnd-protectionfromevilandgood",
       "edition": "2014",
-      "signature": "58ab6317ef142bdb"
+      "signature": "a605269ddbafd5b5"
     },
     {
       "id": "dnd-protectionfrompoison",
       "edition": "2024",
-      "signature": "814dd02b75ddcd47"
+      "signature": "6e04b0748b4874be"
+    },
+    {
+      "id": "dnd-protectionfrompoison",
+      "edition": "2014",
+      "signature": "23eb558499120d22"
     },
     {
       "id": "dnd-psychichorror",
@@ -5621,13 +5621,13 @@
     },
     {
       "id": "dnd-purifyfoodanddrink",
-      "edition": "2014",
-      "signature": "c0c33caa36f787be"
+      "edition": "2024",
+      "signature": "6d4b98575906487"
     },
     {
       "id": "dnd-purifyfoodanddrink",
-      "edition": "2024",
-      "signature": "5fe953e0767c96fe"
+      "edition": "2014",
+      "signature": "af4ccb7bda6ae927"
     },
     {
       "id": "dnd-pyrotechnics",
@@ -5646,18 +5646,18 @@
     },
     {
       "id": "dnd-raisedead",
-      "edition": "2014",
-      "signature": "fc0bf2d65db69da0"
-    },
-    {
-      "id": "dnd-raisedead",
-      "edition": "2014",
-      "signature": "fc0bf2d65db69da0"
-    },
-    {
-      "id": "dnd-raisedead",
       "edition": "2024",
       "signature": "63b14aad63f784"
+    },
+    {
+      "id": "dnd-raisedead",
+      "edition": "2014",
+      "signature": "fc0bf2d65db69da0"
+    },
+    {
+      "id": "dnd-raisedead",
+      "edition": "2014",
+      "signature": "fc0bf2d65db69da0"
     },
     {
       "id": "dnd-raulothimspsychiclance",
@@ -5671,33 +5671,33 @@
     },
     {
       "id": "dnd-rayofenfeeblement",
-      "edition": "2014",
-      "signature": "8eee96607e0d14a8"
-    },
-    {
-      "id": "dnd-rayofenfeeblement",
       "edition": "2024",
       "signature": "9b3090eced4af324"
     },
     {
-      "id": "dnd-rayoffrost",
+      "id": "dnd-rayofenfeeblement",
       "edition": "2014",
-      "signature": "fae06b8bbddcb381"
+      "signature": "8eee96607e0d14a8"
     },
     {
       "id": "dnd-rayoffrost",
       "edition": "2024",
-      "signature": "9061cdac18c1f31e"
+      "signature": "4e687d65750a5887"
     },
     {
-      "id": "dnd-rayofsickness",
+      "id": "dnd-rayoffrost",
       "edition": "2014",
-      "signature": "6503cfe4d90429b6"
+      "signature": "2e4bc4490070db8"
     },
     {
       "id": "dnd-rayofsickness",
       "edition": "2024",
       "signature": "a5520d65c569c0ed"
+    },
+    {
+      "id": "dnd-rayofsickness",
+      "edition": "2014",
+      "signature": "6503cfe4d90429b6"
     },
     {
       "id": "dnd-realitybreak",
@@ -5706,13 +5706,13 @@
     },
     {
       "id": "dnd-regenerate",
-      "edition": "2014",
-      "signature": "d92d4057be873a11"
+      "edition": "2024",
+      "signature": "dd21698c376f3554"
     },
     {
       "id": "dnd-regenerate",
-      "edition": "2024",
-      "signature": "dd21698c376f3554"
+      "edition": "2014",
+      "signature": "d92d4057be873a11"
     },
     {
       "id": "dnd-regrowth",
@@ -5721,18 +5721,18 @@
     },
     {
       "id": "dnd-reincarnate",
-      "edition": "2014",
-      "signature": "c43cc2cc6f04643a"
-    },
-    {
-      "id": "dnd-reincarnate",
-      "edition": "2014",
-      "signature": "c43cc2cc6f04643a"
-    },
-    {
-      "id": "dnd-reincarnate",
       "edition": "2024",
       "signature": "1542666d83cec9cd"
+    },
+    {
+      "id": "dnd-reincarnate",
+      "edition": "2014",
+      "signature": "c43cc2cc6f04643a"
+    },
+    {
+      "id": "dnd-reincarnate",
+      "edition": "2014",
+      "signature": "c43cc2cc6f04643a"
     },
     {
       "id": "dnd-remorselesswinter",
@@ -5741,13 +5741,13 @@
     },
     {
       "id": "dnd-removecurse",
-      "edition": "2014",
-      "signature": "a9fff489788821e3"
+      "edition": "2024",
+      "signature": "2ac7e460e85abd40"
     },
     {
       "id": "dnd-removecurse",
-      "edition": "2024",
-      "signature": "2ac7e460e85abd40"
+      "edition": "2014",
+      "signature": "a9fff489788821e3"
     },
     {
       "id": "dnd-rescue",
@@ -5756,43 +5756,33 @@
     },
     {
       "id": "dnd-resilientsphere",
-      "edition": "2014",
-      "signature": "b8a8fb24a048f914"
-    },
-    {
-      "id": "dnd-resilientsphere",
-      "edition": "2014",
-      "signature": "b8a8fb24a048f914"
+      "edition": "2024",
+      "signature": "267173179270de6b"
     },
     {
       "id": "dnd-resilientsphere",
       "edition": "2024",
-      "signature": "7b64c914a8c3b252"
+      "signature": "267173179270de6b"
     },
     {
       "id": "dnd-resilientsphere",
-      "edition": "2024",
-      "signature": "7b64c914a8c3b252"
+      "edition": "2014",
+      "signature": "1436837b7591a4ad"
     },
     {
-      "id": "dnd-resistance",
+      "id": "dnd-resilientsphere",
       "edition": "2014",
-      "signature": "946b23e7a847000d"
+      "signature": "1436837b7591a4ad"
     },
     {
       "id": "dnd-resistance",
       "edition": "2024",
-      "signature": "d88276d93632eec1"
+      "signature": "6efa5c065a02c0f8"
     },
     {
-      "id": "dnd-resurrection",
+      "id": "dnd-resistance",
       "edition": "2014",
-      "signature": "6be396505579d6d4"
-    },
-    {
-      "id": "dnd-resurrection",
-      "edition": "2014",
-      "signature": "6be396505579d6d4"
+      "signature": "a1a7dc4e94687494"
     },
     {
       "id": "dnd-resurrection",
@@ -5800,9 +5790,14 @@
       "signature": "b3116b86bf591be8"
     },
     {
-      "id": "dnd-reversegravity",
+      "id": "dnd-resurrection",
       "edition": "2014",
-      "signature": "543f01d6f530d17a"
+      "signature": "6be396505579d6d4"
+    },
+    {
+      "id": "dnd-resurrection",
+      "edition": "2014",
+      "signature": "6be396505579d6d4"
     },
     {
       "id": "dnd-reversegravity",
@@ -5810,14 +5805,19 @@
       "signature": "5348311ed98e19d4"
     },
     {
-      "id": "dnd-revivify",
+      "id": "dnd-reversegravity",
       "edition": "2014",
-      "signature": "30d8c2a13cddbcfb"
+      "signature": "543f01d6f530d17a"
     },
     {
       "id": "dnd-revivify",
       "edition": "2024",
-      "signature": "2055a84a64f7ef2a"
+      "signature": "cb303cff811cdb33"
+    },
+    {
+      "id": "dnd-revivify",
+      "edition": "2014",
+      "signature": "eb7ff89f544ee1"
     },
     {
       "id": "dnd-reweavefate",
@@ -5836,13 +5836,13 @@
     },
     {
       "id": "dnd-ropetrick",
-      "edition": "2014",
-      "signature": "47a3430ad1bb05d6"
+      "edition": "2024",
+      "signature": "c30691c0b9883d74"
     },
     {
       "id": "dnd-ropetrick",
-      "edition": "2024",
-      "signature": "9595952f991b80cd"
+      "edition": "2014",
+      "signature": "ee1b662781456e0f"
     },
     {
       "id": "dnd-runestrike",
@@ -5851,23 +5851,23 @@
     },
     {
       "id": "dnd-sacredflame",
-      "edition": "2014",
-      "signature": "77cf8faf6f6a5dbd"
-    },
-    {
-      "id": "dnd-sacredflame",
       "edition": "2024",
       "signature": "fda427d8dbd23986"
     },
     {
-      "id": "dnd-sanctuary",
+      "id": "dnd-sacredflame",
       "edition": "2014",
-      "signature": "f00092b0f9449c9e"
+      "signature": "77cf8faf6f6a5dbd"
     },
     {
       "id": "dnd-sanctuary",
       "edition": "2024",
-      "signature": "f33743063a88b2fc"
+      "signature": "b536571533ef1b45"
+    },
+    {
+      "id": "dnd-sanctuary",
+      "edition": "2014",
+      "signature": "df297025fa7a0607"
     },
     {
       "id": "dnd-sappingsting",
@@ -5881,13 +5881,13 @@
     },
     {
       "id": "dnd-scorchingray",
-      "edition": "2014",
-      "signature": "754cec326ffb82aa"
+      "edition": "2024",
+      "signature": "171e5f758130db27"
     },
     {
       "id": "dnd-scorchingray",
-      "edition": "2024",
-      "signature": "171e5f758130db27"
+      "edition": "2014",
+      "signature": "754cec326ffb82aa"
     },
     {
       "id": "dnd-scourgestrike",
@@ -5896,16 +5896,6 @@
     },
     {
       "id": "dnd-scrying",
-      "edition": "2014",
-      "signature": "dfeb233e5ba17a0"
-    },
-    {
-      "id": "dnd-scrying",
-      "edition": "2014",
-      "signature": "dfeb233e5ba17a0"
-    },
-    {
-      "id": "dnd-scrying",
       "edition": "2024",
       "signature": "359f56a078099e5e"
     },
@@ -5913,6 +5903,16 @@
       "id": "dnd-scrying",
       "edition": "2024",
       "signature": "359f56a078099e5e"
+    },
+    {
+      "id": "dnd-scrying",
+      "edition": "2014",
+      "signature": "dfeb233e5ba17a0"
+    },
+    {
+      "id": "dnd-scrying",
+      "edition": "2014",
+      "signature": "dfeb233e5ba17a0"
     },
     {
       "id": "dnd-searingorb",
@@ -5921,43 +5921,43 @@
     },
     {
       "id": "dnd-searingsmite",
-      "edition": "2014",
-      "signature": "152e056040a20da6"
-    },
-    {
-      "id": "dnd-searingsmite",
       "edition": "2024",
       "signature": "5c02c0ae5c83d07c"
     },
     {
-      "id": "dnd-secretchest",
+      "id": "dnd-searingsmite",
       "edition": "2014",
-      "signature": "12e16f0d9bf032db"
+      "signature": "152e056040a20da6"
     },
     {
       "id": "dnd-secretchest",
       "edition": "2024",
-      "signature": "e82560ebc3f4f503"
+      "signature": "a05a86d07f3e0b3a"
     },
     {
-      "id": "dnd-seeinvisibility",
+      "id": "dnd-secretchest",
+      "edition": "2024",
+      "signature": "a05a86d07f3e0b3a"
+    },
+    {
+      "id": "dnd-secretchest",
       "edition": "2014",
-      "signature": "3a249cfff2386c15"
+      "signature": "96eefadadb6c0da2"
+    },
+    {
+      "id": "dnd-secretchest",
+      "edition": "2014",
+      "signature": "96eefadadb6c0da2"
     },
     {
       "id": "dnd-seeinvisibility",
       "edition": "2024",
-      "signature": "1d53b75b594637f3"
+      "signature": "d9311798c2c3368a"
     },
     {
-      "id": "dnd-seeming",
+      "id": "dnd-seeinvisibility",
       "edition": "2014",
-      "signature": "f0b3f12b1229eacd"
-    },
-    {
-      "id": "dnd-seeming",
-      "edition": "2014",
-      "signature": "f0b3f12b1229eacd"
+      "signature": "fa0b954ae773ecc"
     },
     {
       "id": "dnd-seeming",
@@ -5970,9 +5970,14 @@
       "signature": "3f91f026a97dcc42"
     },
     {
-      "id": "dnd-sending",
+      "id": "dnd-seeming",
       "edition": "2014",
-      "signature": "33702aff9a7035c7"
+      "signature": "f0b3f12b1229eacd"
+    },
+    {
+      "id": "dnd-seeming",
+      "edition": "2014",
+      "signature": "f0b3f12b1229eacd"
     },
     {
       "id": "dnd-sending",
@@ -5980,14 +5985,19 @@
       "signature": "f5b6cc9f8b1d9b83"
     },
     {
-      "id": "dnd-sequester",
+      "id": "dnd-sending",
       "edition": "2014",
-      "signature": "bd30eb63c1cc581"
+      "signature": "33702aff9a7035c7"
     },
     {
       "id": "dnd-sequester",
       "edition": "2024",
       "signature": "6b48d44a46a1a0ac"
+    },
+    {
+      "id": "dnd-sequester",
+      "edition": "2014",
+      "signature": "bd30eb63c1cc581"
     },
     {
       "id": "dnd-serpentsting",
@@ -6016,21 +6026,6 @@
     },
     {
       "id": "dnd-shapechange",
-      "edition": "2014",
-      "signature": "155caf671040d88"
-    },
-    {
-      "id": "dnd-shapechange",
-      "edition": "2014",
-      "signature": "155caf671040d88"
-    },
-    {
-      "id": "dnd-shapechange",
-      "edition": "2014",
-      "signature": "155caf671040d88"
-    },
-    {
-      "id": "dnd-shapechange",
       "edition": "2024",
       "signature": "d4253c66f6a35938"
     },
@@ -6040,14 +6035,29 @@
       "signature": "d4253c66f6a35938"
     },
     {
-      "id": "dnd-shatter",
+      "id": "dnd-shapechange",
       "edition": "2014",
-      "signature": "cc95d6104f5e341a"
+      "signature": "155caf671040d88"
+    },
+    {
+      "id": "dnd-shapechange",
+      "edition": "2014",
+      "signature": "155caf671040d88"
+    },
+    {
+      "id": "dnd-shapechange",
+      "edition": "2014",
+      "signature": "155caf671040d88"
     },
     {
       "id": "dnd-shatter",
       "edition": "2024",
       "signature": "18748b60a20c2400"
+    },
+    {
+      "id": "dnd-shatter",
+      "edition": "2014",
+      "signature": "cc95d6104f5e341a"
     },
     {
       "id": "dnd-shatteringstar",
@@ -6056,18 +6066,13 @@
     },
     {
       "id": "dnd-shield",
-      "edition": "2014",
-      "signature": "dfcd590e4c1f7190"
-    },
-    {
-      "id": "dnd-shield",
       "edition": "2024",
       "signature": "2389f45da0fcc2d9"
     },
     {
-      "id": "dnd-shieldoffaith",
+      "id": "dnd-shield",
       "edition": "2014",
-      "signature": "ac9f7b40101e093a"
+      "signature": "dfcd590e4c1f7190"
     },
     {
       "id": "dnd-shieldoffaith",
@@ -6075,14 +6080,19 @@
       "signature": "3eccb4b42cb3eb36"
     },
     {
-      "id": "dnd-shillelagh",
+      "id": "dnd-shieldoffaith",
       "edition": "2014",
-      "signature": "a6110c77dd29d221"
+      "signature": "ac9f7b40101e093a"
     },
     {
       "id": "dnd-shillelagh",
       "edition": "2024",
       "signature": "f51ace3d26d3789"
+    },
+    {
+      "id": "dnd-shillelagh",
+      "edition": "2014",
+      "signature": "a6110c77dd29d221"
     },
     {
       "id": "dnd-shiningsmite",
@@ -6091,13 +6101,13 @@
     },
     {
       "id": "dnd-shockinggrasp",
-      "edition": "2014",
-      "signature": "30e870179b6948d7"
+      "edition": "2024",
+      "signature": "9acee87e250bcd50"
     },
     {
       "id": "dnd-shockinggrasp",
-      "edition": "2024",
-      "signature": "7df293c7390af9c9"
+      "edition": "2014",
+      "signature": "1e5016d8331df02e"
     },
     {
       "id": "dnd-sickeningradiance",
@@ -6116,23 +6126,13 @@
     },
     {
       "id": "dnd-silence",
-      "edition": "2014",
-      "signature": "39a3b5ca860aaaa0"
-    },
-    {
-      "id": "dnd-silence",
       "edition": "2024",
       "signature": "deafddde85d8b7e4"
     },
     {
-      "id": "dnd-silentimage",
+      "id": "dnd-silence",
       "edition": "2014",
-      "signature": "17422be0b4ffd998"
-    },
-    {
-      "id": "dnd-silentimage",
-      "edition": "2014",
-      "signature": "17422be0b4ffd998"
+      "signature": "39a3b5ca860aaaa0"
     },
     {
       "id": "dnd-silentimage",
@@ -6143,6 +6143,16 @@
       "id": "dnd-silentimage",
       "edition": "2024",
       "signature": "52974f84ca9db732"
+    },
+    {
+      "id": "dnd-silentimage",
+      "edition": "2014",
+      "signature": "17422be0b4ffd998"
+    },
+    {
+      "id": "dnd-silentimage",
+      "edition": "2014",
+      "signature": "17422be0b4ffd998"
     },
     {
       "id": "dnd-silverybarbs",
@@ -6156,16 +6166,6 @@
     },
     {
       "id": "dnd-simulacrum",
-      "edition": "2014",
-      "signature": "80716f3880c0b9d8"
-    },
-    {
-      "id": "dnd-simulacrum",
-      "edition": "2014",
-      "signature": "80716f3880c0b9d8"
-    },
-    {
-      "id": "dnd-simulacrum",
       "edition": "2024",
       "signature": "4bf7cdf6a4403b9a"
     },
@@ -6173,6 +6173,16 @@
       "id": "dnd-simulacrum",
       "edition": "2024",
       "signature": "4bf7cdf6a4403b9a"
+    },
+    {
+      "id": "dnd-simulacrum",
+      "edition": "2014",
+      "signature": "80716f3880c0b9d8"
+    },
+    {
+      "id": "dnd-simulacrum",
+      "edition": "2014",
+      "signature": "80716f3880c0b9d8"
     },
     {
       "id": "dnd-skillempowerment",
@@ -6186,23 +6196,18 @@
     },
     {
       "id": "dnd-sleep",
-      "edition": "2014",
-      "signature": "3ac957eaf246c87c"
-    },
-    {
-      "id": "dnd-sleep",
-      "edition": "2014",
-      "signature": "3ac957eaf246c87c"
-    },
-    {
-      "id": "dnd-sleep",
       "edition": "2024",
       "signature": "be138cd925de3103"
     },
     {
-      "id": "dnd-sleetstorm",
+      "id": "dnd-sleep",
       "edition": "2014",
-      "signature": "8e3b97fad1609c2c"
+      "signature": "3ac957eaf246c87c"
+    },
+    {
+      "id": "dnd-sleep",
+      "edition": "2014",
+      "signature": "3ac957eaf246c87c"
     },
     {
       "id": "dnd-sleetstorm",
@@ -6210,19 +6215,24 @@
       "signature": "f2afdbde0c9f749"
     },
     {
-      "id": "dnd-slow",
+      "id": "dnd-sleetstorm",
       "edition": "2014",
-      "signature": "458806c5bc488227"
-    },
-    {
-      "id": "dnd-slow",
-      "edition": "2014",
-      "signature": "458806c5bc488227"
+      "signature": "8e3b97fad1609c2c"
     },
     {
       "id": "dnd-slow",
       "edition": "2024",
       "signature": "4fcb30ca868f581a"
+    },
+    {
+      "id": "dnd-slow",
+      "edition": "2014",
+      "signature": "227d62ca4a02c3be"
+    },
+    {
+      "id": "dnd-slow",
+      "edition": "2014",
+      "signature": "227d62ca4a02c3be"
     },
     {
       "id": "dnd-snare",
@@ -6256,18 +6266,13 @@
     },
     {
       "id": "dnd-sparethedying",
-      "edition": "2014",
-      "signature": "9229e1ad10232ea9"
+      "edition": "2024",
+      "signature": "6e85c917cb56b803"
     },
     {
       "id": "dnd-sparethedying",
-      "edition": "2024",
-      "signature": "ab24350c298acb3a"
-    },
-    {
-      "id": "dnd-speakwithanimals",
       "edition": "2014",
-      "signature": "d2307e7f328cbd17"
+      "signature": "d017a2a424030430"
     },
     {
       "id": "dnd-speakwithanimals",
@@ -6275,9 +6280,9 @@
       "signature": "ae9265ce2c3ab7f8"
     },
     {
-      "id": "dnd-speakwithdead",
+      "id": "dnd-speakwithanimals",
       "edition": "2014",
-      "signature": "b220be52171b5088"
+      "signature": "d2307e7f328cbd17"
     },
     {
       "id": "dnd-speakwithdead",
@@ -6285,19 +6290,24 @@
       "signature": "ed43d2d8cbc87a92"
     },
     {
-      "id": "dnd-speakwithplants",
+      "id": "dnd-speakwithdead",
       "edition": "2014",
-      "signature": "dbf107521ead6f24"
-    },
-    {
-      "id": "dnd-speakwithplants",
-      "edition": "2014",
-      "signature": "dbf107521ead6f24"
+      "signature": "d75824e76ebe00d7"
     },
     {
       "id": "dnd-speakwithplants",
       "edition": "2024",
       "signature": "c18ab8a9258f865b"
+    },
+    {
+      "id": "dnd-speakwithplants",
+      "edition": "2014",
+      "signature": "dbf107521ead6f24"
+    },
+    {
+      "id": "dnd-speakwithplants",
+      "edition": "2014",
+      "signature": "dbf107521ead6f24"
     },
     {
       "id": "dnd-spellfireflare",
@@ -6316,18 +6326,13 @@
     },
     {
       "id": "dnd-spiderclimb",
-      "edition": "2014",
-      "signature": "6667d40264343444"
+      "edition": "2024",
+      "signature": "3081029349604fdb"
     },
     {
       "id": "dnd-spiderclimb",
-      "edition": "2024",
-      "signature": "ed04fc0814f06b22"
-    },
-    {
-      "id": "dnd-spikegrowth",
       "edition": "2014",
-      "signature": "25c41f4bfaf13263"
+      "signature": "f9d594637bc4c7dd"
     },
     {
       "id": "dnd-spikegrowth",
@@ -6335,14 +6340,19 @@
       "signature": "3b1e001dabe06513"
     },
     {
-      "id": "dnd-spiritguardians",
+      "id": "dnd-spikegrowth",
       "edition": "2014",
-      "signature": "a9d1e353c2196eaf"
+      "signature": "25c41f4bfaf13263"
     },
     {
       "id": "dnd-spiritguardians",
       "edition": "2024",
       "signature": "7788cc07bc14fcb5"
+    },
+    {
+      "id": "dnd-spiritguardians",
+      "edition": "2014",
+      "signature": "a9d1e353c2196eaf"
     },
     {
       "id": "dnd-spiritlantern",
@@ -6366,13 +6376,13 @@
     },
     {
       "id": "dnd-spiritualweapon",
-      "edition": "2014",
-      "signature": "ced0ee2b49e64a29"
+      "edition": "2024",
+      "signature": "b05c6d05dd7d11d5"
     },
     {
       "id": "dnd-spiritualweapon",
-      "edition": "2024",
-      "signature": "b05c6d05dd7d11d5"
+      "edition": "2014",
+      "signature": "ced0ee2b49e64a29"
     },
     {
       "id": "dnd-sprayofcards",
@@ -6381,13 +6391,13 @@
     },
     {
       "id": "dnd-staggeringsmite",
-      "edition": "2014",
-      "signature": "6c8fe380d87005bc"
+      "edition": "2024",
+      "signature": "6890e6df69a3ad83"
     },
     {
       "id": "dnd-staggeringsmite",
-      "edition": "2024",
-      "signature": "6890e6df69a3ad83"
+      "edition": "2014",
+      "signature": "6c8fe380d87005bc"
     },
     {
       "id": "dnd-starfall",
@@ -6401,28 +6411,23 @@
     },
     {
       "id": "dnd-steelwindstrike",
-      "edition": "2014",
-      "signature": "5fe65921238c80f"
-    },
-    {
-      "id": "dnd-steelwindstrike",
       "edition": "2024",
       "signature": "5d273496871946b0"
     },
     {
-      "id": "dnd-stickstosnakes",
-      "edition": "2024",
-      "signature": "2185328cddaf19a"
-    },
-    {
-      "id": "dnd-stickstosnakes",
-      "edition": "2024",
-      "signature": "2185328cddaf19a"
-    },
-    {
-      "id": "dnd-stinkingcloud",
+      "id": "dnd-steelwindstrike",
       "edition": "2014",
-      "signature": "83fccff0b56c1572"
+      "signature": "5fe65921238c80f"
+    },
+    {
+      "id": "dnd-stickstosnakes",
+      "edition": "2024",
+      "signature": "2185328cddaf19a"
+    },
+    {
+      "id": "dnd-stickstosnakes",
+      "edition": "2024",
+      "signature": "2185328cddaf19a"
     },
     {
       "id": "dnd-stinkingcloud",
@@ -6430,34 +6435,29 @@
       "signature": "670ec9ad93cec6f"
     },
     {
-      "id": "dnd-stoneshape",
+      "id": "dnd-stinkingcloud",
       "edition": "2014",
-      "signature": "4197dfeef2e9d17a"
+      "signature": "83fccff0b56c1572"
     },
     {
       "id": "dnd-stoneshape",
       "edition": "2024",
-      "signature": "3a42f53d7a7ba6b9"
+      "signature": "858bea1223fd0380"
     },
     {
-      "id": "dnd-stoneskin",
+      "id": "dnd-stoneshape",
       "edition": "2014",
-      "signature": "56be7eb0907e1aa0"
+      "signature": "ef52642d850583c3"
     },
     {
       "id": "dnd-stoneskin",
       "edition": "2024",
-      "signature": "29fa5bd7a234fead"
+      "signature": "adf57a9c3941dd14"
     },
     {
-      "id": "dnd-stormofvengeance",
+      "id": "dnd-stoneskin",
       "edition": "2014",
-      "signature": "bc5d41eda49a4181"
-    },
-    {
-      "id": "dnd-stormofvengeance",
-      "edition": "2014",
-      "signature": "bc5d41eda49a4181"
+      "signature": "2c389f9d93e543b9"
     },
     {
       "id": "dnd-stormofvengeance",
@@ -6468,6 +6468,16 @@
       "id": "dnd-stormofvengeance",
       "edition": "2024",
       "signature": "849f73e0e5ca1c90"
+    },
+    {
+      "id": "dnd-stormofvengeance",
+      "edition": "2014",
+      "signature": "bc5d41eda49a4181"
+    },
+    {
+      "id": "dnd-stormofvengeance",
+      "edition": "2014",
+      "signature": "bc5d41eda49a4181"
     },
     {
       "id": "dnd-stormsphere",
@@ -6476,28 +6486,23 @@
     },
     {
       "id": "dnd-suggestion",
-      "edition": "2014",
-      "signature": "319f4d0d1a0b479d"
-    },
-    {
-      "id": "dnd-suggestion",
-      "edition": "2014",
-      "signature": "319f4d0d1a0b479d"
-    },
-    {
-      "id": "dnd-suggestion",
       "edition": "2024",
       "signature": "bc1b5b0cc5d89a4"
     },
     {
-      "id": "dnd-summonaberration",
+      "id": "dnd-suggestion",
       "edition": "2014",
-      "signature": "5df90da532c62dc9"
+      "signature": "319f4d0d1a0b479d"
+    },
+    {
+      "id": "dnd-suggestion",
+      "edition": "2014",
+      "signature": "319f4d0d1a0b479d"
     },
     {
       "id": "dnd-summonaberration",
-      "edition": "2014",
-      "signature": "5df90da532c62dc9"
+      "edition": "2024",
+      "signature": "a3390a9cab767eea"
     },
     {
       "id": "dnd-summonaberration",
@@ -6506,18 +6511,13 @@
     },
     {
       "id": "dnd-summonaberration",
-      "edition": "2024",
-      "signature": "a3390a9cab767eea"
+      "edition": "2014",
+      "signature": "5df90da532c62dc9"
     },
     {
-      "id": "dnd-summonbeast",
+      "id": "dnd-summonaberration",
       "edition": "2014",
-      "signature": "2adcbc95ee937e41"
-    },
-    {
-      "id": "dnd-summonbeast",
-      "edition": "2014",
-      "signature": "2adcbc95ee937e41"
+      "signature": "5df90da532c62dc9"
     },
     {
       "id": "dnd-summonbeast",
@@ -6530,9 +6530,14 @@
       "signature": "7ba486035caa2e3b"
     },
     {
-      "id": "dnd-summoncelestial",
+      "id": "dnd-summonbeast",
       "edition": "2014",
-      "signature": "cc61e4aa9c620d74"
+      "signature": "2adcbc95ee937e41"
+    },
+    {
+      "id": "dnd-summonbeast",
+      "edition": "2014",
+      "signature": "2adcbc95ee937e41"
     },
     {
       "id": "dnd-summoncelestial",
@@ -6540,14 +6545,9 @@
       "signature": "51595175f0ef529"
     },
     {
-      "id": "dnd-summonconstruct",
+      "id": "dnd-summoncelestial",
       "edition": "2014",
-      "signature": "e318ca9588ace215"
-    },
-    {
-      "id": "dnd-summonconstruct",
-      "edition": "2014",
-      "signature": "e318ca9588ace215"
+      "signature": "cc61e4aa9c620d74"
     },
     {
       "id": "dnd-summonconstruct",
@@ -6558,6 +6558,16 @@
       "id": "dnd-summonconstruct",
       "edition": "2024",
       "signature": "dee33cf9288a79e9"
+    },
+    {
+      "id": "dnd-summonconstruct",
+      "edition": "2014",
+      "signature": "e318ca9588ace215"
+    },
+    {
+      "id": "dnd-summonconstruct",
+      "edition": "2014",
+      "signature": "e318ca9588ace215"
     },
     {
       "id": "dnd-summondinosaur",
@@ -6593,16 +6603,6 @@
       "id": "dnd-summondragon",
       "edition": "2024",
       "signature": "593986c29e5b2b98"
-    },
-    {
-      "id": "dnd-summonelemental",
-      "edition": "2014",
-      "signature": "3fc25d93ef93a4cd"
-    },
-    {
-      "id": "dnd-summonelemental",
-      "edition": "2014",
-      "signature": "3fc25d93ef93a4cd"
     },
     {
       "id": "dnd-summonelemental",
@@ -6610,6 +6610,26 @@
       "signature": "2f6d7999d9b59aad"
     },
     {
+      "id": "dnd-summonelemental",
+      "edition": "2014",
+      "signature": "3fc25d93ef93a4cd"
+    },
+    {
+      "id": "dnd-summonelemental",
+      "edition": "2014",
+      "signature": "3fc25d93ef93a4cd"
+    },
+    {
+      "id": "dnd-summonfey",
+      "edition": "2024",
+      "signature": "caa5a81e49544604"
+    },
+    {
+      "id": "dnd-summonfey",
+      "edition": "2024",
+      "signature": "caa5a81e49544604"
+    },
+    {
       "id": "dnd-summonfey",
       "edition": "2014",
       "signature": "b10e5110559c73f6"
@@ -6620,14 +6640,14 @@
       "signature": "b10e5110559c73f6"
     },
     {
-      "id": "dnd-summonfey",
+      "id": "dnd-summonfiend",
       "edition": "2024",
-      "signature": "caa5a81e49544604"
+      "signature": "1adaaf026d5607e4"
     },
     {
-      "id": "dnd-summonfey",
+      "id": "dnd-summonfiend",
       "edition": "2024",
-      "signature": "caa5a81e49544604"
+      "signature": "1adaaf026d5607e4"
     },
     {
       "id": "dnd-summonfiend",
@@ -6638,16 +6658,6 @@
       "id": "dnd-summonfiend",
       "edition": "2014",
       "signature": "e715a8ae43049b66"
-    },
-    {
-      "id": "dnd-summonfiend",
-      "edition": "2024",
-      "signature": "1adaaf026d5607e4"
-    },
-    {
-      "id": "dnd-summonfiend",
-      "edition": "2024",
-      "signature": "1adaaf026d5607e4"
     },
     {
       "id": "dnd-summongreaterdemon",
@@ -6672,12 +6682,27 @@
     {
       "id": "dnd-summonshadowspawn",
       "edition": "2014",
-      "signature": "2a1c68d8414e779c"
+      "signature": "5c0494b41f8105d"
     },
     {
       "id": "dnd-summonshadowspawn",
       "edition": "2014",
-      "signature": "2a1c68d8414e779c"
+      "signature": "5c0494b41f8105d"
+    },
+    {
+      "id": "dnd-summonundead",
+      "edition": "2024",
+      "signature": "67da906c37dcf6d4"
+    },
+    {
+      "id": "dnd-summonundead",
+      "edition": "2024",
+      "signature": "67da906c37dcf6d4"
+    },
+    {
+      "id": "dnd-summonundead",
+      "edition": "2024",
+      "signature": "67da906c37dcf6d4"
     },
     {
       "id": "dnd-summonundead",
@@ -6688,26 +6713,6 @@
       "id": "dnd-summonundead",
       "edition": "2014",
       "signature": "bca0d2bd973d57eb"
-    },
-    {
-      "id": "dnd-summonundead",
-      "edition": "2024",
-      "signature": "67da906c37dcf6d4"
-    },
-    {
-      "id": "dnd-summonundead",
-      "edition": "2024",
-      "signature": "67da906c37dcf6d4"
-    },
-    {
-      "id": "dnd-summonundead",
-      "edition": "2024",
-      "signature": "67da906c37dcf6d4"
-    },
-    {
-      "id": "dnd-sunbeam",
-      "edition": "2014",
-      "signature": "a48920173ff99a7"
     },
     {
       "id": "dnd-sunbeam",
@@ -6715,9 +6720,9 @@
       "signature": "47f91258cf808108"
     },
     {
-      "id": "dnd-sunburst",
+      "id": "dnd-sunbeam",
       "edition": "2014",
-      "signature": "65e909032d0aa96f"
+      "signature": "91f9300175290bb9"
     },
     {
       "id": "dnd-sunburst",
@@ -6725,14 +6730,19 @@
       "signature": "a780bd851c3e9a6d"
     },
     {
-      "id": "dnd-swiftquiver",
+      "id": "dnd-sunburst",
       "edition": "2014",
-      "signature": "af1f97c8c6add8aa"
+      "signature": "319b4dfde397cbf1"
     },
     {
       "id": "dnd-swiftquiver",
       "edition": "2024",
       "signature": "6a89a6fba7431df9"
+    },
+    {
+      "id": "dnd-swiftquiver",
+      "edition": "2014",
+      "signature": "af1f97c8c6add8aa"
     },
     {
       "id": "dnd-swordburst",
@@ -6746,31 +6756,6 @@
     },
     {
       "id": "dnd-symbol",
-      "edition": "2014",
-      "signature": "4a9b730562c8967b"
-    },
-    {
-      "id": "dnd-symbol",
-      "edition": "2014",
-      "signature": "4a9b730562c8967b"
-    },
-    {
-      "id": "dnd-symbol",
-      "edition": "2014",
-      "signature": "4a9b730562c8967b"
-    },
-    {
-      "id": "dnd-symbol",
-      "edition": "2014",
-      "signature": "4a9b730562c8967b"
-    },
-    {
-      "id": "dnd-symbol",
-      "edition": "2014",
-      "signature": "4a9b730562c8967b"
-    },
-    {
-      "id": "dnd-symbol",
       "edition": "2024",
       "signature": "265ad04f6c8f1597"
     },
@@ -6790,14 +6775,39 @@
       "signature": "265ad04f6c8f1597"
     },
     {
-      "id": "dnd-synapticstatic",
+      "id": "dnd-symbol",
       "edition": "2014",
-      "signature": "f140eb72776b2196"
+      "signature": "a428b9215caa1e79"
+    },
+    {
+      "id": "dnd-symbol",
+      "edition": "2014",
+      "signature": "a428b9215caa1e79"
+    },
+    {
+      "id": "dnd-symbol",
+      "edition": "2014",
+      "signature": "a428b9215caa1e79"
+    },
+    {
+      "id": "dnd-symbol",
+      "edition": "2014",
+      "signature": "a428b9215caa1e79"
+    },
+    {
+      "id": "dnd-symbol",
+      "edition": "2014",
+      "signature": "a428b9215caa1e79"
     },
     {
       "id": "dnd-synapticstatic",
       "edition": "2024",
       "signature": "29ab2ced327dfacf"
+    },
+    {
+      "id": "dnd-synapticstatic",
+      "edition": "2014",
+      "signature": "f140eb72776b2196"
     },
     {
       "id": "dnd-tashasbubblingcauldron",
@@ -6821,21 +6831,6 @@
     },
     {
       "id": "dnd-telekinesis",
-      "edition": "2014",
-      "signature": "a0fa77ceee3d752"
-    },
-    {
-      "id": "dnd-telekinesis",
-      "edition": "2014",
-      "signature": "a0fa77ceee3d752"
-    },
-    {
-      "id": "dnd-telekinesis",
-      "edition": "2014",
-      "signature": "a0fa77ceee3d752"
-    },
-    {
-      "id": "dnd-telekinesis",
       "edition": "2024",
       "signature": "6160a83de1acea09"
     },
@@ -6845,9 +6840,19 @@
       "signature": "6160a83de1acea09"
     },
     {
-      "id": "dnd-telepathicbond",
+      "id": "dnd-telekinesis",
       "edition": "2014",
-      "signature": "2ac8f50ceeb27574"
+      "signature": "a0fa77ceee3d752"
+    },
+    {
+      "id": "dnd-telekinesis",
+      "edition": "2014",
+      "signature": "a0fa77ceee3d752"
+    },
+    {
+      "id": "dnd-telekinesis",
+      "edition": "2014",
+      "signature": "a0fa77ceee3d752"
     },
     {
       "id": "dnd-telepathicbond",
@@ -6855,9 +6860,9 @@
       "signature": "1c6bdfb471866642"
     },
     {
-      "id": "dnd-telepathy",
+      "id": "dnd-telepathicbond",
       "edition": "2014",
-      "signature": "6c9e55c73d3ccd3d"
+      "signature": "e5b0608328b810ed"
     },
     {
       "id": "dnd-telepathy",
@@ -6865,29 +6870,9 @@
       "signature": "6657535687106076"
     },
     {
-      "id": "dnd-teleport",
+      "id": "dnd-telepathy",
       "edition": "2014",
-      "signature": "88166389981443c3"
-    },
-    {
-      "id": "dnd-teleport",
-      "edition": "2014",
-      "signature": "88166389981443c3"
-    },
-    {
-      "id": "dnd-teleport",
-      "edition": "2014",
-      "signature": "88166389981443c3"
-    },
-    {
-      "id": "dnd-teleport",
-      "edition": "2014",
-      "signature": "88166389981443c3"
-    },
-    {
-      "id": "dnd-teleport",
-      "edition": "2014",
-      "signature": "88166389981443c3"
+      "signature": "6c9e55c73d3ccd3d"
     },
     {
       "id": "dnd-teleport",
@@ -6910,14 +6895,29 @@
       "signature": "d183c3aae5a4568a"
     },
     {
-      "id": "dnd-teleportationcircle",
+      "id": "dnd-teleport",
       "edition": "2014",
-      "signature": "766ddedbbf1ef7e7"
+      "signature": "88166389981443c3"
     },
     {
-      "id": "dnd-teleportationcircle",
+      "id": "dnd-teleport",
       "edition": "2014",
-      "signature": "766ddedbbf1ef7e7"
+      "signature": "88166389981443c3"
+    },
+    {
+      "id": "dnd-teleport",
+      "edition": "2014",
+      "signature": "88166389981443c3"
+    },
+    {
+      "id": "dnd-teleport",
+      "edition": "2014",
+      "signature": "88166389981443c3"
+    },
+    {
+      "id": "dnd-teleport",
+      "edition": "2014",
+      "signature": "88166389981443c3"
     },
     {
       "id": "dnd-teleportationcircle",
@@ -6928,6 +6928,16 @@
       "id": "dnd-teleportationcircle",
       "edition": "2024",
       "signature": "170425d22a6e01f6"
+    },
+    {
+      "id": "dnd-teleportationcircle",
+      "edition": "2014",
+      "signature": "65f397d4e2293324"
+    },
+    {
+      "id": "dnd-teleportationcircle",
+      "edition": "2014",
+      "signature": "65f397d4e2293324"
     },
     {
       "id": "dnd-templeofthegods",
@@ -6956,23 +6966,23 @@
     },
     {
       "id": "dnd-thaumaturgy",
-      "edition": "2014",
-      "signature": "2574cbf790099767"
-    },
-    {
-      "id": "dnd-thaumaturgy",
       "edition": "2024",
       "signature": "1fe7574630a8a884"
     },
     {
-      "id": "dnd-thornwhip",
+      "id": "dnd-thaumaturgy",
       "edition": "2014",
-      "signature": "e78cd03cf1f32576"
+      "signature": "2574cbf790099767"
     },
     {
       "id": "dnd-thornwhip",
       "edition": "2024",
       "signature": "ff02a61328ea54e7"
+    },
+    {
+      "id": "dnd-thornwhip",
+      "edition": "2014",
+      "signature": "e78cd03cf1f32576"
     },
     {
       "id": "dnd-throwglaive",
@@ -6986,18 +6996,13 @@
     },
     {
       "id": "dnd-thunderclap",
-      "edition": "2014",
-      "signature": "df118bf698739d50"
-    },
-    {
-      "id": "dnd-thunderclap",
       "edition": "2024",
       "signature": "33d79c36a320484e"
     },
     {
-      "id": "dnd-thunderoussmite",
+      "id": "dnd-thunderclap",
       "edition": "2014",
-      "signature": "f87b6fb0c310dc32"
+      "signature": "df118bf698739d50"
     },
     {
       "id": "dnd-thunderoussmite",
@@ -7005,14 +7010,19 @@
       "signature": "dfe21aaa5520bde2"
     },
     {
-      "id": "dnd-thunderwave",
+      "id": "dnd-thunderoussmite",
       "edition": "2014",
-      "signature": "eadff4cd401cd149"
+      "signature": "d790cdba1c179e9c"
     },
     {
       "id": "dnd-thunderwave",
       "edition": "2024",
       "signature": "c0aeaf5f26c647c7"
+    },
+    {
+      "id": "dnd-thunderwave",
+      "edition": "2014",
+      "signature": "eadff4cd401cd149"
     },
     {
       "id": "dnd-tidalwave",
@@ -7031,23 +7041,23 @@
     },
     {
       "id": "dnd-timestop",
-      "edition": "2014",
-      "signature": "311085ba9338f90"
-    },
-    {
-      "id": "dnd-timestop",
       "edition": "2024",
       "signature": "3227c3d3f51e7bff"
     },
     {
-      "id": "dnd-tinyhut",
+      "id": "dnd-timestop",
       "edition": "2014",
-      "signature": "4a771528ce4940f4"
+      "signature": "311085ba9338f90"
     },
     {
       "id": "dnd-tinyhut",
       "edition": "2024",
       "signature": "296aac483cee5344"
+    },
+    {
+      "id": "dnd-tinyhut",
+      "edition": "2014",
+      "signature": "4a771528ce4940f4"
     },
     {
       "id": "dnd-tinyservant",
@@ -7056,23 +7066,23 @@
     },
     {
       "id": "dnd-tollthedead",
-      "edition": "2014",
-      "signature": "f463fab71240707d"
-    },
-    {
-      "id": "dnd-tollthedead",
       "edition": "2024",
       "signature": "cb95fa5b8f3e1bbf"
     },
     {
-      "id": "dnd-tongues",
+      "id": "dnd-tollthedead",
       "edition": "2014",
-      "signature": "abbee40ce64c5c10"
+      "signature": "f463fab71240707d"
     },
     {
       "id": "dnd-tongues",
       "edition": "2024",
       "signature": "9bb0a5482c64b10e"
+    },
+    {
+      "id": "dnd-tongues",
+      "edition": "2014",
+      "signature": "abbee40ce64c5c10"
     },
     {
       "id": "dnd-tortoiseshell",
@@ -7096,13 +7106,13 @@
     },
     {
       "id": "dnd-transportviaplants",
-      "edition": "2014",
-      "signature": "321749ce8b900f04"
+      "edition": "2024",
+      "signature": "4492a819bf267ce7"
     },
     {
       "id": "dnd-transportviaplants",
-      "edition": "2024",
-      "signature": "4492a819bf267ce7"
+      "edition": "2014",
+      "signature": "321749ce8b900f04"
     },
     {
       "id": "dnd-treeoflife",
@@ -7111,33 +7121,13 @@
     },
     {
       "id": "dnd-treestride",
-      "edition": "2014",
-      "signature": "f6478f3e5d88a48c"
-    },
-    {
-      "id": "dnd-treestride",
       "edition": "2024",
       "signature": "507da7cc532f141a"
     },
     {
-      "id": "dnd-truepolymorph",
+      "id": "dnd-treestride",
       "edition": "2014",
-      "signature": "d422a48edeca4c34"
-    },
-    {
-      "id": "dnd-truepolymorph",
-      "edition": "2014",
-      "signature": "d422a48edeca4c34"
-    },
-    {
-      "id": "dnd-truepolymorph",
-      "edition": "2014",
-      "signature": "d422a48edeca4c34"
-    },
-    {
-      "id": "dnd-truepolymorph",
-      "edition": "2014",
-      "signature": "d422a48edeca4c34"
+      "signature": "f6478f3e5d88a48c"
     },
     {
       "id": "dnd-truepolymorph",
@@ -7155,9 +7145,24 @@
       "signature": "5dd37e5a24bf7a14"
     },
     {
-      "id": "dnd-trueresurrection",
+      "id": "dnd-truepolymorph",
       "edition": "2014",
-      "signature": "20d3be9f2f17a925"
+      "signature": "d422a48edeca4c34"
+    },
+    {
+      "id": "dnd-truepolymorph",
+      "edition": "2014",
+      "signature": "d422a48edeca4c34"
+    },
+    {
+      "id": "dnd-truepolymorph",
+      "edition": "2014",
+      "signature": "d422a48edeca4c34"
+    },
+    {
+      "id": "dnd-truepolymorph",
+      "edition": "2014",
+      "signature": "d422a48edeca4c34"
     },
     {
       "id": "dnd-trueresurrection",
@@ -7165,9 +7170,9 @@
       "signature": "460f3000952829d6"
     },
     {
-      "id": "dnd-trueseeing",
+      "id": "dnd-trueresurrection",
       "edition": "2014",
-      "signature": "165aed1d705ddad5"
+      "signature": "20d3be9f2f17a925"
     },
     {
       "id": "dnd-trueseeing",
@@ -7175,29 +7180,34 @@
       "signature": "8b67689ec571df0c"
     },
     {
+      "id": "dnd-trueseeing",
+      "edition": "2014",
+      "signature": "165aed1d705ddad5"
+    },
+    {
+      "id": "dnd-truestrike",
+      "edition": "2024",
+      "signature": "9aa237ecbe1bea84"
+    },
+    {
       "id": "dnd-truestrike",
       "edition": "2014",
       "signature": "bf169ed8f2fdd5d"
     },
     {
-      "id": "dnd-truestrike",
+      "id": "dnd-tsunami",
       "edition": "2024",
-      "signature": "a65623f9d23d51d"
+      "signature": "ca0f750fdb97a9d"
+    },
+    {
+      "id": "dnd-tsunami",
+      "edition": "2024",
+      "signature": "ca0f750fdb97a9d"
     },
     {
       "id": "dnd-tsunami",
       "edition": "2014",
       "signature": "73ccc55dd6bdd9eb"
-    },
-    {
-      "id": "dnd-tsunami",
-      "edition": "2024",
-      "signature": "ca0f750fdb97a9d"
-    },
-    {
-      "id": "dnd-tsunami",
-      "edition": "2024",
-      "signature": "ca0f750fdb97a9d"
     },
     {
       "id": "dnd-uncertainfooting",
@@ -7206,13 +7216,13 @@
     },
     {
       "id": "dnd-unseenservant",
-      "edition": "2014",
-      "signature": "6059f66ec8c3e76"
+      "edition": "2024",
+      "signature": "9c0587edf762111"
     },
     {
       "id": "dnd-unseenservant",
-      "edition": "2024",
-      "signature": "9c0587edf762111"
+      "edition": "2014",
+      "signature": "6059f66ec8c3e76"
     },
     {
       "id": "dnd-upheaval",
@@ -7226,23 +7236,23 @@
     },
     {
       "id": "dnd-vampirictouch",
-      "edition": "2014",
-      "signature": "ea05116b9df7917b"
-    },
-    {
-      "id": "dnd-vampirictouch",
       "edition": "2024",
       "signature": "c1018c78a5814c94"
     },
     {
-      "id": "dnd-viciousmockery",
+      "id": "dnd-vampirictouch",
       "edition": "2014",
-      "signature": "1213f8e649d3ffd6"
+      "signature": "79ceb10a508bd5a"
     },
     {
       "id": "dnd-viciousmockery",
       "edition": "2024",
       "signature": "1d262de6ae5c1fae"
+    },
+    {
+      "id": "dnd-viciousmockery",
+      "edition": "2014",
+      "signature": "1213f8e649d3ffd6"
     },
     {
       "id": "dnd-visionofelapsingeons",
@@ -7251,13 +7261,13 @@
     },
     {
       "id": "dnd-vitriolicsphere",
-      "edition": "2014",
-      "signature": "ddfaacf72be8a4dd"
+      "edition": "2024",
+      "signature": "1c78a7a93a9aa11"
     },
     {
       "id": "dnd-vitriolicsphere",
-      "edition": "2024",
-      "signature": "1c78a7a93a9aa11"
+      "edition": "2014",
+      "signature": "ddfaacf72be8a4dd"
     },
     {
       "id": "dnd-voideruption",
@@ -7281,20 +7291,30 @@
     },
     {
       "id": "dnd-walloffire",
-      "edition": "2014",
-      "signature": "a44b640d1680a9"
-    },
-    {
-      "id": "dnd-walloffire",
-      "edition": "2014",
-      "signature": "a44b640d1680a9"
-    },
-    {
-      "id": "dnd-walloffire",
       "edition": "2024",
       "signature": "d128bc449c2bde38"
     },
     {
+      "id": "dnd-walloffire",
+      "edition": "2014",
+      "signature": "a44b640d1680a9"
+    },
+    {
+      "id": "dnd-walloffire",
+      "edition": "2014",
+      "signature": "a44b640d1680a9"
+    },
+    {
+      "id": "dnd-wallofforce",
+      "edition": "2024",
+      "signature": "e37404bbcf899b6b"
+    },
+    {
+      "id": "dnd-wallofforce",
+      "edition": "2024",
+      "signature": "e37404bbcf899b6b"
+    },
+    {
       "id": "dnd-wallofforce",
       "edition": "2014",
       "signature": "94e5dc6e3f993b28"
@@ -7305,34 +7325,24 @@
       "signature": "94e5dc6e3f993b28"
     },
     {
-      "id": "dnd-wallofforce",
+      "id": "dnd-wallofice",
       "edition": "2024",
-      "signature": "e37404bbcf899b6b"
+      "signature": "80379072e63b45e"
     },
     {
-      "id": "dnd-wallofforce",
+      "id": "dnd-wallofice",
       "edition": "2024",
-      "signature": "e37404bbcf899b6b"
+      "signature": "80379072e63b45e"
     },
     {
       "id": "dnd-wallofice",
       "edition": "2014",
-      "signature": "a994a05be97b843f"
+      "signature": "819046dae4c794"
     },
     {
       "id": "dnd-wallofice",
       "edition": "2014",
-      "signature": "a994a05be97b843f"
-    },
-    {
-      "id": "dnd-wallofice",
-      "edition": "2024",
-      "signature": "8153b36814c27f10"
-    },
-    {
-      "id": "dnd-wallofice",
-      "edition": "2024",
-      "signature": "8153b36814c27f10"
+      "signature": "819046dae4c794"
     },
     {
       "id": "dnd-walloflight",
@@ -7346,43 +7356,33 @@
     },
     {
       "id": "dnd-wallofstone",
-      "edition": "2014",
-      "signature": "81b4d3c7453a9eed"
-    },
-    {
-      "id": "dnd-wallofstone",
-      "edition": "2014",
-      "signature": "81b4d3c7453a9eed"
-    },
-    {
-      "id": "dnd-wallofstone",
-      "edition": "2014",
-      "signature": "81b4d3c7453a9eed"
+      "edition": "2024",
+      "signature": "5647b31bfb4c9b37"
     },
     {
       "id": "dnd-wallofstone",
       "edition": "2024",
-      "signature": "74676e3626eb21ee"
+      "signature": "5647b31bfb4c9b37"
     },
     {
       "id": "dnd-wallofstone",
       "edition": "2024",
-      "signature": "74676e3626eb21ee"
+      "signature": "5647b31bfb4c9b37"
     },
     {
       "id": "dnd-wallofstone",
-      "edition": "2024",
-      "signature": "74676e3626eb21ee"
+      "edition": "2014",
+      "signature": "3050fa5a384b0774"
     },
     {
-      "id": "dnd-wallofthorns",
+      "id": "dnd-wallofstone",
       "edition": "2014",
-      "signature": "aa516ed753c8aa6b"
+      "signature": "3050fa5a384b0774"
     },
     {
-      "id": "dnd-wallofthorns",
+      "id": "dnd-wallofstone",
       "edition": "2014",
-      "signature": "aa516ed753c8aa6b"
+      "signature": "3050fa5a384b0774"
     },
     {
       "id": "dnd-wallofthorns",
@@ -7393,6 +7393,16 @@
       "id": "dnd-wallofthorns",
       "edition": "2024",
       "signature": "fbb56fd828495f4c"
+    },
+    {
+      "id": "dnd-wallofthorns",
+      "edition": "2014",
+      "signature": "aa516ed753c8aa6b"
+    },
+    {
+      "id": "dnd-wallofthorns",
+      "edition": "2014",
+      "signature": "aa516ed753c8aa6b"
     },
     {
       "id": "dnd-wallofwater",
@@ -7406,13 +7416,13 @@
     },
     {
       "id": "dnd-wardingbond",
-      "edition": "2014",
-      "signature": "ca832c727fc8d70a"
+      "edition": "2024",
+      "signature": "b9a573da3d41c634"
     },
     {
       "id": "dnd-wardingbond",
-      "edition": "2024",
-      "signature": "b9a573da3d41c634"
+      "edition": "2014",
+      "signature": "cca9ea4f9f133ab9"
     },
     {
       "id": "dnd-wardingwind",
@@ -7426,23 +7436,23 @@
     },
     {
       "id": "dnd-waterbreathing",
-      "edition": "2014",
-      "signature": "ae70b6517483b09b"
+      "edition": "2024",
+      "signature": "518127b6c9300c7c"
     },
     {
       "id": "dnd-waterbreathing",
+      "edition": "2014",
+      "signature": "87d28e3613f26aa2"
+    },
+    {
+      "id": "dnd-waterwalk",
       "edition": "2024",
-      "signature": "8143d91d55506285"
+      "signature": "12661ec254cdce2"
     },
     {
       "id": "dnd-waterwalk",
       "edition": "2014",
-      "signature": "6fbf9e9bc637bbaf"
-    },
-    {
-      "id": "dnd-waterwalk",
-      "edition": "2024",
-      "signature": "1e7ce499743d4bb"
+      "signature": "c7989a1667f069f6"
     },
     {
       "id": "dnd-waterysphere",
@@ -7456,28 +7466,23 @@
     },
     {
       "id": "dnd-web",
-      "edition": "2014",
-      "signature": "b8560fe59a7bb33f"
-    },
-    {
-      "id": "dnd-web",
-      "edition": "2014",
-      "signature": "b8560fe59a7bb33f"
+      "edition": "2024",
+      "signature": "30d8fd8d793926ff"
     },
     {
       "id": "dnd-web",
       "edition": "2024",
-      "signature": "1f2fc1f4e08a22a6"
+      "signature": "30d8fd8d793926ff"
     },
     {
       "id": "dnd-web",
-      "edition": "2024",
-      "signature": "1f2fc1f4e08a22a6"
+      "edition": "2014",
+      "signature": "de5360f626210986"
     },
     {
-      "id": "dnd-weird",
+      "id": "dnd-web",
       "edition": "2014",
-      "signature": "1b912a9f5306faf7"
+      "signature": "de5360f626210986"
     },
     {
       "id": "dnd-weird",
@@ -7485,14 +7490,19 @@
       "signature": "fb945250e32c807e"
     },
     {
-      "id": "dnd-whirlwind",
+      "id": "dnd-weird",
       "edition": "2014",
-      "signature": "ffc3793cfa5c12d0"
+      "signature": "fb9a0f783ce88174"
     },
     {
-      "id": "dnd-windwalk",
+      "id": "dnd-whirlwind",
       "edition": "2014",
-      "signature": "1902d0f153788415"
+      "signature": "a02ff935c364a71"
+    },
+    {
+      "id": "dnd-whirlwind",
+      "edition": "2014",
+      "signature": "a02ff935c364a71"
     },
     {
       "id": "dnd-windwalk",
@@ -7500,14 +7510,9 @@
       "signature": "527bc3ead59cd482"
     },
     {
-      "id": "dnd-windwall",
+      "id": "dnd-windwalk",
       "edition": "2014",
-      "signature": "99bf6cf91a65dffb"
-    },
-    {
-      "id": "dnd-windwall",
-      "edition": "2014",
-      "signature": "99bf6cf91a65dffb"
+      "signature": "1902d0f153788415"
     },
     {
       "id": "dnd-windwall",
@@ -7520,6 +7525,41 @@
       "signature": "b9ff7b766f0a4e6a"
     },
     {
+      "id": "dnd-windwall",
+      "edition": "2014",
+      "signature": "99bf6cf91a65dffb"
+    },
+    {
+      "id": "dnd-windwall",
+      "edition": "2014",
+      "signature": "99bf6cf91a65dffb"
+    },
+    {
+      "id": "dnd-wish",
+      "edition": "2024",
+      "signature": "692441141208b8e0"
+    },
+    {
+      "id": "dnd-wish",
+      "edition": "2024",
+      "signature": "692441141208b8e0"
+    },
+    {
+      "id": "dnd-wish",
+      "edition": "2024",
+      "signature": "692441141208b8e0"
+    },
+    {
+      "id": "dnd-wish",
+      "edition": "2024",
+      "signature": "692441141208b8e0"
+    },
+    {
+      "id": "dnd-wish",
+      "edition": "2024",
+      "signature": "692441141208b8e0"
+    },
+    {
       "id": "dnd-wish",
       "edition": "2014",
       "signature": "b8dfb4561f0c542a"
@@ -7538,36 +7578,6 @@
       "id": "dnd-wish",
       "edition": "2014",
       "signature": "b8dfb4561f0c542a"
-    },
-    {
-      "id": "dnd-wish",
-      "edition": "2024",
-      "signature": "692441141208b8e0"
-    },
-    {
-      "id": "dnd-wish",
-      "edition": "2024",
-      "signature": "692441141208b8e0"
-    },
-    {
-      "id": "dnd-wish",
-      "edition": "2024",
-      "signature": "692441141208b8e0"
-    },
-    {
-      "id": "dnd-wish",
-      "edition": "2024",
-      "signature": "692441141208b8e0"
-    },
-    {
-      "id": "dnd-wish",
-      "edition": "2024",
-      "signature": "692441141208b8e0"
-    },
-    {
-      "id": "dnd-witchbolt",
-      "edition": "2014",
-      "signature": "7b6622f3260de113"
     },
     {
       "id": "dnd-witchbolt",
@@ -7575,9 +7585,9 @@
       "signature": "dbfa01458d623a87"
     },
     {
-      "id": "dnd-witherandbloom",
+      "id": "dnd-witchbolt",
       "edition": "2014",
-      "signature": "8fb3fa32715c3d38"
+      "signature": "7b6622f3260de113"
     },
     {
       "id": "dnd-witherandbloom",
@@ -7585,9 +7595,9 @@
       "signature": "158efd5237517ffa"
     },
     {
-      "id": "dnd-wordofradiance",
+      "id": "dnd-witherandbloom",
       "edition": "2014",
-      "signature": "4ab14fb357c60fdf"
+      "signature": "8fb3fa32715c3d38"
     },
     {
       "id": "dnd-wordofradiance",
@@ -7595,14 +7605,19 @@
       "signature": "7f72ef8ea9e25bd4"
     },
     {
-      "id": "dnd-wordofrecall",
+      "id": "dnd-wordofradiance",
       "edition": "2014",
-      "signature": "ad872b05d0e53eaf"
+      "signature": "4ab14fb357c60fdf"
     },
     {
       "id": "dnd-wordofrecall",
       "edition": "2024",
       "signature": "ecb55cc0fa0827f0"
+    },
+    {
+      "id": "dnd-wordofrecall",
+      "edition": "2014",
+      "signature": "ad872b05d0e53eaf"
     },
     {
       "id": "dnd-wrath",
@@ -7616,13 +7631,13 @@
     },
     {
       "id": "dnd-wrathfulsmite",
-      "edition": "2014",
-      "signature": "a2238f46354a38f2"
+      "edition": "2024",
+      "signature": "3d8ce498f11d3fe0"
     },
     {
       "id": "dnd-wrathfulsmite",
-      "edition": "2024",
-      "signature": "3d8ce498f11d3fe0"
+      "edition": "2014",
+      "signature": "a2238f46354a38f2"
     },
     {
       "id": "dnd-wristpocket",
@@ -7646,13 +7661,13 @@
     },
     {
       "id": "dnd-zoneoftruth",
-      "edition": "2014",
-      "signature": "d702b0c487b6cf12"
+      "edition": "2024",
+      "signature": "35a0e52729bd1db1"
     },
     {
       "id": "dnd-zoneoftruth",
-      "edition": "2024",
-      "signature": "35a0e52729bd1db1"
+      "edition": "2014",
+      "signature": "d702b0c487b6cf12"
     },
     {
       "id": "dnd-feat-ability-score-improvement",
@@ -8467,7 +8482,7 @@
     {
       "id": "help:01-6:2014",
       "edition": "2014",
-      "signature": "86ea439a11de9924"
+      "signature": "c650902d6bea819f"
     },
     {
       "id": "help:01-7:2014",
@@ -8647,7 +8662,7 @@
     {
       "id": "help:06-5:2014",
       "edition": "2014",
-      "signature": "e22908a19b9325eb"
+      "signature": "860ce879ce02d0db"
     },
     {
       "id": "help:07-1:2014",
@@ -8987,7 +9002,7 @@
     {
       "id": "help:01-6:2024",
       "edition": "2024",
-      "signature": "814f4e7c2d44bc84"
+      "signature": "732d52f3a12917f"
     },
     {
       "id": "help:01-7:2024",
@@ -9167,7 +9182,7 @@
     {
       "id": "help:06-5:2024",
       "edition": "2024",
-      "signature": "df4decd31bef10b"
+      "signature": "f053135f67d3d93b"
     },
     {
       "id": "help:07-1:2024",
@@ -16842,15 +16857,15 @@
     },
     {
       "key": "index",
-      "url": "./index.json",
-      "bytes": 241630,
-      "sha256": "6357511af4f871e16c4be42b0e9f22cc8a9bb9823b5fab7bbb6480eb49ed4845"
+      "url": "./index.json?v=63cb721433658800",
+      "bytes": 241801,
+      "sha256": "63cb721433658800c1193788ddcf550ab5cb067399eee6cfea777dde98448cf3"
     },
     {
       "key": "vectors",
-      "url": "./vectors.bin",
-      "bytes": 10328064,
-      "sha256": "4b5309fc74ce0ab52fe6ac8db7f9d1a04302a1d40e3c19bed77b26e7b9e5bff4"
+      "url": "./vectors.bin?v=d53da10d478f2b91",
+      "bytes": 10337280,
+      "sha256": "d53da10d478f2b9121f3d7e5ed806408681bbb70a01fda479048f288db928ece"
     }
   ]
 }
